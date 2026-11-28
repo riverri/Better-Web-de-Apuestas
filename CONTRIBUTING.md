@@ -1,7 +1,7 @@
 # Cómo contribuir
 
 ## Ramas
-- `main`: siempre funcional. **Nadie hace push directo**: solo se entra por Pull Request.
+- `main`: siempre funcional. **Nadie hace push directo**: solo se entra por Pull Request. Desde el 28/11 GitHub lo impone (protección de la rama, también para los administradores): no admite push directo ni fusionar un PR sin la CI en verde (build, postgresql, mutacion y accesibilidad) y sin la aprobación de otro miembro.
 - Una rama por issue: `tipo/NUM-descripcion-corta`, p. ej. `feature/6-apuesta-combinada`, `fix/21-saldo-negativo`, `docs/3-backlog`.
 
 ## Flujo de trabajo
@@ -10,7 +10,7 @@
 3. `git checkout -b feature/6-apuesta-combinada`
 4. Trabaja con commits pequeños (ver formato abajo).
 5. `git push -u origin feature/6-apuesta-combinada` y abre un Pull Request hacia `main` con `Closes #6` en la descripción.
-6. Al menos **1 compañero** revisa y aprueba el PR. Después se hace merge (squash) y se borra la rama.
+6. Al menos **1 compañero** revisa y aprueba el PR (sin su aprobación GitHub no deja fusionar). Un PR por historia: uno de miles de líneas no se puede revisar de verdad. Después se hace merge (squash) y se borra la rama.
 
 ## Mensajes de commit
 Formato: `tipo: descripción en presente`

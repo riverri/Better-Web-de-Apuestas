@@ -40,7 +40,7 @@ Las descartadas (Won't) también se escribieron con este criterio; se incluyen p
 | HU-08 | Catálogo sin registrarse | Hecha | Visitante | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-09 | Web adaptada a móvil | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-10 | Juego responsable | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
-| HU-11 | Registro | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) |  |
+| HU-11 | Registro | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |
 | HU-12 | Inicio de sesión | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-13 | Consultar el saldo | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-14 | Saldo de bienvenida y recargas | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
