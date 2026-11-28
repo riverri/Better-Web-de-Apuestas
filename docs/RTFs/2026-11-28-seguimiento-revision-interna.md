@@ -6,9 +6,9 @@ Esta tabla recoge qué se ha hecho con cada defecto y qué queda pendiente.
 
 | Defecto | Severidad | Qué se ha hecho (28/11) | Qué falta |
 |---|---|---|---|
-| B-01 · Registro auxiliar sin verificar el correo, activo en producción | Alta | — | **Decisión del equipo:** desactivarlo en producción, o dejarlo como plan B si el correo de Render falla, con límite de envíos, una decisión documentada y su historia |
-| B-02 · Commits directos a `main` | Alta | — | **Decisión del equipo:** activar la protección de `main` en GitHub (hace falta permiso de administrador) |
-| B-03 · PR fusionados por su único autor, algunos muy grandes | Alta | — | **Decisión del equipo:** exigir la aprobación de otro miembro en la protección de la rama y limitar cada PR a una historia |
+| B-01 · Registro auxiliar sin verificar el correo, activo en producción | Alta | [Decisión 0008](../decisiones/0008-registro-sin-servidor-de-correo.md): solo existe mientras la web no tiene servidor de correo (con `MAIL_HOST` configurado desaparece) y tiene el mismo límite de envíos por IP que el registro. Criterio CA-11.5 con tres pruebas nuevas | Configurar el correo en Render (decisión 0006) para cerrar el plan B |
+| B-02 · Commits directos a `main` | Alta | Protección de `main` activada en GitHub el 28/11, también para los administradores: no admite push directo, force-push ni borrarla. `CONTRIBUTING.md` lo explica | — |
+| B-03 · PR fusionados por su único autor, algunos muy grandes | Alta | La protección exige la aprobación de otro miembro y la CI en verde (build, postgresql, mutacion y accesibilidad) para fusionar. `CONTRIBUTING.md` pide un PR por historia | Que cada PR lo apruebe alguien que no lo ha hecho |
 | B-04 · Trabajo concentrado en una cuenta | Media | — | Repartir las historias que queden y apuntar quién hace cada una |
 | B-05 · Actas de los Sprints 3 a 5 incompletas | Media | Los huecos que se podían rellenar desde el repositorio ya se rellenaron con la RTF | Lo que sale de las reuniones del Sprint 5 (capacidad, horas reales, review y retrospectiva) |
 | B-06 · Métricas paradas en el Sprint 2, sin burndown | Media | [metricas.md](../scrum/metricas.md): puntos de los Sprints 3 (2), 4 (65) y 5 (111, en curso) y burndown del Sprint 5 con su gráfica, calculado con las fechas de integración de cada historia | Llevar el burndown en las dailies del Sprint 6 |

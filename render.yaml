@@ -15,7 +15,8 @@ services:
       # Secreto para la autenticación interna de los navegadores recordados (recomendado; sin él se usa uno aleatorio)
       - key: REMEMBER_ME_KEY
         sync: false
-      # Correo (Brevo, puerto 2525): sin él las cuentas nuevas no reciben el enlace para activarse
+      # Correo (Brevo, puerto 2525): sin él las cuentas nuevas no reciben el enlace para activarse, y el registro
+      # funciona sin confirmar el correo (plan B, decisión 0008)
       - key: MAIL_HOST
         sync: false
       - key: MAIL_PORT

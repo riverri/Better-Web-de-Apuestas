@@ -24,7 +24,7 @@ La [matriz de trazabilidad](https://github.com/riverri/IS1/blob/main/docs/requis
 | **Propuestas (3)** | HU-108 a HU-110 (clasificación de una liga): casi todo lo que piden ya lo da el ranking de cada liga (HU-51) |
 | **Descartadas (10)** | HU-15 y HU-16 (cuenta bancaria y retiradas: chocan con "sin dinero real") y HU-38 a HU-43 (seguir usuarios, feed, privacidad, copiar apuestas). En su lugar se hicieron el perfil público (HU-48) y las ligas (HU-51). HU-85 y HU-93 se descartaron el 27/11 porque no eran historias de usuario; se deja su hueco para no cambiar la numeración. Lo que pedía HU-85 (tiempo de carga, ya hecho) es ahora el requisito no funcional [RNF-01](https://github.com/riverri/IS1/blob/main/docs/requisitos/requisitos-no-funcionales.md) |
 
-En total hay **114 historias (116 números) y 289 criterios de aceptación**: 99 son de historias hechas, 167 de las integradas, 10 de las propuestas y 13 de las descartadas.
+En total hay **114 historias (116 números) y 290 criterios de aceptación**: 100 son de historias hechas, 167 de las integradas, 10 de las propuestas y 13 de las descartadas.
 
 ## Estimación
 

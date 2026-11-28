@@ -57,6 +57,15 @@ class LimitePeticionesTest {
     }
 
     @Test
+    void elRegistroAuxiliarTambienTieneLimite() throws Exception {
+        // B-01: sin límite se podían crear cuentas en masa, cada una con su saldo de bienvenida
+        for (int i = 0; i < 3; i++) {
+            assertThat(enviar("POST", "/registro-auxiliar", "1.2.3.4")).isEqualTo(200);
+        }
+        assertThat(enviar("POST", "/registro-auxiliar", "1.2.3.4")).isEqualTo(429);
+    }
+
+    @Test
     void cadaIpYCadaFormularioCuentanAparte() throws Exception {
         for (int i = 0; i < 3; i++) {
             enviar("POST", "/registro", "1.2.3.4");

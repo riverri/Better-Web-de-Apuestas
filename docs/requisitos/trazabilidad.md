@@ -12,7 +12,7 @@ Relaciona cada criterio de aceptación de las [historias de usuario](historias-d
 
 | Historias | Criterios | Automática | Manual | Sin prueba |
 |---:|---:|---:|---:|---:|
-| 46 hechas | 99 | 95 (96 %) | 4 | 0 |
+| 46 hechas | 100 | 96 (96 %) | 4 | 0 |
 | 57 integradas (HU-55 a HU-84, HU-86 a HU-92, HU-94 a HU-107 y HU-111 a HU-116) | 167 | 165 (99 %) | 0 | 0 (y 2 sin hacer, de HU-107) |
 
 **Fuera de la matriz:**
@@ -103,6 +103,7 @@ Al terminar una historia, se añaden aquí sus criterios con sus pruebas. Forma 
 | CA-11.1 | La cuenta se crea, verificada y con su saldo, solo tras confirmar el enlace y completar el registro | Automática | [`VerificacionCorreoWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/usuarios/VerificacionCorreoWebTest.java)`.laCuentaNoExisteHastaConfirmarCorreoYCompletarCredenciales` |
 | CA-11.2 | Un correo ya registrado recibe la misma respuesta y no se envía enlace | Automática | [`VerificacionCorreoWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/usuarios/VerificacionCorreoWebTest.java)`.correoExistenteTieneLaMismaRespuestaYNoSeEnvianEnlaces` |
 | CA-11.3 | Un nombre con palabras ofensivas no se acepta en el registro | Automática | [`UsuariosWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/usuarios/UsuariosWebTest.java)`.registroConNombreOfensivoNoCreaLaCuenta`<br>[`NombresProhibidosTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/usuarios/NombresProhibidosTest.java) |
+| CA-11.5 | Sin servidor de correo, registro directo con límite de envíos; con servidor de correo no existe | Automática | [`RegistroAuxiliarWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/usuarios/RegistroAuxiliarWebTest.java)`.creaLaCuentaSinEnviarCorreo`<br>[`RegistroAuxiliarConCorreoWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/usuarios/RegistroAuxiliarConCorreoWebTest.java)`.conServidorDeCorreoElRegistroPideConfirmarElCorreo`, `.conServidorDeCorreoNoSePuedeCrearUnaCuentaSinConfirmarElCorreo`<br>[`LimitePeticionesTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/config/LimitePeticionesTest.java)`.elRegistroAuxiliarTambienTieneLimite` |
 | CA-11.4 | El enlace se reenvía como mucho 3 veces cada media hora y no se crea la cuenta | Automática | [`VerificacionCorreoWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/usuarios/VerificacionCorreoWebTest.java)`.registroPendienteReenviaEnlaceConLimiteSinCrearCuenta` |
 
 ## HU-12 · Inicio de sesión

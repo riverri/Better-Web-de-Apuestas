@@ -59,7 +59,8 @@ public class UsuariosController {
                               RegistroCorreoService registroCorreo,
                               CambioCorreoService cambioCorreo,
                               @Value("${apuestas.url-publica}") String basePublica,
-                              @Value("${apuestas.registro.auxiliar-habilitado:false}") boolean registroAuxiliarHabilitado) {
+                              @Value("${apuestas.registro.auxiliar-habilitado:false}") boolean registroAuxiliarHabilitado,
+                              @Value("${spring.mail.host:}") String servidorCorreo) {
         this.usuarios = usuarios;
         this.saldo = saldo;
         this.reloj = reloj;
@@ -67,7 +68,9 @@ public class UsuariosController {
         this.registroCorreo = registroCorreo;
         this.cambioCorreo = cambioCorreo;
         this.basePublica = sinBarraFinal(basePublica);
-        this.registroAuxiliarHabilitado = registroAuxiliarHabilitado;
+        // Plan B de la decisión 0008: solo mientras la web no tiene servidor de correo. En cuanto se configura
+        // MAIL_HOST, el registro vuelve a pedir confirmar el correo (CA-11.1) y la ruta auxiliar deja de existir
+        this.registroAuxiliarHabilitado = registroAuxiliarHabilitado && (servidorCorreo == null || servidorCorreo.isBlank());
     }
 
     /**
@@ -106,7 +109,10 @@ public class UsuariosController {
         return "redirect:/login?verificacionPendiente";
     }
 
-    /** Página auxiliar para entornos de demostración donde todavía no se dispone de SMTP. */
+    /**
+     * Registro sin confirmar el correo (CA-11.5, decisión 0008): solo si está habilitado y la web no tiene servidor de
+     * correo. Tiene el mismo límite de envíos por IP que el registro normal ({@code LimitePeticiones}).
+     */
     @GetMapping("/registro-auxiliar")
     public String registroAuxiliar(Model model) {
         if (!registroAuxiliarHabilitado) {
@@ -117,7 +123,7 @@ public class UsuariosController {
         return "registro-auxiliar";
     }
 
-    /** Crea directamente una cuenta verificada; la ruta solo existe cuando se habilita explícitamente. */
+    /** Crea directamente una cuenta verificada; la ruta solo existe mientras no haya servidor de correo. */
     @PostMapping("/registro-auxiliar")
     public String registrarAuxiliar(@Valid @ModelAttribute("registroAuxiliar") RegistroAuxiliarForm form,
                                     BindingResult errores, Model model) {
