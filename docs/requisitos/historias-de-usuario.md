@@ -201,8 +201,8 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-99 | Leer bien con poca visión | Integrada (Sprint 5) | 3 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-100 | No depender solo del color | Integrada (Sprint 5) | 3 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-101 | Menos movimiento | Integrada (Sprint 5) | 2 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
-| HU-102 | Ver la oferta de cash-out de una combinada | Integrada (Sprint 5) | 4 | 3 (Media) | — | — | — | — | — |
-| HU-103 | Confirmar el cash-out de toda la combinada | Integrada (Sprint 5) | 4 | 3 (Media) | — | — | — | — | — |
+| HU-102 | Ver la oferta de cash-out de una combinada | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-103 | Confirmar el cash-out de toda la combinada | Integrada (Sprint 5) | 4 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 | HU-104 | Consultar el cobro anticipado en el historial | Integrada (Sprint 5) | 3 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-105 | Bloquear a un amigo en un partido o selección | Integrada (Sprint 5) | 5 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 | HU-106 | Bloquear a toda la liga en un partido o selección | Integrada (Sprint 5) | 4 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
