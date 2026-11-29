@@ -203,16 +203,16 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-101 | Menos movimiento | Integrada (Sprint 5) | 2 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-102 | Ver la oferta de cash-out de una combinada | Integrada (Sprint 5) | 4 | 3 (Media) | — | — | — | — | — |
 | HU-103 | Confirmar el cash-out de toda la combinada | Integrada (Sprint 5) | 4 | 3 (Media) | — | — | — | — | — |
-| HU-104 | Consultar el cobro anticipado en el historial | Integrada (Sprint 5) | 3 | 3 (Media) | — | — | — | — | — |
-| HU-105 | Bloquear a un amigo en un partido o selección | Integrada (Sprint 5) | 5 | 3 (Media) | — | — | — | — | — |
-| HU-106 | Bloquear a toda la liga en un partido o selección | Integrada (Sprint 5) | 4 | 3 (Media) | — | — | — | — | — |
-| HU-107 | Aplicar y caducar los bloqueos de la liga | Integrada en parte (Sprint 5) | 5 | 3 (Media) | — | — | — | — | — |
-| HU-108 | Consultar la clasificación de una liga | Propuesta | 3 | 3 (Media) | — | — | — | — | — |
-| HU-109 | Ordenar la clasificación y consultar mi puesto | Propuesta | 4 | 3 (Media) | — | — | — | — | — |
-| HU-110 | Mantener la clasificación limitada a los miembros | Propuesta | 3 | 3 (Media) | — | — | — | — | — |
-| HU-111 | Alternar entre mis ligas y la clasificación global | Integrada (Sprint 5) | 4 | 3 (Media) | — | — | — | — | — |
-| HU-112 | Consultar la clasificación global de ligas públicas | Integrada (Sprint 5) | 4 | 3 (Media) | — | — | — | — | — |
-| HU-113 | Cambiar la visibilidad de una liga | Integrada (Sprint 5) | 5 | 3 (Media) | — | — | — | — | — |
+| HU-104 | Consultar el cobro anticipado en el historial | Integrada (Sprint 5) | 3 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-105 | Bloquear a un amigo en un partido o selección | Integrada (Sprint 5) | 5 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-106 | Bloquear a toda la liga en un partido o selección | Integrada (Sprint 5) | 4 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-107 | Aplicar y caducar los bloqueos de la liga | Integrada (Sprint 5) | 5 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-108 | Consultar la clasificación de una liga | Integrada (Sprint 5) | 3 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-109 | Ordenar la clasificación y consultar mi puesto | Integrada (Sprint 5) | 4 | 3 (Media) | 4 | 328 | 24 | 3,8 | 3,9 $ |
+| HU-110 | Mantener la clasificación limitada a los miembros | Integrada (Sprint 5) | 3 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-111 | Alternar entre mis ligas y la clasificación global | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-112 | Consultar la clasificación global de ligas públicas | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-113 | Cambiar la visibilidad de una liga | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-114 | Exportar mi historial | Integrada (Sprint 5) | 2 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-115 | Recordar este navegador | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-116 | Cambiar el correo de mi cuenta | Integrada (Sprint 5) | 5 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
