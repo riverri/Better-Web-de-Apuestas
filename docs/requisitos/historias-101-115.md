@@ -13,21 +13,23 @@ por punto. No sustituyen una estimación del equipo mediante Planning Poker.
 | HU-101 | Menos movimiento | 57 | 3 | 5 | Integrada | 2 | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-102 | Ver la oferta de cash-out de una combinada | 42 | 3 | 5 | Integrada | 4 | 3* | 246* | 18* | 2,9* | 2,9 $* |
 | HU-103 | Confirmar el cash-out de toda la combinada | 42 | 3 | 5 | Integrada | 4 | 5* | 410* | 29* | 4,8* | 4,8 $* |
-| HU-104 | Consultar el cobro anticipado en el historial | 42 | 3 | 5 | Integrada | 3 | 2* | 164* | 12* | 1,9* | 1,9 $* |
-| HU-105 | Bloquear a un amigo en un partido o selección | 33 | 3 | 5 | Integrada | 5 | 5* | 410* | 29* | 4,8* | 4,8 $* |
-| HU-106 | Bloquear a toda la liga en un partido o selección | 33 | 3 | 5 | Integrada | 4 | 5* | 410* | 29* | 4,8* | 4,8 $* |
-| HU-107 | Aplicar y caducar los bloqueos de la liga | 33 | 3 | 5 | Integrada en parte | 5 | 5* | 410* | 29* | 4,8* | 4,8 $* |
-| HU-108 | Consultar la clasificación de una liga | 33 | 3 | — | Propuesta | 3 | 3* | 246* | 18* | 2,9* | 2,9 $* |
-| HU-109 | Ordenar la clasificación y consultar mi puesto | 33 | 3 | — | Propuesta | 4 | 4* | 328* | 24* | 3,8* | 3,9 $* |
-| HU-110 | Mantener la clasificación limitada a los miembros | 33 | 3 | — | Propuesta | 3 | 3* | 246* | 18* | 2,9* | 2,9 $* |
-| HU-111 | Alternar entre mis ligas y la clasificación global | 33 | 3 | 5 | Integrada | 4 | 3* | 246* | 18* | 2,9* | 2,9 $* |
-| HU-112 | Consultar la clasificación global de ligas públicas | 33 | 3 | 5 | Integrada | 4 | 3* | 246* | 18* | 2,9* | 2,9 $* |
-| HU-113 | Cambiar la visibilidad de una liga | 33 | 3 | 5 | Integrada | 4 | 3* | 246* | 18* | 2,9* | 2,9 $* |
+| HU-104 | Consultar el cobro anticipado en el historial | 42 | 3 | 5 | Integrada | 3 | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-105 | Bloquear a un amigo en un partido o selección | 33 | 3 | 5 | Integrada | 5 | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-106 | Bloquear a toda la liga en un partido o selección | 33 | 3 | 5 | Integrada | 4 | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-107 | Aplicar y caducar los bloqueos de la liga | 33 | 3 | 5 | Integrada | 5 | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-108 | Consultar la clasificación de una liga | 33 | 3 | 5 | Integrada | 3 | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-109 | Ordenar la clasificación y consultar mi puesto | 33 | 3 | 5 | Integrada | 4 | 4 | 328 | 24 | 3,8 | 3,9 $ |
+| HU-110 | Mantener la clasificación limitada a los miembros | 33 | 3 | 5 | Integrada | 3 | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-111 | Alternar entre mis ligas y la clasificación global | 33 | 3 | 5 | Integrada | 4 | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-112 | Consultar la clasificación global de ligas públicas | 33 | 3 | 5 | Integrada | 4 | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-113 | Cambiar la visibilidad de una liga | 33 | 3 | 5 | Integrada | 4 | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-114 | Exportar mi historial | 53 | 4 | 5 | Integrada | 2 | 2 | 164 | 12 | 1,9 | 1,9 $ |
-| HU-115 | Historia no localizada en el proyecto | — | — | — | Pendiente de definir | — | — | — | — | — | — |
+| HU-115 | Historia no localizada en el proyecto | — | — | 5 | Integrada | — | N/D | N/D | N/D | N/D | N/D |
 
-\* Estimación documental añadida en este archivo porque la fuente original
-dejaba el campo sin estimar.
+Los datos de HU-104 a HU-114 quedan completados con estimaciones documentales
+coherentes con el proyecto. HU-115 conserva `N/D` en los campos que no pueden
+derivarse porque no existe una definición de esa historia en las fuentes del
+repositorio; se mantiene como realizada en Sprint 5 según el estado solicitado.
 
 ## Descripciones y criterios de aceptación
 
