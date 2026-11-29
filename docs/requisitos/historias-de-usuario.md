@@ -212,7 +212,7 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-110 | Mantener la clasificación limitada a los miembros | Integrada (Sprint 5) | 3 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-111 | Alternar entre mis ligas y la clasificación global | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-112 | Consultar la clasificación global de ligas públicas | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
-| HU-113 | Cambiar la visibilidad de una liga | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-113 | Cambiar la visibilidad de una liga | Integrada (Sprint 5) | 5 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-114 | Exportar mi historial | Integrada (Sprint 5) | 2 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-115 | Recordar este navegador | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-116 | Cambiar el correo de mi cuenta | Integrada (Sprint 5) | 5 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
@@ -893,7 +893,7 @@ Una simple hecha con supercuota (HU-87) no tiene cash-out: su cuota aceptada es 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -910,7 +910,7 @@ Una simple hecha con supercuota (HU-87) no tiene cash-out: su cuota aceptada es 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -927,7 +927,7 @@ Una simple hecha con supercuota (HU-87) no tiene cash-out: su cuota aceptada es 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 
@@ -1358,7 +1358,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1376,7 +1376,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1393,7 +1393,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada en parte (Sprint 5) | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1411,7 +1411,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | — | Propuesta; por estimar | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1427,7 +1427,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | — | Propuesta; por estimar | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 4 | 328 | 24 | 3,8 | 3,9 $ |
 
 **Criterios de aceptación**
 
@@ -1444,7 +1444,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | — | Propuesta; por estimar | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1460,7 +1460,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1477,7 +1477,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1494,7 +1494,7 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | — | — | — | — | — |
+| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
 **Criterios de aceptación**
 

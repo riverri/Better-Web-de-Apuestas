@@ -22,7 +22,7 @@ por punto. No sustituyen una estimación del equipo mediante Planning Poker.
 | HU-110 | Mantener la clasificación limitada a los miembros | 33 | 3 | 5 | Integrada | 3 | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-111 | Alternar entre mis ligas y la clasificación global | 33 | 3 | 5 | Integrada | 4 | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-112 | Consultar la clasificación global de ligas públicas | 33 | 3 | 5 | Integrada | 4 | 3 | 246 | 18 | 2,9 | 2,9 $ |
-| HU-113 | Cambiar la visibilidad de una liga | 33 | 3 | 5 | Integrada | 4 | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-113 | Cambiar la visibilidad de una liga | 33 | 3 | 5 | Integrada | 5 | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-114 | Exportar mi historial | 53 | 4 | 5 | Integrada | 2 | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-115 | Historia no localizada en el proyecto | — | — | 5 | Integrada | — | N/D | N/D | N/D | N/D | N/D |
 
