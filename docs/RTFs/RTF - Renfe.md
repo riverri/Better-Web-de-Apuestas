@@ -114,149 +114,154 @@ La tabla resume cada hallazgo en una frase. Las fichas posteriores conservan
 ### RNFE-01
 
 - **Área:** Historias de usuario.
-- **Hallazgo:** Las épicas se usan como encabezados sin definición formal.
-- **Impacto:** Se pierde la relación entre objetivos e historias hijas.
-- **Acción recomendada:** Definir objetivo, alcance, valor, salida y relación con las historias hijas.
+- **Hallazgo:** Las épicas aparecen como simples encabezados que agrupan varias historias de usuario, pero no tienen una definición formal.
+- **Impacto:** Al no definir la épica como un objetivo con alcance y valor propios, no queda clara la relación de las historias hijas con ella ni se puede gestionar correctamente su evolución.
+- **Acción recomendada:** Definir cada épica con su objetivo, alcance, valor, criterios de salida y relación explícita con las historias hijas. Las dependencias deben expresarse con la épica cuando corresponda.
 
 ### RNFE-02
 
 - **Área:** Historias de usuario.
-- **Hallazgo:** Se expresan dependencias entre historias.
-- **Impacto:** La planificación y el seguimiento se vuelven ambiguos.
-- **Acción recomendada:** Trasladar las dependencias al backlog, a las funcionalidades técnicas o a una matriz de dependencias.
+- **Hallazgo:** Se han establecido dependencias entre historias de usuario.
+- **Impacto:** Una historia deja de representar una unidad independiente de valor y la planificación se vuelve ambigua, porque el cumplimiento de una historia queda condicionado por otra historia.
+- **Acción recomendada:** Eliminar las dependencias entre historias y trasladar las relaciones de orden o las dependencias técnicas al Product Backlog, a las funcionalidades técnicas o a una matriz de dependencias.
 
 ### RNFE-03
 
 - **Área:** Historias de usuario.
-- **Hallazgo:** Algunas historias son demasiado grandes.
-- **Impacto:** Se dificulta estimar, desarrollar y verificar el trabajo del Sprint.
-- **Acción recomendada:** Dividirlas por valor entregable y comportamiento independiente.
+- **Hallazgo:** Algunas historias de usuario tienen un tamaño excesivo.
+- **Impacto:** Una historia grande puede no caber en un Sprint, dificulta la estimación y hace más difícil comprobar si se ha terminado. Además, favorece que los commits sean demasiado generales.
+- **Acción recomendada:** Hacer las historias más pequeñas dividiendo, por ejemplo, los criterios de aceptación que representen comportamientos independientes en historias con usuario, objetivo y valor propios.
 
 ### RNFE-04
 
 - **Área:** Historias de usuario.
-- **Hallazgo:** Hay expresiones generales y criterios ambiguos.
-- **Impacto:** No se puede decidir objetivamente si una historia está terminada.
-- **Acción recomendada:** Redactar resultados observables y condiciones verificables.
+- **Hallazgo:** Se utilizan expresiones generales como «pasos principales» y aparecen criterios de aceptación ambiguos.
+- **Impacto:** No se puede determinar objetivamente si el criterio está hecho o no, ni distinguir entre una implementación completa y una implementación «parcialmente» hecha.
+- **Acción recomendada:** Definir qué representa cada expresión general y redactar criterios con resultados observables, condiciones verificables y una decisión clara de cumplimiento.
 
 ### RNFE-05
 
 - **Área:** Historias de usuario.
-- **Hallazgo:** Algunas descripciones contienen términos técnicos.
-- **Impacto:** Se condiciona la solución y se pierde el punto de vista del usuario.
-- **Acción recomendada:** Reservar la solución técnica para criterios, tareas o funcionalidades.
+- **Hallazgo:** Algunas historias o descripciones utilizan palabras técnicas, como «base de datos».
+- **Impacto:** La historia deja de expresar únicamente la necesidad y el valor para el usuario y condiciona prematuramente la solución que debe elegir el equipo.
+- **Acción recomendada:** No utilizar términos técnicos en la historia ni en su descripción; reservarlos para los criterios de aceptación, las tareas, el diseño o las funcionalidades técnicas del backlog.
 
 ### RNFE-06
 
 - **Área:** Control de versiones.
-- **Hallazgo:** El trabajo está distribuido de forma desigual.
-- **Impacto:** Se concentran conocimiento y riesgo en pocas personas.
-- **Acción recomendada:** Repartir historias, registrar responsables y revisar la distribución.
+- **Hallazgo:** El trabajo no está bien distribuido entre los miembros del equipo.
+- **Impacto:** Se concentra el conocimiento y el riesgo en pocas personas, se dificulta demostrar la contribución de todo el equipo y aumenta la posibilidad de retrasos si una persona no está disponible.
+- **Acción recomendada:** Repartir historias y tareas de forma explícita, registrar responsables y colaboración en el diario y revisar la distribución en cada Sprint Retrospective.
 
 ### RNFE-07
 
 - **Área:** Control de versiones.
-- **Hallazgo:** Algunos commits son demasiado generales.
-- **Impacto:** Disminuye la trazabilidad entre cambio, historia, revisión y prueba.
-- **Acción recomendada:** Usar commits concretos vinculados a una historia.
+- **Hallazgo:** Aunque normalmente los commits corresponden a una historia de usuario, algunos son demasiado generales como consecuencia del tamaño excesivo de las historias.
+- **Impacto:** Se reduce la trazabilidad entre el cambio realizado, la historia, su revisión y sus pruebas.
+- **Acción recomendada:** Mantener un commit o un conjunto pequeño de commits por historia de usuario, con mensajes concretos y referencia a la historia. Para conseguirlo primero hay que corregir el tamaño y la claridad de las historias detectados en RNFE-01 a RNFE-05.
 
 ### RNFE-08
 
 - **Área:** Backlog.
-- **Hallazgo:** El tablero Kanban no está completo ni actualizado.
-- **Impacto:** El estado del trabajo no es inspeccionable.
-- **Acción recomendada:** Completar estados, responsables, fechas y criterios de entrada/salida.
+- **Hallazgo:** La tabla de Kanban o herramienta equivalente no está completa ni actualizada.
+- **Impacto:** El estado real del trabajo, su responsable y su avance no son inspeccionables, por lo que el equipo no dispone de un flujo fiable para gestionar el Sprint.
+- **Acción recomendada:** Completar columnas, historias, responsables, estados, fechas y criterios de entrada y salida, y actualizar la tabla durante el Sprint, no únicamente al finalizarlo.
 
 ### RNFE-09
 
 - **Área:** Backlog.
-- **Hallazgo:** El Product Backlog no descompone las historias en funcionalidades técnicas.
-- **Impacto:** Falta una guía operativa para construir y probar el producto.
-- **Acción recomendada:** Añadir funcionalidades, tareas, pruebas y dependencias.
+- **Hallazgo:** El Product Backlog está incompleto como guía de desarrollo: contiene historias de usuario, pero no transforma cada historia en funcionalidades técnicas que orienten la construcción del software.
+- **Impacto:** El equipo carece de una descomposición operativa para implementar, probar y mantener cada parte del producto, y la relación entre valor de usuario y trabajo técnico queda poco clara.
+- **Acción recomendada:** Añadir para cada historia las funcionalidades técnicas, tareas de implementación, pruebas, dependencias y condiciones de terminado necesarias, sin sustituir la historia ni mezclar la solución técnica con el valor para el usuario.
 
 ### RNFE-10
 
 - **Área:** Gestión de riesgos.
-- **Hallazgo:** Persisten riesgos sobre la distribución del trabajo.
-- **Impacto:** Pueden aparecer retrasos, dependencia de personas y pérdida de conocimiento.
-- **Acción recomendada:** Registrar probabilidad, impacto, responsable, disparador, mitigación y contingencia.
+- **Hallazgo:** Hay riesgos pendientes de corregir, especialmente el relacionado con la repartición del trabajo.
+- **Impacto:** La concentración de tareas puede provocar retrasos, dependencia de una persona y pérdida de conocimiento sobre partes importantes del producto.
+- **Acción recomendada:** Mantener el riesgo en el registro con probabilidad, impacto, responsable, disparador, mitigación y plan de contingencia, y comprobar su evolución durante cada Sprint.
 
 ### RNFE-11
 
 - **Área:** Gestión de riesgos.
-- **Hallazgo:** Las retrospectivas no actualizan riesgos explícitamente.
-- **Impacto:** Las mejoras no se relacionan con la evolución del riesgo.
-- **Acción recomendada:** Añadir una sección de riesgos en cada retrospectiva.
+- **Hallazgo:** Las Sprint Retrospectives no tienen una sección dedicada a actualizar los riesgos.
+- **Impacto:** Las acciones de mejora no quedan conectadas con la evolución de los riesgos y se puede perder información sobre riesgos nuevos o sobre mitigaciones ya ejecutadas.
+- **Acción recomendada:** Incluir en cada retrospectiva una sección «Riesgos» con riesgos nuevos, cambios de probabilidad o impacto, mitigaciones realizadas y acciones que se llevarán al siguiente Sprint.
 
 ### RNFE-12
 
 - **Área:** Gestión de riesgos.
-- **Hallazgo:** La proporción entre riesgos altos y bajos está descompensada.
-- **Impacto:** Se pueden ocultar problemas frecuentes de menor impacto.
-- **Acción recomendada:** Revisar la clasificación con criterios homogéneos y registrar riesgos menores reales.
+- **Hallazgo:** La proporción entre riesgos altos y bajos está algo descompensada y hay demasiados riesgos clasificados como altos frente a riesgos menores.
+- **Impacto:** El registro puede sobrerrepresentar los riesgos graves y ocultar problemas frecuentes de menor impacto que, acumulados, también afectan al proyecto.
+- **Acción recomendada:** Revisar la clasificación con criterios homogéneos de probabilidad e impacto y registrar riesgos menores reales para aproximarse a una distribución tipo Pareto, sin introducir riesgos artificiales solo para equilibrar el listado.
 
 ### RNFE-13
 
 - **Área:** Equipo.
-- **Hallazgo:** No está documentada la distribución de roles.
-- **Impacto:** No quedan claras responsabilidades ni sustituciones.
-- **Acción recomendada:** Publicar y mantener una matriz de roles y responsabilidades.
+- **Hallazgo:** Falta documentar la repartición de roles del equipo.
+- **Impacto:** No queda claro quién actúa como Product Owner, Scrum Master o Developer, ni quién es responsable de cada artefacto, decisión o seguimiento.
+- **Acción recomendada:** Publicar una tabla de roles, responsabilidades y sustituciones, y revisarla cuando cambie la composición o la carga de trabajo del equipo.
 
 ### RNFE-14
 
 - **Área:** Sprint 1 · Planning.
-- **Hallazgo:** El Planning tiene poca extensión y contenido.
-- **Impacto:** No se puede comprobar bien el objetivo, alcance, capacidad y tareas.
-- **Acción recomendada:** Completar objetivo, historias, estimaciones, capacidad, riesgos y Definition of Done.
+- **Hallazgo:** El Sprint Planning del primer Sprint tiene poca extensión y contenido; es necesario revisar si recoge todo lo que se planificó.
+- **Impacto:** No permite comprobar suficientemente el Sprint Goal, el alcance seleccionado, la capacidad del equipo, las tareas, los riesgos ni los criterios de terminado.
+- **Acción recomendada:** Completar el Planning con el objetivo, las historias seleccionadas, estimaciones, capacidad, tareas, riesgos, dependencias y Definition of Done.
 
 ### RNFE-15
 
 - **Área:** Sprint 1 · Review.
-- **Hallazgo:** La Review usa demasiado lenguaje técnico.
-- **Impacto:** Se dificulta inspeccionar el valor entregado y obtener feedback.
-- **Acción recomendada:** Explicar comportamiento y valor; mover detalles técnicos a anexos.
+- **Hallazgo:** La Sprint Review del primer Sprint utiliza demasiado lenguaje técnico; este problema está generalizado en las Reviews de los distintos Sprints.
+- **Impacto:** Los interesados pueden tener dificultades para inspeccionar el incremento, comprender el valor entregado y aportar feedback útil.
+- **Acción recomendada:** Explicar cada resultado mediante comportamiento observable y valor para el usuario, y trasladar los detalles técnicos a anexos o documentos de diseño.
 
 ### RNFE-16
 
 - **Área:** Sprint 1 · Retrospective.
-- **Hallazgo:** La retrospectiva es demasiado escasa.
-- **Impacto:** No quedan claras las causas ni las acciones de mejora.
-- **Acción recomendada:** Registrar hechos, causas, acciones, responsables y fecha de comprobación.
+- **Hallazgo:** La Sprint Retrospective del primer Sprint es demasiado escasa.
+- **Impacto:** No deja evidencia suficiente de qué funcionó, qué falló, por qué ocurrió y qué acción concreta se aplicará para mejorar.
+- **Acción recomendada:** Registrar hechos, causas, acciones priorizadas, responsable y fecha de comprobación.
 
 ### RNFE-17
 
 - **Área:** Sprint 2 · Planning.
-- **Hallazgo:** El Planning tiene poca extensión.
-- **Impacto:** El objetivo del Sprint queda menos trazable.
-- **Acción recomendada:** Añadir objetivo, alcance, capacidad, riesgos, tareas y Definition of Done.
+- **Hallazgo:** El Sprint Planning del segundo Sprint tiene poca extensión y necesita desarrollar mejor sus contenidos.
+- **Impacto:** La intención del Sprint y la relación entre objetivo, alcance y trabajo planificado quedan menos trazables que en los Sprints posteriores.
+- **Acción recomendada:** Ampliar la ficha con Sprint Goal, alcance, capacidad, riesgos, dependencias, tareas y Definition of Done. La Review y la Retrospective del segundo Sprint se consideran correctas.
 
 ### RNFE-18
 
 - **Área:** Sprint 4 · Planning.
-- **Hallazgo:** El Planning es demasiado extenso y técnico.
-- **Impacto:** Se mezcla el objetivo con el diseño y se dificulta la lectura.
-- **Acción recomendada:** Esquematizarlo y trasladar los detalles técnicos a otros documentos.
+- **Hallazgo:** El Sprint Planning del cuarto Sprint es demasiado extenso y contiene detalles técnicos innecesarios.
+- **Impacto:** Se dificulta la lectura y se mezcla el objetivo del Sprint con el diseño de la solución.
+- **Acción recomendada:** Esquematizar el Planning y trasladar la parte técnica detallada a documentos de diseño o tareas. La Review y la Retrospective del cuarto Sprint se consideran correctas, aunque ambas podrían ser algo más breves.
 
 ### RNFE-19
 
 - **Área:** Sprint 4 · Review.
-- **Hallazgo:** La Review es correcta, pero demasiado extensa.
-- **Impacto:** Se dificulta identificar valor, evidencia y decisiones.
-- **Acción recomendada:** Resumir resultado, evidencia, incidencias, feedback y decisiones.
+- **Hallazgo:** La Review es correcta, aunque podría ser algo más breve.
+- **Impacto:** La extensión puede dificultar que los interesados identifiquen rápidamente el valor, la evidencia y las decisiones tomadas.
+- **Acción recomendada:** Resumir cada historia con resultado, evidencia, incidencias, feedback y decisión sobre el Product Backlog.
 
 ### RNFE-20
 
 - **Área:** Sprint 4 · Retrospective.
-- **Hallazgo:** La retrospectiva es correcta, pero demasiado extensa.
-- **Impacto:** Las acciones importantes pueden quedar ocultas.
-- **Acción recomendada:** Separar observaciones, causas y acciones verificables.
+- **Hallazgo:** La retrospectiva es correcta, aunque podría ser algo más breve.
+- **Impacto:** Las acciones importantes pueden quedar ocultas entre explicaciones secundarias.
+- **Acción recomendada:** Separar observaciones, causas y acciones, y cerrar con tres o cuatro compromisos verificables.
 
 ### RNFE-21
 
 - **Área:** Sprint 5 · Planning.
-- **Hallazgo:** El Planning es demasiado extenso y detallado.
-- **Impacto:** Se reduce la claridad del objetivo y del compromiso del Sprint.
-- **Acción recomendada:** Usar una estructura breve con objetivo, historias, capacidad, riesgos y acciones.
+- **Hallazgo:** El Sprint Planning del quinto Sprint es muy extenso y contiene detalles que deberían estar fuera del acta.
+- **Impacto:** Se reduce la claridad del Sprint Goal y se dificulta inspeccionar rápidamente el compromiso del Sprint.
+- **Acción recomendada:** Evitar detalles innecesarios y esquematizar el acta con objetivo, historias, capacidad, riesgos, dependencias, criterios de terminado y acciones de planificación.
+
+### Observaciones sin hallazgo
+
+- **Sprint 3:** el Planning, la Review y la Retrospective se consideraron correctos.
+- **Sprint 2:** la Review y la Retrospective se consideraron correctas; el único hallazgo del Sprint 2 fue la escasa extensión del Planning (RNFE-17).
 
 ## 5. Aspectos positivos
 
