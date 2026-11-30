@@ -30,6 +30,48 @@ informe de una lista de acciones. La referencia de proceso es la Guía Scrum
 2020: el Sprint contiene el Planning, Daily Scrum, Review y Retrospective, y
 los artefactos principales son Product Backlog, Sprint Backlog e Incremento.
 
+### Criterios y referencias aplicados
+
+Para establecer los criterios de revisión también se siguió la documentación
+proporcionada por el profesor en clase, especialmente la relativa a Scrum,
+historias de usuario, Product Backlog, pruebas, gestión de riesgos y revisiones
+técnicas formales. Las referencias complementarias se utilizaron con la
+siguiente función:
+
+- **Historias de usuario, épicas y personas:**
+  [freeCodeCamp — How to Write User Stories, Epics, and Personas](https://www.freecodecamp.org/news/how-to-write-user-stories-epics-pesonas/),
+  para comprobar que las historias expresan actor, necesidad y valor, y que las
+  épicas se definen como objetivos que agrupan historias relacionadas.
+- **Criterios 3C e INVEST:**
+  [Visual Paradigm — 3C and INVEST Guide](https://www.visual-paradigm.com/scrum/3c-and-invest-guide/),
+  para revisar que las historias sean conversables, colaborativas y confirmables
+  y que cumplan los criterios INVEST.
+- **Calidad de historias y tareas:**
+  [XP123 — INVEST in Good Stories and Smart Tasks](https://xp123.com/invest-in-good-stories-and-smart-tasks/),
+  para valorar independencia, negociabilidad, valor, estimabilidad, tamaño
+  reducido y verificabilidad.
+- **Product Backlog y planificación:**
+  [Jeff Patton — The New Backlog](https://jpattonassociates.com/the-new-backlog/),
+  para comprobar que el backlog conecta objetivos, funcionalidades, historias y
+  entregas, en lugar de ser solo una lista de tareas.
+- **Scrum y sus eventos:** la [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html)
+  y [Scrum.org — Introduction to the Sprint](https://www.scrum.org/resources/introduction-sprint),
+  para revisar Product Backlog, Sprint Planning, Daily Scrum, Sprint Review,
+  Sprint Retrospective, Sprint Goal, Sprint Backlog, Incremento y Definition of
+  Done.
+- **Pruebas y TDD:**
+  [Robert C. Martin — The Three Rules of TDD](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd),
+  para comprobar que los criterios de aceptación se pueden verificar mediante
+  pruebas y que el desarrollo mantiene un ciclo de prueba, implementación y
+  refactorización.
+- **Control de versiones:** [Pro Git](https://git-scm.com/book/en/v2), para
+  revisar commits, ramas, integración y trazabilidad de cambios.
+- **Trabajo colaborativo en GitHub:** [GitHub Docs — Hello World](https://docs.github.com/es/get-started/using-github/hello-world),
+  para revisar el uso de repositorios, ramas, commits y pull requests.
+- **Revisión técnica formal:** los documentos proporcionados por el profesor y
+  la referencia de [Formal Technical Reviews](https://gyansanchay.csjmu.ac.in/wp-content/uploads/2023/06/SE-CSE-S307-Notes.pdf),
+  para organizar la lista de hallazgos, el dictamen y el seguimiento de acciones.
+
 ## 3. Artefactos revisados
 
 - Historias de usuario.
@@ -42,33 +84,179 @@ los artefactos principales son Product Backlog, Sprint Backlog e Incremento.
 
 ## 4. Lista de hallazgos
 
-La gravedad se expresa como **alta**, cuando puede comprometer la trazabilidad,
-la planificación o la inspección del trabajo, y **media**, cuando requiere una
-mejora importante pero no impide continuar con el proyecto.
+La tabla resume cada hallazgo en una frase. Las fichas posteriores conservan
+únicamente el área, el hallazgo, su impacto y la acción recomendada.
 
 | ID | Área | Hallazgo | Impacto | Gravedad | Acción recomendada | Responsable |
 |---|---|---|---|---|---|---|
-| RNFE-01 | Historias de usuario | Las épicas no tienen una definición formal y se usan únicamente como encabezados que agrupan historias. | Se pierde la relación entre objetivo de producto, épica e historias dependientes. | Media | Definir cada épica con objetivo, alcance, valor, criterios de salida y relación explícita con sus historias hijas. | Equipo revisado |
-| RNFE-02 | Historias de usuario | Se han expresado dependencias entre historias de usuario. | La planificación y el seguimiento se vuelven ambiguos: una historia no debería depender de otra historia para estar bien definida. | Media | Trasladar las dependencias técnicas o de orden al Product Backlog, a las funcionalidades técnicas o a una matriz de dependencias. | Equipo revisado |
-| RNFE-03 | Historias de usuario | Algunas historias son demasiado grandes y deberían dividirse. | Aumenta el tamaño de los commits, dificulta la estimación y hace menos verificable el cumplimiento en un Sprint. | Alta | Dividir historias por valor entregable; convertir comportamientos independientes en historias separadas cuando tengan usuario, objetivo y criterios propios. | Equipo revisado |
-| RNFE-04 | Historias de usuario | Hay expresiones generales como «pasos principales» y criterios ambiguos. | No se puede determinar de forma objetiva si una historia está terminada o solo parcialmente implementada. | Alta | Sustituir expresiones generales por resultados observables y criterios con condiciones verificables. Evitar estados como «parcialmente» sin indicar qué criterios se cumplen. | Equipo revisado |
-| RNFE-05 | Historias de usuario | Algunas descripciones utilizan términos técnicos, por ejemplo «base de datos». | La historia deja de estar expresada desde el valor del usuario y condiciona prematuramente la solución. | Media | Mantener lenguaje de usuario en la historia y reservar la solución técnica para los criterios, tareas o funcionalidades técnicas. | Equipo revisado |
-| RNFE-06 | Control de versiones | El trabajo no está distribuido de forma equilibrada. | Concentra conocimiento y riesgo en pocas personas y dificulta demostrar la contribución del equipo. | Alta | Repartir historias y tareas de forma explícita, registrar responsable y colaboración en el diario, y revisar la distribución en cada retrospectiva. | Equipo revisado |
-| RNFE-07 | Control de versiones | Algunos commits son demasiado generales. | Se reduce la trazabilidad entre cambio, historia, revisión y prueba. | Media | Mantener, cuando sea posible, un commit o conjunto pequeño de commits por historia de usuario, con mensajes concretos y referencia a la historia. | Equipo revisado |
-| RNFE-08 | Backlog | La tabla Kanban o equivalente no está completa ni actualizada. | El estado real del trabajo no es inspeccionable y el equipo no dispone de un flujo fiable. | Alta | Completar columnas, responsables, estados, fechas y criterios de entrada/salida; actualizarla durante el Sprint y no solo al final. | Product Owner y equipo |
-| RNFE-09 | Backlog | El Product Backlog está incompleto como guía técnica: contiene historias, pero no transforma cada una en funcionalidades o tareas técnicas. | El equipo carece de una descomposición operativa para construir, probar y mantener el producto. | Alta | Añadir funcionalidades técnicas, tareas de implementación, pruebas y dependencias sin sustituir las historias de usuario ni mezclar solución con valor. | Product Owner y equipo |
-| RNFE-10 | Gestión de riesgos | Persisten riesgos relacionados con la distribución del trabajo. | La concentración de trabajo puede provocar retrasos, dependencia de una persona y pérdida de conocimiento. | Alta | Añadir el riesgo al registro con probabilidad, impacto, responsable, disparador, mitigación y contingencia; revisarlo en cada Sprint. | Scrum Master y equipo |
-| RNFE-11 | Gestión de riesgos | Las retrospectivas no tienen una sección específica para actualizar riesgos. | Las decisiones de mejora no se conectan con la evolución del riesgo del proyecto. | Media | Incorporar en cada retrospectiva un apartado «Riesgos»: riesgos nuevos, cambios de exposición, mitigaciones ejecutadas y acciones para el siguiente Sprint. | Scrum Master |
-| RNFE-12 | Gestión de riesgos | La proporción entre riesgos altos y bajos está descompensada. | El registro puede estar sobrerrepresentando riesgos graves y ocultar problemas frecuentes de menor impacto. | Media | Revisar la clasificación con criterios homogéneos de probabilidad e impacto y registrar también riesgos menores siguiendo la regla de Pareto, sin introducir riesgos artificiales. | Equipo revisado |
-| RNFE-13 | Equipo | No está documentada la repartición de roles. | No queda claro quién actúa como Product Owner, Scrum Master, Developers, responsable de un artefacto o responsable de cada seguimiento. | Alta | Publicar una tabla de roles, responsabilidades y sustituciones; revisarla cuando cambie la composición o la carga del equipo. | Equipo revisado |
-| RNFE-14 | Sprint 1 · Planning | La planificación tiene poca extensión y contenido. | No permite comprobar suficientemente el Sprint Goal, el alcance seleccionado, la capacidad, las tareas ni los criterios de terminado. | Media | Completar el Planning con objetivo, historias seleccionadas, estimaciones, capacidad, tareas, riesgos, dependencias y Definition of Done. | Equipo revisado |
-| RNFE-15 | Sprint 1 · Review | La Review utiliza demasiado lenguaje técnico. | Se dificulta que los interesados inspeccionen el incremento y aporten feedback sobre el valor entregado. | Media | Explicar el incremento desde el comportamiento observable y el valor para el usuario; dejar los detalles técnicos como anexo. | Product Owner y equipo |
-| RNFE-16 | Sprint 1 · Retrospective | La retrospectiva es demasiado escasa. | No deja evidencia suficiente de qué funcionó, qué falló ni qué acción concreta se aplicará. | Media | Registrar hechos, causas, acciones priorizadas, responsable y fecha de comprobación. | Scrum Master |
-| RNFE-17 | Sprint 2 · Planning | La planificación tiene poca extensión. | La intención del Sprint queda menos trazable que la de los Sprints posteriores. | Media | Ampliar la ficha con Sprint Goal, alcance, capacidad, riesgos, tareas y Definition of Done. | Equipo revisado |
-| RNFE-18 | Sprint 4 · Planning | La planificación es demasiado extensa y contiene detalles técnicos innecesarios. | Se dificulta la lectura y se mezcla el objetivo del Sprint con el diseño de la solución. | Media | Esquematizar la planificación y mover la información técnica detallada a documentos de diseño o tareas. | Equipo revisado |
-| RNFE-19 | Sprint 4 · Review | La Review es correcta, pero algo extensa. | El resultado se vuelve menos accesible para interesados que necesitan conocer valor, evidencia y decisiones. | Media | Resumir cada historia con resultado, evidencia, incidencias, feedback y decisión sobre el Product Backlog. | Product Owner y equipo |
-| RNFE-20 | Sprint 4 · Retrospective | La retrospectiva es correcta, pero algo extensa. | Las acciones importantes pueden quedar ocultas entre explicaciones secundarias. | Media | Separar observaciones, causas y acciones; cerrar con tres o cuatro compromisos verificables. | Scrum Master |
-| RNFE-21 | Sprint 5 · Planning | La planificación es demasiado extensa y contiene detalles que deberían estar fuera del acta. | Reduce la claridad del Sprint Goal y dificulta la inspección rápida del compromiso. | Media | Usar una estructura breve: objetivo, historias, capacidad, riesgos, dependencias, criterios de terminado y acciones de planificación. | Equipo revisado |
+| RNFE-01 | Historias de usuario | Las épicas se usan como encabezados sin definición formal. | Se pierde la relación entre objetivos e historias hijas. | Media | Definir objetivo, alcance, valor, salida y relación con las historias. | Equipo revisado |
+| RNFE-02 | Historias de usuario | Se expresan dependencias entre historias. | La planificación y el seguimiento se vuelven ambiguos. | Media | Trasladar dependencias al backlog, funcionalidades técnicas o matriz de dependencias. | Equipo revisado |
+| RNFE-03 | Historias de usuario | Algunas historias son demasiado grandes. | Se dificulta estimar, desarrollar y verificar el trabajo del Sprint. | Alta | Dividirlas por valor entregable y comportamiento independiente. | Equipo revisado |
+| RNFE-04 | Historias de usuario | Hay expresiones generales y criterios ambiguos. | No se puede decidir objetivamente si una historia está terminada. | Alta | Redactar resultados observables y condiciones verificables. | Equipo revisado |
+| RNFE-05 | Historias de usuario | Algunas descripciones contienen términos técnicos. | Se condiciona la solución y se pierde el punto de vista del usuario. | Media | Reservar la solución técnica para criterios, tareas o funcionalidades. | Equipo revisado |
+| RNFE-06 | Control de versiones | El trabajo está distribuido de forma desigual. | Se concentran conocimiento y riesgo en pocas personas. | Alta | Repartir historias, registrar responsables y revisar la distribución. | Equipo revisado |
+| RNFE-07 | Control de versiones | Algunos commits son demasiado generales. | Disminuye la trazabilidad entre cambio, historia, revisión y prueba. | Media | Usar commits concretos vinculados a una historia. | Equipo revisado |
+| RNFE-08 | Backlog | El tablero Kanban no está completo ni actualizado. | El estado del trabajo no es inspeccionable. | Alta | Completar estados, responsables, fechas y criterios de entrada/salida. | Product Owner y equipo |
+| RNFE-09 | Backlog | El Product Backlog no descompone las historias en funcionalidades técnicas. | Falta una guía operativa para construir y probar el producto. | Alta | Añadir funcionalidades, tareas, pruebas y dependencias. | Product Owner y equipo |
+| RNFE-10 | Gestión de riesgos | Persisten riesgos sobre la distribución del trabajo. | Pueden aparecer retrasos, dependencia de personas y pérdida de conocimiento. | Alta | Registrar probabilidad, impacto, responsable, disparador, mitigación y contingencia. | Scrum Master y equipo |
+| RNFE-11 | Gestión de riesgos | Las retrospectivas no actualizan riesgos explícitamente. | Las mejoras no se relacionan con la evolución del riesgo. | Media | Añadir una sección de riesgos en cada retrospectiva. | Scrum Master |
+| RNFE-12 | Gestión de riesgos | La proporción entre riesgos altos y bajos está descompensada. | Se pueden ocultar problemas frecuentes de menor impacto. | Media | Revisar la clasificación con criterios homogéneos y registrar riesgos menores reales. | Equipo revisado |
+| RNFE-13 | Equipo | No está documentada la distribución de roles. | No quedan claras responsabilidades ni sustituciones. | Alta | Publicar y mantener una matriz de roles y responsabilidades. | Equipo revisado |
+| RNFE-14 | Sprint 1 · Planning | El Planning tiene poca extensión y contenido. | No se puede comprobar bien el objetivo, alcance, capacidad y tareas. | Media | Completar objetivo, historias, estimaciones, capacidad, riesgos y Definition of Done. | Equipo revisado |
+| RNFE-15 | Sprint 1 · Review | La Review usa demasiado lenguaje técnico. | Se dificulta inspeccionar el valor entregado y obtener feedback. | Media | Explicar comportamiento y valor; mover detalles técnicos a anexos. | Product Owner y equipo |
+| RNFE-16 | Sprint 1 · Retrospective | La retrospectiva es demasiado escasa. | No quedan claras las causas ni las acciones de mejora. | Media | Registrar hechos, causas, acciones, responsables y fecha de comprobación. | Scrum Master |
+| RNFE-17 | Sprint 2 · Planning | El Planning tiene poca extensión. | El objetivo del Sprint queda menos trazable. | Media | Añadir objetivo, alcance, capacidad, riesgos, tareas y Definition of Done. | Equipo revisado |
+| RNFE-18 | Sprint 4 · Planning | El Planning es demasiado extenso y técnico. | Se mezcla el objetivo con el diseño y se dificulta la lectura. | Media | Esquematizarlo y trasladar los detalles técnicos a otros documentos. | Equipo revisado |
+| RNFE-19 | Sprint 4 · Review | La Review es correcta, pero demasiado extensa. | Se dificulta identificar valor, evidencia y decisiones. | Media | Resumir resultado, evidencia, incidencias, feedback y decisiones. | Product Owner y equipo |
+| RNFE-20 | Sprint 4 · Retrospective | La retrospectiva es correcta, pero demasiado extensa. | Las acciones importantes pueden quedar ocultas. | Media | Separar observaciones, causas y acciones verificables. | Scrum Master |
+| RNFE-21 | Sprint 5 · Planning | El Planning es demasiado extenso y detallado. | Se reduce la claridad del objetivo y del compromiso del Sprint. | Media | Usar una estructura breve con objetivo, historias, capacidad, riesgos y acciones. | Equipo revisado |
+
+### RNFE-01
+
+- **Área:** Historias de usuario.
+- **Hallazgo:** Las épicas se usan como encabezados sin definición formal.
+- **Impacto:** Se pierde la relación entre objetivos e historias hijas.
+- **Acción recomendada:** Definir objetivo, alcance, valor, salida y relación con las historias hijas.
+
+### RNFE-02
+
+- **Área:** Historias de usuario.
+- **Hallazgo:** Se expresan dependencias entre historias.
+- **Impacto:** La planificación y el seguimiento se vuelven ambiguos.
+- **Acción recomendada:** Trasladar las dependencias al backlog, a las funcionalidades técnicas o a una matriz de dependencias.
+
+### RNFE-03
+
+- **Área:** Historias de usuario.
+- **Hallazgo:** Algunas historias son demasiado grandes.
+- **Impacto:** Se dificulta estimar, desarrollar y verificar el trabajo del Sprint.
+- **Acción recomendada:** Dividirlas por valor entregable y comportamiento independiente.
+
+### RNFE-04
+
+- **Área:** Historias de usuario.
+- **Hallazgo:** Hay expresiones generales y criterios ambiguos.
+- **Impacto:** No se puede decidir objetivamente si una historia está terminada.
+- **Acción recomendada:** Redactar resultados observables y condiciones verificables.
+
+### RNFE-05
+
+- **Área:** Historias de usuario.
+- **Hallazgo:** Algunas descripciones contienen términos técnicos.
+- **Impacto:** Se condiciona la solución y se pierde el punto de vista del usuario.
+- **Acción recomendada:** Reservar la solución técnica para criterios, tareas o funcionalidades.
+
+### RNFE-06
+
+- **Área:** Control de versiones.
+- **Hallazgo:** El trabajo está distribuido de forma desigual.
+- **Impacto:** Se concentran conocimiento y riesgo en pocas personas.
+- **Acción recomendada:** Repartir historias, registrar responsables y revisar la distribución.
+
+### RNFE-07
+
+- **Área:** Control de versiones.
+- **Hallazgo:** Algunos commits son demasiado generales.
+- **Impacto:** Disminuye la trazabilidad entre cambio, historia, revisión y prueba.
+- **Acción recomendada:** Usar commits concretos vinculados a una historia.
+
+### RNFE-08
+
+- **Área:** Backlog.
+- **Hallazgo:** El tablero Kanban no está completo ni actualizado.
+- **Impacto:** El estado del trabajo no es inspeccionable.
+- **Acción recomendada:** Completar estados, responsables, fechas y criterios de entrada/salida.
+
+### RNFE-09
+
+- **Área:** Backlog.
+- **Hallazgo:** El Product Backlog no descompone las historias en funcionalidades técnicas.
+- **Impacto:** Falta una guía operativa para construir y probar el producto.
+- **Acción recomendada:** Añadir funcionalidades, tareas, pruebas y dependencias.
+
+### RNFE-10
+
+- **Área:** Gestión de riesgos.
+- **Hallazgo:** Persisten riesgos sobre la distribución del trabajo.
+- **Impacto:** Pueden aparecer retrasos, dependencia de personas y pérdida de conocimiento.
+- **Acción recomendada:** Registrar probabilidad, impacto, responsable, disparador, mitigación y contingencia.
+
+### RNFE-11
+
+- **Área:** Gestión de riesgos.
+- **Hallazgo:** Las retrospectivas no actualizan riesgos explícitamente.
+- **Impacto:** Las mejoras no se relacionan con la evolución del riesgo.
+- **Acción recomendada:** Añadir una sección de riesgos en cada retrospectiva.
+
+### RNFE-12
+
+- **Área:** Gestión de riesgos.
+- **Hallazgo:** La proporción entre riesgos altos y bajos está descompensada.
+- **Impacto:** Se pueden ocultar problemas frecuentes de menor impacto.
+- **Acción recomendada:** Revisar la clasificación con criterios homogéneos y registrar riesgos menores reales.
+
+### RNFE-13
+
+- **Área:** Equipo.
+- **Hallazgo:** No está documentada la distribución de roles.
+- **Impacto:** No quedan claras responsabilidades ni sustituciones.
+- **Acción recomendada:** Publicar y mantener una matriz de roles y responsabilidades.
+
+### RNFE-14
+
+- **Área:** Sprint 1 · Planning.
+- **Hallazgo:** El Planning tiene poca extensión y contenido.
+- **Impacto:** No se puede comprobar bien el objetivo, alcance, capacidad y tareas.
+- **Acción recomendada:** Completar objetivo, historias, estimaciones, capacidad, riesgos y Definition of Done.
+
+### RNFE-15
+
+- **Área:** Sprint 1 · Review.
+- **Hallazgo:** La Review usa demasiado lenguaje técnico.
+- **Impacto:** Se dificulta inspeccionar el valor entregado y obtener feedback.
+- **Acción recomendada:** Explicar comportamiento y valor; mover detalles técnicos a anexos.
+
+### RNFE-16
+
+- **Área:** Sprint 1 · Retrospective.
+- **Hallazgo:** La retrospectiva es demasiado escasa.
+- **Impacto:** No quedan claras las causas ni las acciones de mejora.
+- **Acción recomendada:** Registrar hechos, causas, acciones, responsables y fecha de comprobación.
+
+### RNFE-17
+
+- **Área:** Sprint 2 · Planning.
+- **Hallazgo:** El Planning tiene poca extensión.
+- **Impacto:** El objetivo del Sprint queda menos trazable.
+- **Acción recomendada:** Añadir objetivo, alcance, capacidad, riesgos, tareas y Definition of Done.
+
+### RNFE-18
+
+- **Área:** Sprint 4 · Planning.
+- **Hallazgo:** El Planning es demasiado extenso y técnico.
+- **Impacto:** Se mezcla el objetivo con el diseño y se dificulta la lectura.
+- **Acción recomendada:** Esquematizarlo y trasladar los detalles técnicos a otros documentos.
+
+### RNFE-19
+
+- **Área:** Sprint 4 · Review.
+- **Hallazgo:** La Review es correcta, pero demasiado extensa.
+- **Impacto:** Se dificulta identificar valor, evidencia y decisiones.
+- **Acción recomendada:** Resumir resultado, evidencia, incidencias, feedback y decisiones.
+
+### RNFE-20
+
+- **Área:** Sprint 4 · Retrospective.
+- **Hallazgo:** La retrospectiva es correcta, pero demasiado extensa.
+- **Impacto:** Las acciones importantes pueden quedar ocultas.
+- **Acción recomendada:** Separar observaciones, causas y acciones verificables.
+
+### RNFE-21
+
+- **Área:** Sprint 5 · Planning.
+- **Hallazgo:** El Planning es demasiado extenso y detallado.
+- **Impacto:** Se reduce la claridad del objetivo y del compromiso del Sprint.
+- **Acción recomendada:** Usar una estructura breve con objetivo, historias, capacidad, riesgos y acciones.
 
 ## 5. Aspectos positivos
 
@@ -138,3 +326,24 @@ de seguimiento o actualizarse formalmente el dictamen.
 - [ISO/IEC 20246:2017 — Work Product Reviews](https://www.iso.org/standard/69142.html):
   referencia para documentar revisiones de productos de trabajo y confirmar el
   cierre de las acciones.
+- [How to Write User Stories, Epics, and Personas — freeCodeCamp](https://www.freecodecamp.org/news/how-to-write-user-stories-epics-pesonas/):
+  referencia para redactar historias, épicas y personas desde la perspectiva
+  del usuario.
+- [3C and INVEST Guide — Visual Paradigm](https://www.visual-paradigm.com/scrum/3c-and-invest-guide/):
+  criterios 3C e INVEST para valorar la calidad de las historias de usuario.
+- [INVEST in Good Stories and Smart Tasks — XP123](https://xp123.com/invest-in-good-stories-and-smart-tasks/):
+  referencia para historias independientes, negociables, valiosas, estimables,
+  pequeñas y comprobables.
+- [The New Backlog — Jeff Patton](https://jpattonassociates.com/the-new-backlog/):
+  referencia para organizar el backlog como un mapa de producto y mantener la
+  relación entre objetivos, funcionalidades e historias.
+- [Pro Git](https://git-scm.com/book/en/v2): documentación de referencia para
+  commits, ramas, integración y trazabilidad del trabajo en Git.
+- [Hello World — GitHub Docs](https://docs.github.com/es/get-started/using-github/hello-world):
+  referencia para repositorios, ramas, commits y pull requests en GitHub.
+- [The Three Rules of TDD — Robert C. Martin](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd):
+  referencia para relacionar pruebas, implementación incremental y criterios
+  verificables.
+- **Documentos proporcionados por el profesor en sus clases:** material docente
+  utilizado como referencia para el proceso Scrum, las revisiones técnicas
+  formales y la gestión de los productos de trabajo.
