@@ -9,8 +9,7 @@
 | Estado | Historias | Criterios | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Hechas | 46 | 100 | 189 | 15.323 | 1.102 | 180 | 180 $ |
-| Integradas | 57 (sin estimar: 9) | 167 | 173 | 14.186 | 1.023 | 166 | 167 $ |
-| Propuestas | 3 (sin estimar: 3) | 10 | 0 | 0 | 0 | 0 | 0 $ |
+| Integradas | 60 | 177 | 217 | 17.794 | 1.283 | 209 | 209 $ |
 | Descartadas | 10 | 13 | 29 | 0 | 0 | 0 | 0 $ |
 
 Las descartadas Won't conservan sus puntos, pero no tienen líneas, horas ni coste. Las líneas de cada historia son estimadas a partir de sus puntos.
