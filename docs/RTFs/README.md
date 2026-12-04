@@ -16,7 +16,7 @@ Cada revisión va en su propio archivo, con la fecha y lo que se revisa en el no
 
 | Fecha | Proyecto revisado | Revisores | Dictamen | Documentos |
 |---|---|---|---|---|
-| 26/11/2026 | Renfe (Sergio Vázquez y Rodrigo Antequera) | Carlos Jurado y Carlos Martín-Salas | — | [RTF](RTF%20-%20Renfe.md) |
+| 26/11/2026 | Renfe (Sergio Vázquez y Rodrigo Antequera) | Carlos Jurado y Carlos Martín-Salas | Aceptada con cambios sin necesidad de una reunion posterior | [RTF](RTF%20-%20Renfe.md) |
 | 29–30/11/2026 | Planificador de Estudios (Grupo 6, commit `6169443`) | David Peñaranda y Jaime Martin | Aceptar con modificaciones, sin nueva RTF | [Informe](2026-11-29-rtf-planificador-de-estudios.pdf) · [Acta de la reunión](2026-11-30-acta-rtf-planificador-de-estudios.md) |
 
 ## Plantilla del acta
