@@ -10,6 +10,8 @@
 ## Sprint Backlog
 Se recopila en la siguiente tabla nuestras previsiones para este Sprint:
 
+> **Cómo se estimó:** en horas por tarea, como en el Sprint 3. Es el primer sprint en el que se apuntan las horas reales y se comparan con las estimadas: 35,3 h reales frente a 32 h estimadas. El total se acerca, pero las filas fallan mucho en los dos sentidos (el grafo del equipo, 1 h estimada frente a 5,5 h reales; HU-85, 3 h estimadas frente a 0,2 h reales): estimamos bien la programación con IA y mal lo que era nuevo para nosotros. Ver la [reflexión sobre las estimaciones](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md#reflexión-sobre-las-estimaciones).
+
 | Historia o tarea | Horas Reales | Horas estimadas |
 |---|---|---|
 | Desarrollo de las historias HU-63 a HU-68 (mercados de prediccion y valores) | 10h | 8h |

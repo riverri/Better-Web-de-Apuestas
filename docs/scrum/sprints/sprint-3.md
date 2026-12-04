@@ -9,6 +9,8 @@
 
 El sprint no tiene historias de usuario nuevas: son tareas para entender el código, arreglar errores y completar la documentación, así que no llevan puntos.
 
+> **Cómo se estimó:** es la primera planificación en **horas**: cada tarea lleva sus horas estimadas, 20 en total, con un responsable por tarea. Las tareas no tienen puntos porque no son historias de usuario; la única historia, HU-54, vale 2 puntos. No se apuntaron las horas reales, así que no se puede comparar. Ver la [reflexión sobre las estimaciones](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md#reflexión-sobre-las-estimaciones).
+
 | Issue | Tarea | Puntos | Horas estimadas | Responsable |
 |---|---|---:|---:|---|
 | — | Comentar el código para saber con certeza lo que ha hecho la IA | — | 3 | David Ortega |
