@@ -47,26 +47,27 @@ Las horas estimadas son las «horas con IA» de cada historia en [historias-de-u
 - **_fecha_:**
 
 ## Sprint Review (_fecha_)
-- **Historias completadas:**
-- **Historias no completadas (vuelven al Product Backlog):**
+- **Historias completadas:** En este Sprint se realizaron 30 HU, que son más que el número inicial de 16 HU planificadas
+- **Historias no completadas (vuelven al Product Backlog):** Ninguna se han realizado todas las HU propuestas para el proyecto
 - **Horas reales frente a estimadas:**
-- **Comentarios del Product Owner:**
+
+Como ya ha sido mencionado en el Sprint Planning el equipo contaba con un Sprint más para terminar el proyecto, por ello cuando fuimos notificados de que este sería el último Sprint se decidió desarrollar todas las HU que estaban planificadas para estos dos últimos Sprints (Sabemos que en SCRUM se planifica Sprint a Sprint, pero como eran los dos últimos, todo lo que no se había planificado para este Sprint se había dejado para el siguiente o descartado ) para dejar terminado y cerrado el proyecto y para dar la oportunidad de participar a aquellos miembros que habían realizado menos tareas durante los Sprints precedentes. Por todo ello, somos conscientes de que este Sprint conllevó una carga de trabajo descompensada con los realizados con anterioridad.
 
 ## Sprint Retrospective (_fecha_)
 
 ### Seguimiento de las acciones del Sprint 4
 | Acción | ¿Se cumplió? |
 |---|---|
-| | |
-
+| Notificar de los cambios al resto del grupo | Sí, gracias al grafo en línea, a la creación de issues y a las actualizaciones via mensajes de texto se cree que el equipo ha logrado tener una buena comunicación y noción de lo que ocurría en el proyecto |
+| Consciencia del uso de la IA | No se ha llegado a tener una idea precisa de las tareas realizadas por la IA sin embargo se ha reducido el número de commits realizados por la IA sin revisión humana y se ha procurado que todos los nuevos cambios hayan sido confirmados por un humano aunque eso no corrige el problema general |
 ### Seguimiento de riesgos
 | Riesgo | Cambio | Por qué | Acción |
 |---|---|---|---|
 | 8 · Conflictos al integrar cambios | Se materializó | El 21/11 se fusionaron cinco PR en un orden distinto del previsto: el baccarat no llegó a `main` y su migración quedó detrás de otra ya aplicada (ver abajo, I-01 en [Revisión de fallos](../../wiki/Revisión-de-fallos.md#al-integrar)) | Un PR cada vez, sin PR apilados, y el número de migración se revisa justo antes de fusionar |
 
-### Qué fue bien y qué mejorar
+**Nota:** El resto de cambios en los riesgos y sus variaciones fueron anotados en la nueva versión de la gestión de riesgos como fue sugerido por los grupos que nos realizaron las pertinentes RFTs, este riego se deja notado aquí pues es especialmente relevante para desarrollo del proyecto pues refleja un riesgo que se hizo real. Este se detallará en la siguiente sección
 
-> *Texto redactado por la IA (Claude) a partir de lo que pasó; el equipo puede personalizarlo.*
+### Qué fue bien y qué mejorar (Desorden de los Pull Requests)
 
 **Mejorar: PR fusionados en desorden (21/11).** Quedaban cinco PR de código listos: el arreglo del cash-out (#138), la liga fantasy (#133, migración V27), la vuelta del casino (#125), el baccarat (#132, migración V26) y los anuncios y movimientos (#131). El orden previsto era casino → baccarat → fantasy, pero se fusionaron en otro orden debido a un despiste por pate de uno de los miembros :
 
@@ -79,7 +80,7 @@ Además, los PR del casino y de los anuncios añadían una tarjeta en el mismo h
 
 **Qué fue bien:** el CI y las pruebas permitieron comprobar la combinación antes de fusionarla. El fallo quedó en ramas y no llegó a producción.
 
-### Acciones de mejora para el Sprint 6
+### Acciones de mejora para un hipotético Sprint 6
 | Acción | Responsable | Cómo se comprueba |
 |---|---|---|
 | Fusionar los PR de uno en uno: el siguiente solo cuando el CI de `main` del anterior esté en verde | Quien fusiona | Historial de `main` y de Actions |
