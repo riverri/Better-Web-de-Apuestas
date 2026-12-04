@@ -68,3 +68,43 @@ Puntos de historia de cada sprint, sacados de las [actas de los sprints](sprints
 - No cuentan HU-102 a HU-107 ni HU-111 a HU-113, integradas el 20/11 pero sin estimar.
 - **Lectura:** el burndown cae de golpe en vez de seguir la línea ideal porque las historias se integraron en bloques grandes y no una a una. Es la misma señal que el defecto B-03 de la revisión interna (pull requests muy grandes).
 - Para el Sprint 6: apuntar en cada daily los puntos pendientes, en el acta del sprint, con esta tabla.
+
+## Reflexión sobre las estimaciones
+
+> *Texto redactado por la IA (Claude) a partir de las actas, los commits y la teoría (tema 9); el equipo puede personalizarlo.*
+
+### Cómo empezamos
+
+En el Sprint 1 no estimamos de verdad. Pusimos puntos de historia (Fibonacci) a cada iteración, pero las doce iteraciones las hizo la misma persona con IA en dos días (1 y 2 de octubre): 214 puntos y 44 historias. Esos puntos no medían el esfuerzo del equipo, solo lo que la IA sacaba en una tarde, y la velocidad que salió no servía para planificar nada (ver [arriba](#velocidad-por-sprint)). Además, el resto del equipo no supo hasta el 6/10, más o menos, todo lo que ya estaba hecho. La retrospectiva del [Sprint 1](sprints/sprint-1.md) dice que la planificación «se quedó corta», cuando lo que pasó de verdad es que no estimamos.
+
+### El punto de inflexión
+
+En la presentación en clase, el profesor nos dijo que las historias no tenían estimación de coste ni prioridades. Lo apuntamos como objetivo del [Sprint 2](sprints/sprint-2.md) («lo que nos comentó el profe en la presentación»):
+
+- **16/10:** se añadió la prioridad del 1 al 5 a cada historia.
+- **20/10:** se cambió la forma de estimar. Primero, puntos más horas sin IA y con IA según un porcentaje fijo. El mismo día lo sustituimos por un [modelo con datos medidos](../requisitos/historias-de-usuario.md#estimación):
+  - tamaño en puntos y en líneas de código (82 líneas por punto);
+  - horas sin IA con tres valores PERT (25/15/8 líneas por hora), y COCOMO básico para comprobar;
+  - horas con IA separadas en cuatro partes: dirigir a la IA, revisar el código, comprobar los criterios y corregir fallos;
+  - coste de la IA en tokens y dólares, unos 11,8 $ por cada mil líneas.
+
+Desde el Sprint 3 planificamos en horas y no con la velocidad.
+
+### Qué hicimos mal, sabiendo lo que sabemos ahora
+
+1. **Estimamos después de construir.** El modelo del 20/10 se calibró con el código que ya existía: las líneas se contaron, no se predijeron, y los puntos de las historias hechas se copiaron de las actas. La teoría dice que retrasar la estimación la hace más precisa, pero también que la estimación es la entrada de la planificación. Una estimación hecha cuando el trabajo ya está terminado no sirve para planificar.
+2. **No cerramos el ciclo estimación → planificación → seguimiento.** En el Sprint 2 nos propusimos apuntar las horas reales y compararlas con las estimadas, y no lo hicimos ni en el Sprint 2 ni en el 3. La primera comparación real es la del [Sprint 4](sprints/sprint-4.md): 35,3 h reales frente a 32 h estimadas. Sin datos reales no se puede volver a estimar, así que nuestra «información histórica» es casi toda de referencia y no nuestra.
+3. **El total parecía bueno, pero las filas fallaban mucho.** El 10 % de desviación del Sprint 4 parece un acierto, pero sale de errores que se compensan: el grafo del equipo llevó 5,5 h frente a 1 h estimada, y HU-85 llevó 0,2 h frente a 3 h. Estimamos bien la programación con IA, que ya conocíamos, y mal lo nuevo: las herramientas, el despliegue y la coordinación.
+4. **No comparamos los métodos entre sí.** La teoría pide estimar por dos o tres métodos y aceptar el resultado solo si la diferencia está dentro del 20 %. Nuestro modelo da unas 1.100 h sin IA, unos 6,3 meses-persona, y COCOMO da 42 meses-persona. Es una diferencia enorme, y en vez de preguntarnos si el ámbito o la productividad estaban mal, despachamos COCOMO como «techo».
+5. **No hicimos Planning Poker con todo el equipo.** Quedó como acción de mejora en el Sprint 1 y no se cumplió en el Sprint 2. La mayoría de las estimaciones las calculó un script o una persona sola, así que no reflejan la opinión del equipo, que es justo lo que aporta estimar en puntos.
+6. **El coste de la IA está incompleto.** Medirlo fue una buena idea, pero sale de una sola sesión, deja fuera la documentación y las presentaciones, y usa precios de la API aunque pagamos una suscripción fija.
+
+### Qué haríamos desde el principio
+
+- Estimar en puntos entre todos (Planning Poker) **antes** de empezar cada sprint, y comprometer solo lo que quepa en las horas del equipo.
+- Apuntar las horas reales de cada tarea al cerrarla, aunque sea de forma aproximada, para tener datos propios desde el Sprint 1.
+- Estimar aparte lo que es nuevo para nosotros (herramientas, despliegue, aprender Spring) con tres valores, porque es donde más nos equivocamos.
+- Contrastar dos métodos (puntos frente a descomposición por tareas) y revisar el ámbito si se separan más de un 20 %.
+- Medir la IA desde el primer día como un recurso más: horas de dirigir y revisar, y coste.
+
+La lección principal es que con IA el trabajo deja de ser escribir código y pasa a ser leerlo, revisarlo y coordinarse. Eso es lo que había que estimar desde el principio, y lo descubrimos a mitad del proyecto.
