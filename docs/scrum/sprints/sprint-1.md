@@ -12,6 +12,8 @@
 - Añadir licencias, documentación y la wiki donde tengamos registro de cada uno de los Sprints.
 - Desarrollar una primera versión del MVP que contenga las especificaciones detalladas en el Sprint Backlog.
 
+> **Cómo se estimó:** los objetivos del sprint no se estimaron. Los puntos de historia se pusieron después, al planificar cada iteración, y los decidió una sola persona que desarrolló con IA. Por eso la velocidad del sprint (214 puntos) no sirve para planificar los siguientes. Ver la [reflexión sobre las estimaciones](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md#reflexión-sobre-las-estimaciones).
+
 ## Sprint Backlog
 Se ha dividido en dos secciones: una para lo que se tenía previsto desarrollar en este Sprint (que corresponde con lo que se ha decidido que formará el MVP) y otra para lo que se desarrolló de manera adicional a lo planeado.
 

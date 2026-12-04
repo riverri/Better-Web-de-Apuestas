@@ -10,6 +10,8 @@
 - Completar las historias de usuario con las estimaciones de coste y prioridades entre ellas (lo que nos comentó el profe en la presentación).
 - Búsqueda/creación de una API (probablemente con IA) que actualice los resultados deportivos sobre los que se basan nuestras apuestas (e intentar que eso se produzca en tiempo real).
 
+> **Cómo se estimó:** los objetivos del sprint siguen sin estimación, y la retrospectiva lo reconoce. Este es el **punto de inflexión**: tras el comentario del profesor en la presentación, estimar pasa a ser un objetivo del propio sprint. El 16/10 se añade una prioridad del 1 al 5 a cada historia y el 20/10 un [modelo de estimación](https://github.com/riverri/IS1/blob/main/docs/requisitos/historias-de-usuario.md#estimación) con puntos, líneas de código, horas sin IA y con IA y coste de la IA. Ver la [reflexión sobre las estimaciones](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md#reflexión-sobre-las-estimaciones).
+
 
 ## Sprint Backlog (según el repositorio)
 | Objetivo de la planificación | Qué se hizo | Dónde |

@@ -43,10 +43,21 @@ Columnas: `Product Backlog` → `Sprint Backlog` → `En curso` → `En revisió
 
 ## Estimación
 - **Puntos de historia**, que son relativos y no equivalen a horas. Escala Fibonacci: 1, 2, 3, 5, 8, 13, 20.
-- Técnica: **Planning Poker**. El PO explica la historia, cada miembro elige carta en secreto y se revelan a la vez. Si hay mucha diferencia, los extremos explican su voto y se repite.
+- Técnica prevista: **Planning Poker**. El PO explica la historia, cada miembro elige carta en secreto y se revelan a la vez. Si hay mucha diferencia, los extremos explican su voto y se repite. **No llegó a aplicarse:** quedó como acción de mejora en el Sprint 1 y no se cumplió. En la práctica, los puntos se pusieron sin votación del equipo, y desde el Sprint 3 se planifica con las horas del [modelo de estimación](../requisitos/historias-de-usuario.md#estimación).
 - Una historia de más de 13 puntos es demasiado grande y se divide.
 - **Velocidad** = puntos terminados por sprint. La del Sprint 1 no sirve para planificar porque casi todo el código se hizo con IA en dos días; hasta tener la de un sprint normal, se planifica con las horas estimadas de cada historia (ver [métricas](metricas.md)).
 - Seguimiento con un **burndown**: puntos pendientes por día del sprint.
+
+### Cómo cambió la forma de estimar
+
+| Sprint | Unidad | Método | Quién estimaba | Comparación con lo real |
+|---|---|---|---|---|
+| [1](sprints/sprint-1.md) | Puntos por iteración | Ninguno al planificar el sprint; puntos puestos en cada iteración | Una persona, que desarrolló con IA | No; la velocidad (214) no sirve para planificar |
+| [2](sprints/sprint-2.md) | — | Los objetivos no se estimaron; estimar fue un objetivo del sprint (prioridades el 16/10, modelo de horas y coste de la IA el 20/10) | — | No |
+| [3](sprints/sprint-3.md) | Horas por tarea | Horas estimadas por tarea (20 h) | No consta en el acta | No; no se apuntaron las horas reales |
+| [4](sprints/sprint-4.md) | Horas por tarea | Horas estimadas por tarea (32 h) | No consta en el acta | Sí: 35,3 h reales. El total se acerca, pero las filas fallan mucho |
+
+El Sprint 5 se añadirá cuando esté cerrado. Qué hicimos mal y qué haríamos desde el principio está en la [reflexión sobre las estimaciones](metricas.md#reflexión-sobre-las-estimaciones).
 
 ## Priorización
 Método **MoSCoW** (Must / Should / Could / Won't), indicado en el [Product Backlog](product-backlog.md). El MVP son los **Must**.
