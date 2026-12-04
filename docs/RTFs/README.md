@@ -12,6 +12,13 @@ Cada revisión va en su propio archivo, con la fecha y lo que se revisa en el no
 | 28/11/2026 | Revisión técnica interna: requisitos, proceso, historial de Git, configuración y código (`main`, commit `7ef7f34`) | Jing Li (del equipo) | Aceptado con modificaciones (15 defectos: 3 altos) | [Seguimiento de los defectos](2026-11-28-seguimiento-revision-interna.md) |
 | 28/11/2026 | Historias de usuario y gestión de riesgos | Grupo 3 de la asignatura | — | [Informe](Revisi%C3%B3n%20grupo%203%20(5).pdf) |
 
+## RTF que hemos hecho a otros equipos
+
+| Fecha | Proyecto revisado | Revisores | Dictamen | Documentos |
+|---|---|---|---|---|
+| 26/11/2026 | Renfe (Sergio Vázquez y Rodrigo Antequera) | Carlos Jurado y Carlos Martín-Salas | — | [RTF](RTF%20-%20Renfe.md) |
+| 29–30/11/2026 | Planificador de Estudios (Grupo 6, commit `6169443`) | David Peñaranda y Jaime Martin | Aceptar con modificaciones, sin nueva RTF | [Informe](2026-11-29-rtf-planificador-de-estudios.pdf) · [Acta de la reunión](2026-11-30-acta-rtf-planificador-de-estudios.md) |
+
 ## Plantilla del acta
 
 ```markdown
