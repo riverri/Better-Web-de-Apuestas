@@ -1,11 +1,11 @@
 # Diseño: diagramas UML
 
-Diagramas del sistema tal como está implementado (actualizados en octubre de 2026, con la revisión de fallos y la recuperación de contraseña). Están escritos en [Mermaid](https://mermaid.js.org/), que GitHub dibuja directamente al abrir este archivo. Para editarlos se puede usar el editor de <https://mermaid.live>.
+Diagramas del sistema tal como está implementado (actualizados en diciembre de 2026, con toda la ampliación que hay en `main`: casino, anuncios, movimientos, predicciones, criptomonedas, cash-out, quiniela, liga fantasy, retos, bloqueos de liga, seguimiento y cambio de correo). Están escritos en [Mermaid](https://mermaid.js.org/), que GitHub dibuja directamente al abrir este archivo. Para editarlos se puede usar el editor de <https://mermaid.live>.
 
 1. [Casos de uso](#1-casos-de-uso)
 2. [Arquitectura por capas](#2-arquitectura-por-capas)
-3. [Modelo del dominio (clases)](#3-modelo-del-dominio-clases)
-4. [Estados de un evento, una apuesta y un mercado](#4-estados)
+3. [Modelo del dominio (clases)](#3-modelo-del-dominio-clases) y [juegos entre jugadores y seguimiento](#juegos-entre-jugadores-y-seguimiento)
+4. [Estados de un evento, una apuesta, un mercado, un reto y una quiniela](#4-estados)
 5. [Secuencia: apostar una combinada](#5-secuencia-apostar-una-combinada)
 6. [Secuencia: resolver un partido](#6-secuencia-resolver-un-partido)
 7. [Modelo de datos](#7-modelo-de-datos)
@@ -21,6 +21,7 @@ flowchart LR
     usuario(["👤 Usuario"])
     creador(["👤 Creador de apuestas"])
     api(["🌐 API football-data.org"])
+    coingecko(["🌐 API CoinGecko"])
 
     subgraph sistema [Web de apuestas]
         direction TB
@@ -46,15 +47,41 @@ flowchart LR
         cu16(["Sincronizar partidos, resultados y plantillas (HU-21, HU-25, HU-50)"])
         cu21(["Resolver y pagar las apuestas (HU-25, HU-30)"])
         cu22(["Calcular las cuotas (HU-03, HU-20)"])
+        cu23(["Ver anuncios de otras secciones (HU-60, HU-62)"])
+        cu24(["Jugar al casino: ruleta, blackjack y baccarat (HU-56, HU-57, HU-58, HU-74)"])
+        cu25(["Comprar y vender en mercados de predicción (HU-64 a HU-68)"])
+        cu26(["Comprar y vender criptomonedas y ver mi cartera (HU-69 a HU-72)"])
+        cu27(["Cobrar una apuesta antes de tiempo (HU-75, HU-102 a HU-104)"])
+        cu28(["Echar un boleto de la quiniela (HU-79)"])
+        cu29(["Equipo fantasy: fichar y ver la clasificación (HU-81, HU-82, HU-83)"])
+        cu30(["Retar a otro jugador 1 contra 1 (HU-89)"])
+        cu31(["Bloquear a un amigo o a la liga en un partido (HU-105 a HU-107)"])
+        cu32(["Clasificación de mis ligas y de las ligas públicas (HU-111 a HU-113)"])
+        cu33(["Seguir equipos favoritos, alertas y evolución de la cuota (HU-86, HU-90, HU-91)"])
+        cu34(["Logros, ranking por juego y estadísticas por competición (HU-84, HU-88, HU-96)"])
+        cu35(["Correos: premio y resumen semanal (HU-77, HU-92)"])
+        cu36(["Exportar mi historial en CSV (HU-114)"])
+        cu37(["Ver mis movimientos del saldo (HU-55)"])
+        cu38(["Cambiar mi correo y recordar el navegador (HU-115, HU-116)"])
+        cu39(["Configurar el casino y las criptomonedas (HU-59, HU-73)"])
+        cu40(["Gestionar anuncios (HU-61)"])
+        cu41(["Crear, cerrar, anular y resolver mercados de predicción (HU-63, HU-66)"])
+        cu42(["Montar y repartir quinielas (HU-78, HU-80)"])
+        cu43(["Riesgo por evento, supercuotas y beneficio diario (HU-76, HU-87, HU-95)"])
+        cu44(["Actualizar los precios de las criptomonedas (HU-69)"])
     end
 
     usuario -- «hereda» --> visitante
     creador -- «hereda» --> visitante
 
-    visitante --- cu1 & cu2 & cu3 & cu4
+    visitante --- cu1 & cu2 & cu3 & cu4 & cu23
     usuario --- cu5 & cu6 & cu7 & cu8 & cu9 & cu10 & cu17 & cu18 & cu19
+    usuario --- cu24 & cu25 & cu26 & cu27 & cu28 & cu29 & cu30
+    usuario --- cu31 & cu32 & cu33 & cu34 & cu35 & cu36 & cu37 & cu38
     creador --- cu11 & cu12 & cu13 & cu14 & cu15 & cu20
+    creador --- cu39 & cu40 & cu41 & cu42 & cu43
     api --- cu16
+    coingecko --- cu44
 
     cu1 -. «include» .-> cu22
     cu5 -. «include» .-> cu22
@@ -62,11 +89,15 @@ flowchart LR
     cu16 -. «include» .-> cu21
     cu9 -. «extend» .-> cu21
     cu7 -. «extend» .-> cu8
+    cu27 -. «extend» .-> cu8
+    cu35 -. «extend» .-> cu21
+    cu26 -. «include» .-> cu44
 ```
 
 - **«hereda»** es una generalización: el usuario y el creador pueden hacer todo lo del visitante. El creador hereda del visitante y no del usuario porque no puede apostar ni entrar en ligas.
 - **«include»**: el caso de uso siempre usa el otro (apostar siempre calcula las cuotas; introducir un resultado siempre resuelve las apuestas).
-- **«extend»**: el caso de uso amplía el otro solo a veces (el aviso solo sale si la apuesta cambia de estado; cancelar o cambiar el importe se hace desde *Mis apuestas*).
+- **«extend»**: el caso de uso amplía el otro solo a veces (el aviso y el correo de premio solo salen si la apuesta cambia de estado; cancelar, cambiar el importe o cobrar antes de tiempo se hace desde *Mis apuestas*).
+- Comprar o vender criptomonedas siempre usa un precio reciente de CoinGecko; si el guardado ha caducado, se pide uno nuevo.
 
 ## 2. Arquitectura por capas
 
@@ -77,24 +108,26 @@ flowchart TB
     navegador["Navegador (HTML generado con Thymeleaf + CSS)"]
 
     subgraph presentacion [Presentación]
-        controladores["Controladores Spring MVC<br/>EventosController · ApuestaController · BoletoController<br/>MercadosController · LigasController · GestionController · CasaController…"]
+        controladores["Controladores Spring MVC<br/>EventosController · ApuestaController · BoletoController<br/>MercadosController · LigasController · RetosController · GestionController<br/>CasinoController · QuinielaController · FantasyController · SeguimientoController…"]
         plantillas["Plantillas Thymeleaf<br/>templates/*.html"]
     end
 
     subgraph negocio [Lógica de negocio]
-        servicios["Servicios<br/>ApuestaService · BoletoService · ResolucionService<br/>CalculadoraCuotas · RankingService · LigaService · CuentasCasaService…"]
-        dominio["Entidades del dominio<br/>Apuesta · Seleccion · Evento · Equipo · Mercado · Liga · Usuario…"]
+        servicios["Servicios<br/>ApuestaService · BoletoService · ResolucionService · CalculadoraCuotas<br/>RankingService · LigaService · RetoService · CuentasCasaService · RiesgoService<br/>CasinoService · QuinielaService · FantasyService · AlertasService…"]
+        dominio["Entidades del dominio<br/>Apuesta · Seleccion · Evento · Equipo · Mercado · Liga · Reto · Quiniela · Partida · Usuario…"]
     end
 
     subgraph datos [Acceso a datos]
         repositorios["Repositorios Spring Data JPA"]
-        flyway["Migraciones Flyway<br/>V1 … V29"]
+        flyway["Migraciones Flyway<br/>V1 … V40"]
         h2[("Base de datos<br/>H2 en local (./datos/apuestas)<br/>PostgreSQL en el servidor")]
     end
 
     seguridad["Spring Security<br/>login, roles USUARIO / CREADOR"]
     api["API football-data.org"]
-    programada["SincronizacionProgramada<br/>cada 30 minutos"]
+    coingecko["API CoinGecko"]
+    programada["Tareas programadas<br/>sincronización cada 30 min, precios,<br/>alertas, resumen semanal, keep-alive"]
+    cache["Cachés de consultas<br/>ranking, fantasy… (se vacían al cambiar las entidades)"]
 
     navegador -->|HTTP| seguridad --> controladores
     controladores --> plantillas
@@ -104,16 +137,26 @@ flowchart TB
     flyway --> h2
     programada --> servicios
     servicios -->|RestClient| api
+    servicios -->|RestClient| coingecko
+    servicios --> cache
 ```
 
 | Paquete | Contenido |
 |---|---|
-| `usuarios` | Registro, inicio de sesión, cuenta, saldo y recargas |
+| `usuarios` | Registro con correo confirmado, inicio de sesión, recordar el navegador, cuenta, cambio de correo, saldo, recargas y movimientos del saldo |
 | `equipos` | Competiciones, equipos, deportes y forma |
 | `eventos` | Eventos, catálogo, ficha de equipo y cara a cara |
-| `cuotas` | Algoritmo de cuotas (calidad, forma y volumen) y otros tipos de apuesta |
-| `apuesta` | Apuestas, selecciones, boleto, resolución, límites, ranking, cuentas de la casa y avisos de apuestas |
-| `ligas` | Ligas privadas con código de invitación |
+| `cuotas` | Algoritmo de cuotas (calidad, forma y volumen), otros tipos de apuesta e historial de cuotas |
+| `apuesta` | Apuestas, selecciones, boleto, resolución, cash-out, supercuotas, límites, juego responsable, ranking, logros, riesgo y cuentas de la casa, correos y exportación |
+| `ligas` | Ligas privadas y públicas, clasificación, retos 1 contra 1 y bloqueos |
+| `casino` | Ruleta, blackjack y baccarat, con su configuración |
+| `anuncios` | Anuncios de otras secciones y sus clics |
+| `prediccion` | Mercados de predicción de sí o no (LMSR) |
+| `cripto` | Criptomonedas a precio real, compra, venta y cartera |
+| `quiniela` | Quinielas, sus partidos y los boletos |
+| `fantasy` | Equipos fantasy, fichajes y puntos |
+| `seguimiento` | Equipos favoritos y alertas de cuota |
+| `cache` | Cachés de consultas costosas y su invalidación |
 | `mercados` | Mercados a largo plazo y sus candidatos |
 | `notificaciones` | Avisos a los usuarios |
 | `gestion` | Panel del creador de apuestas |
@@ -131,6 +174,7 @@ classDiagram
     class Usuario {
         -long version
         -String email
+        -boolean emailVerificado
         -String nombre
         -String passwordHash
         -Rol rol
@@ -140,6 +184,8 @@ classDiagram
         -BigDecimal limiteSemanal
         -LocalDateTime pausaHasta
         -boolean eliminado
+        -boolean correosActivados
+        -boolean resumenSemanal
         +cargar(importe, tipo, concepto, ahora)
         +abonar(importe, tipo, concepto, ahora)
         +ajustar(diferencia, tipo, concepto, ahora)
@@ -202,6 +248,11 @@ classDiagram
         +cambiar(...)
         +getVentajaRuleta() BigDecimal
         +getVentajaBlackjack() BigDecimal
+    }
+
+    class ManoBaccarat {
+        +jugar(azar)$ ManoBaccarat
+        +ganador() ApuestaBaccarat
     }
 
     class ManoBlackjack {
@@ -289,6 +340,7 @@ classDiagram
     class CasinoService {
         <<service>>
         +girarRuleta(email, tipo, numero, importe) Partida
+        +jugarBaccarat(email, apuesta, importe) Partida
         +empezarBlackjack(email, importe) Partida
         +pedir(email, id) Partida
         +plantarse(email, id) Partida
@@ -339,6 +391,8 @@ classDiagram
         -String fase
         -Long idExterno
         -boolean suspendidoPorApi
+        -boolean resultadoManual
+        -boolean fechaManual
         +admiteApuestas(ahora) bool
         +finalizar(resultado)
         +finalizarConMarcador(local, visitante)
@@ -350,11 +404,14 @@ classDiagram
     }
 
     class Apuesta {
+        -long version
         -BigDecimal importe
+        -BigDecimal importeInicial
         -BigDecimal cuota
         -EstadoApuesta estado
         -BigDecimal pagado
         -LocalDateTime fecha
+        -LocalDateTime fechaCobroAnticipado
         +anadir(evento, pronostico, cuota)
         +anadir(evento, especial, cuota)
         +anadir(candidato, cuota)
@@ -362,6 +419,7 @@ classDiagram
         +resolver(mercado, ganador)
         +anular(evento)
         +cancelar(ahora)
+        +cobrarAnticipado(importe, ahora)
         +cambiarImporte(nuevo, cuotas, ahora)
         +getGananciaPotencial() BigDecimal
     }
@@ -398,6 +456,7 @@ classDiagram
         -BigDecimal importeMaximo
         -int maxSelecciones
         -boolean juegoResponsable
+        -BigDecimal alertaRiesgo
         +comprobarImporte(importe)
         +comprobarSelecciones(n)
     }
@@ -408,6 +467,25 @@ classDiagram
         -boolean usado
         +valido(ahora) bool
         +usar()
+    }
+
+    class TokenVerificacionCorreo {
+        -String hash
+        -LocalDateTime caduca
+        -boolean usado
+    }
+
+    class CambioCorreoPendiente {
+        -String hash
+        -String nuevoEmail
+        -LocalDateTime caduca
+        -boolean usado
+    }
+
+    class RegistroPendiente {
+        -String email
+        -String tokenHash
+        -LocalDateTime caduca
     }
 
     class Notificacion {
@@ -440,6 +518,7 @@ classDiagram
         -String nombre
         -String codigo
         -LocalDateTime creada
+        -boolean publica
         +esMiembro(usuario) bool
         +esCreador(usuario) bool
     }
@@ -464,6 +543,7 @@ classDiagram
     ClicAnuncio "*" --> "0..1" Usuario : pulsado por
     Partida "*" --> "1" Usuario : juega
     Partida ..> ManoBlackjack : guarda en estadoJuego
+    CasinoService ..> ManoBaccarat : juega de una vez
     CasinoService ..> ConfiguracionCasino : límites y reglas
     CasinoService ..> Partida : crea y paga
     PosicionPrediccion "*" --> "1" MercadoPrediccion : en
@@ -478,6 +558,9 @@ classDiagram
     CoinGeckoCliente ..|> FuentePrecios
     FuentePrecios ..> Criptomoneda : precio real
     TokenRecuperacion "*" --> "1" Usuario : recupera
+    TokenVerificacionCorreo "*" --> "1" Usuario : confirma el correo
+    CambioCorreoPendiente "*" --> "1" Usuario : cambia el correo
+    RegistroPendiente ..> Usuario : al confirmar crea
     Liga "*" --> "1" Usuario : creador
     Liga "*" --> "*" Usuario : miembros
     Seleccion "*" --> "0..1" Especial : tipo
@@ -498,7 +581,7 @@ classDiagram
     Boleto ..> Apuesta : al confirmar crea
 ```
 
-**Enumerados:** `Posicion` (PORTERO, DEFENSA, CENTROCAMPISTA, DELANTERO), `Deporte` (FUTBOL, BALONCESTO, TENIS, AUTOMOVILISMO, MOTOCICLISMO), `Forma` (MUY_MALA … MUY_BUENA), `Rol` (USUARIO, CREADOR), `Resultado` (LOCAL, EMPATE, VISITANTE), `Especial` (doble oportunidad, goles y ambos marcan), `EstadoEvento`, `EstadoApuesta`, `EstadoSeleccion`, `EstadoMercado`, `Ubicacion` (secciones donde sale un anuncio y a las que lleva) y `TipoMovimiento` (BIENVENIDA, RECARGA, APUESTA, PREMIO, DEVOLUCION, CORRECCION, BAJA, SALDO_INICIAL).
+**Enumerados:** `Posicion` (PORTERO, DEFENSA, CENTROCAMPISTA, DELANTERO), `Deporte` (FUTBOL, BALONCESTO, TENIS, AUTOMOVILISMO, MOTOCICLISMO), `Forma` (MUY_MALA … MUY_BUENA), `Rol` (USUARIO, CREADOR), `Resultado` (LOCAL, EMPATE, VISITANTE), `Especial` (doble oportunidad, goles y ambos marcan), `EstadoEvento`, `EstadoApuesta` (ACTIVA, GANADA, PERDIDA, ANULADA, CANCELADA, COBRADA), `EstadoSeleccion`, `EstadoMercado`, `TipoJuego` (RULETA, BLACKJACK, BACCARAT), `EstadoPartida`, `EstadoReto`, `EstadoQuiniela`, `Ubicacion` (secciones donde sale un anuncio y a las que lleva) y `TipoMovimiento` (uno por cada forma de mover el saldo: bienvenida, recarga, apuesta, subida de importe, premio, devolución, corrección, cobro anticipado, casino, predicción, cripto, quiniela, reto, bloqueo de liga, baja y saldo inicial).
 
 **Decisiones de diseño:**
 - **Una apuesta simple es una combinada de una sola selección,** así hay una única forma de guardar, pagar y mostrar las apuestas.
@@ -512,7 +595,134 @@ classDiagram
 - **En las criptomonedas solo el precio es real:** se descarga de CoinGecko (`FuentePrecios`, que las pruebas sustituyen por una falsa) y 1 monedita = 1 €. La casa hace de contrapartida, como en el casino. Un precio solo sirve unos minutos y se comprueba que no haya cambiado al confirmar, para que nadie compre sabiendo ya que ha subido. La llamada a la API va fuera de la transacción. La cantidad se redondea hacia abajo y la comisión hacia arriba. Lo comprado cuenta en el juego responsable, pero la cartera no cuenta en el ranking (que mira el saldo).
 - **El casino es un módulo de juego genérico ligero:** `Partida` guarda lo común (quién, cuánto, cómo acabó) y `CasinoService` hace el cobro, el pago, los límites y el juego responsable una sola vez; cada juego solo aporta sus reglas (`ApuestaRuleta`, `ManoBlackjack`). El azar lo decide el servidor y la mano de blackjack se guarda en la partida, nunca en el navegador.
 - **Los anuncios son datos, no código:** el creador decide en Gestión qué se promociona y dónde; las plantillas solo pintan el que elige `AnunciosAdvice` en la cabecera común, y el azar (`RandomGenerator`) se inyecta como el reloj.
+- **El cobro anticipado (cash-out) cierra la apuesta entera en el estado COBRADA:** se abona la oferta una sola vez y se guarda la fecha. Para calcular la oferta no cuenta el volumen del propio jugador en esos eventos, así nadie puede mover su propia oferta con otras apuestas (#134).
+- **Las cuentas nuevas no existen hasta confirmar el correo:** el registro queda en `RegistroPendiente` y solo al abrir el enlace se crea el `Usuario`. Cambiar el correo sigue el mismo camino con `CambioCorreoPendiente`.
 - **Eliminar una cuenta la anonimiza en lugar de borrarla:** desaparecen el email, el nombre y los avisos, pero la fila se conserva para que las apuestas ya hechas sigan cuadrando.
+
+### Juegos entre jugadores y seguimiento
+
+Clases de la ampliación que relacionan a los jugadores entre sí o con los partidos. `Usuario`, `Evento`, `Equipo`, `Jugador` y `Liga` son las del diagrama anterior.
+
+```mermaid
+classDiagram
+    direction LR
+
+    class Usuario
+    class Evento
+    class Equipo
+    class Jugador
+    class Liga
+
+    class Supercuota {
+        -Resultado resultado
+        -BigDecimal cuota
+        -BigDecimal importeMaximo
+        -LocalDateTime hasta
+        -LocalDateTime creada
+    }
+
+    class CuotaHistorica {
+        -LocalDateTime fecha
+        -BigDecimal local
+        -BigDecimal empate
+        -BigDecimal visitante
+    }
+
+    class Reto {
+        -long version
+        -Resultado pronosticoRetador
+        -Resultado pronosticoRetado
+        -BigDecimal importe
+        -EstadoReto estado
+        -LocalDateTime creado
+        +getBote() BigDecimal
+        +rival(usuario) Usuario
+    }
+
+    class BloqueoLiga {
+        -String alcance
+        -String destinatarioKey
+        -LocalDateTime creada
+    }
+
+    class Quiniela {
+        -long version
+        -String nombre
+        -BigDecimal precio
+        -BigDecimal comision
+        -EstadoQuiniela estado
+        -LocalDateTime creada
+        +admiteBoletos(ahora) bool
+        +bote(pagado) BigDecimal
+    }
+
+    class PartidoQuiniela {
+        -int orden
+    }
+
+    class BoletoQuiniela {
+        -String pronosticos
+        -BigDecimal pagado
+        -Integer aciertos
+        -BigDecimal premio
+        -boolean devuelto
+        -LocalDateTime fecha
+        +pronostico(orden) Resultado
+    }
+
+    class EquipoFantasy {
+        -long version
+        -String nombre
+        -LocalDateTime creado
+        +huecos(posicion) int
+        +motivoParaNoFichar(jugador) String
+    }
+
+    class FichajeFantasy {
+        -Posicion posicion
+        -String nombreJugador
+        -BigDecimal precio
+        -LocalDateTime desde
+        -LocalDateTime hasta
+    }
+
+    class AlertaCuota {
+        -Resultado resultado
+        -BigDecimal cuota
+        -LocalDateTime creada
+        -LocalDateTime avisada
+    }
+
+    class EquipoFavorito
+
+    Supercuota "*" --> "1" Evento : mejora la cuota de
+    CuotaHistorica "*" --> "1" Evento : evolución de la cuota
+    Reto "*" --> "1" Usuario : retador
+    Reto "*" --> "1" Usuario : retado
+    Reto "*" --> "0..1" Usuario : ganador
+    Reto "*" --> "1" Evento : sobre
+    BloqueoLiga "*" --> "1" Liga : en
+    BloqueoLiga "*" --> "1" Usuario : creador
+    BloqueoLiga "*" --> "0..1" Usuario : objetivo (nadie = toda la liga)
+    BloqueoLiga "*" --> "1" Evento : en el partido
+    Quiniela "1" *-- "*" PartidoQuiniela : partidos
+    PartidoQuiniela "*" --> "1" Evento
+    BoletoQuiniela "*" --> "1" Quiniela : en
+    BoletoQuiniela "*" --> "1" Usuario : de
+    EquipoFantasy "0..1" --> "1" Usuario : de
+    EquipoFantasy "1" *-- "*" FichajeFantasy : fichajes
+    FichajeFantasy "*" --> "0..1" Jugador : jugador
+    FichajeFantasy "*" --> "1" Equipo : club
+    AlertaCuota "*" --> "1" Usuario : de
+    AlertaCuota "*" --> "1" Evento : en
+    EquipoFavorito "*" --> "1" Usuario : de
+    EquipoFavorito "*" --> "1" Equipo : sigue
+```
+
+- **Un fichaje fantasy guarda desde y hasta cuándo** estuvo el jugador en el equipo, así los puntos de cada jornada se cuentan solo para quien lo tenía entonces. Guarda también el nombre, la posición y el club, por si el jugador desaparece de la plantilla en la API.
+- **Un reto guarda el dinero de los dos** hasta que se resuelve el partido: se lo lleva quien acierta y, si el partido se anula o nadie acierta, se devuelve a cada uno lo que puso.
+- **Una quiniela reparte el bote** (lo pagado por los boletos menos la comisión) a partes iguales entre los boletos con más aciertos cuando se han jugado todos sus partidos; si nadie acierta ninguno, se devuelve el precio de todos los boletos.
+- **Un bloqueo de liga sin objetivo afecta a toda la liga.** Su coste se apunta en las cuentas de la casa y se devuelve si se anula el partido.
 
 ## 4. Estados
 
@@ -543,12 +753,14 @@ stateDiagram-v2
     ACTIVA --> GANADA : todas las selecciones acertadas o anuladas
     ACTIVA --> PERDIDA : falla una selección
     ACTIVA --> ANULADA : se anulan todas (se devuelve)
+    ACTIVA --> COBRADA : cobro anticipado (cash-out)
     GANADA --> PERDIDA : corrección de resultado
     PERDIDA --> GANADA : corrección de resultado
     GANADA --> [*]
     PERDIDA --> [*]
     ANULADA --> [*]
     CANCELADA --> [*]
+    COBRADA --> [*]
 ```
 
 Cada paso a GANADA, PERDIDA o ANULADA crea un aviso para el usuario (HU-37).
@@ -569,6 +781,34 @@ stateDiagram-v2
 ```
 
 Un mercado abierto deja de admitir apuestas al llegar su fecha de cierre aunque siga en ABIERTO.
+
+### Reto 1 contra 1
+
+```mermaid
+stateDiagram-v2
+    [*] --> PENDIENTE : retar (se cobra al retador)
+    PENDIENTE --> ACEPTADO : el retado acepta (se le cobra)
+    PENDIENTE --> RECHAZADO : rechazar o retirar (se devuelve al retador)
+    PENDIENTE --> DEVUELTO : el partido termina sin aceptar
+    ACEPTADO --> RESUELTO : uno acierta (se lleva el bote)
+    ACEPTADO --> DEVUELTO : partido anulado o nadie acierta
+    RESUELTO --> DEVUELTO : corrección de resultado
+    DEVUELTO --> RESUELTO : corrección de resultado
+    RESUELTO --> [*]
+    DEVUELTO --> [*]
+    RECHAZADO --> [*]
+```
+
+### Quiniela
+
+```mermaid
+stateDiagram-v2
+    [*] --> ABIERTA : el creador la monta
+    ABIERTA --> REPARTIDA : jugados todos los partidos, se reparte el bote
+    ABIERTA --> ANULADA : anular (se devuelven los boletos)
+    REPARTIDA --> [*]
+    ANULADA --> [*]
+```
 
 ## 5. Secuencia: apostar una combinada
 
@@ -677,11 +917,33 @@ erDiagram
     USUARIO ||--o{ LIGA : crea
     LIGA ||--o{ LIGA_MIEMBRO : tiene
     USUARIO ||--o{ LIGA_MIEMBRO : "es miembro"
+    USUARIO ||--o{ TOKEN_VERIFICACION_CORREO : "confirma el correo"
+    USUARIO ||--o{ CAMBIO_CORREO_PENDIENTE : "cambia el correo"
+    EVENTO ||--o{ SUPERCUOTA : "mejora"
+    EVENTO ||--o{ CUOTA_HISTORICA : "evolución"
+    USUARIO ||--o{ RETO : "reta o es retado"
+    EVENTO ||--o{ RETO : "sobre"
+    LIGA ||--o{ BLOQUEO_LIGA : tiene
+    USUARIO ||--o{ BLOQUEO_LIGA : "crea o recibe"
+    EVENTO ||--o{ BLOQUEO_LIGA : "en"
+    QUINIELA ||--|{ PARTIDO_QUINIELA : tiene
+    EVENTO ||--o{ PARTIDO_QUINIELA : "es"
+    QUINIELA ||--o{ BOLETO_QUINIELA : recibe
+    USUARIO ||--o{ BOLETO_QUINIELA : echa
+    USUARIO ||--o| EQUIPO_FANTASY : tiene
+    EQUIPO_FANTASY ||--o{ FICHAJE_FANTASY : ficha
+    JUGADOR |o--o{ FICHAJE_FANTASY : "es"
+    EQUIPO ||--o{ FICHAJE_FANTASY : "club"
+    USUARIO ||--o{ ALERTA_CUOTA : pone
+    EVENTO ||--o{ ALERTA_CUOTA : "en"
+    USUARIO ||--o{ EQUIPO_FAVORITO : sigue
+    EQUIPO ||--o{ EQUIPO_FAVORITO : "es"
 
     USUARIO {
         bigint id PK
         bigint version "bloqueo optimista"
         varchar email UK
+        boolean email_verificado
         varchar nombre
         varchar password_hash
         enum rol
@@ -691,18 +953,24 @@ erDiagram
         numeric limite_semanal
         timestamp pausa_hasta
         boolean eliminado
+        boolean correos_activados
+        boolean resumen_semanal
     }
     APUESTA {
         bigint id PK
+        bigint version
         bigint usuario_id FK
         numeric importe
+        numeric importe_inicial
         numeric cuota
         enum estado
         numeric pagado
         timestamp fecha
+        timestamp fecha_cobro_anticipado
     }
     SELECCION {
         bigint id PK
+        bigint version
         bigint apuesta_id FK
         bigint evento_id FK "nulo en largo plazo"
         enum pronostico "nulo en largo plazo o especial"
@@ -724,6 +992,8 @@ erDiagram
         varchar fase
         bigint id_externo UK
         boolean suspendido_por_api
+        boolean resultado_manual "la API no lo pisa"
+        boolean fecha_manual
     }
     EQUIPO {
         bigint id PK
@@ -751,6 +1021,7 @@ erDiagram
         varchar codigo UK
         bigint creador_id FK
         timestamp creada
+        boolean publica
     }
     LIGA_MIEMBRO {
         bigint liga_id PK
@@ -925,8 +1196,130 @@ erDiagram
         numeric importe_maximo
         integer max_selecciones
         boolean juego_responsable
+        numeric alerta_riesgo
+    }
+    TOKEN_VERIFICACION_CORREO {
+        bigint id PK
+        bigint usuario_id FK
+        varchar hash UK
+        timestamp caduca
+        boolean usado
+    }
+    CAMBIO_CORREO_PENDIENTE {
+        bigint id PK
+        bigint usuario_id FK
+        varchar hash UK
+        varchar nuevo_email
+        timestamp caduca
+        boolean usado
+    }
+    REGISTRO_PENDIENTE {
+        bigint id PK
+        varchar email UK
+        varchar token_hash UK
+        timestamp caduca
+    }
+    SUPERCUOTA {
+        bigint id PK
+        bigint evento_id FK
+        varchar resultado
+        numeric cuota
+        numeric importe_maximo
+        timestamp hasta
+        timestamp creada
+    }
+    CUOTA_HISTORICA {
+        bigint id PK
+        bigint evento_id FK
+        timestamp fecha
+        numeric cuota_local
+        numeric cuota_empate
+        numeric cuota_visitante
+    }
+    RETO {
+        bigint id PK
+        bigint version
+        bigint retador_id FK
+        bigint retado_id FK
+        bigint evento_id FK
+        varchar pronostico_retador
+        varchar pronostico_retado
+        numeric importe
+        varchar estado
+        bigint ganador_id FK
+        timestamp creado
+    }
+    BLOQUEO_LIGA {
+        bigint id PK
+        bigint liga_id FK
+        bigint creador_id FK
+        bigint objetivo_id FK "null si es a toda la liga"
+        bigint evento_id FK
+        varchar alcance
+        varchar destinatario_key
+        timestamp creada
+    }
+    QUINIELA {
+        bigint id PK
+        bigint version
+        varchar nombre
+        numeric precio
+        numeric comision
+        varchar estado
+        timestamp creada
+    }
+    PARTIDO_QUINIELA {
+        bigint id PK
+        bigint quiniela_id FK
+        bigint evento_id FK
+        integer orden
+    }
+    BOLETO_QUINIELA {
+        bigint id PK
+        bigint quiniela_id FK "único por quiniela y usuario"
+        bigint usuario_id FK
+        varchar pronosticos
+        numeric pagado
+        integer aciertos
+        numeric premio
+        boolean devuelto
+        timestamp fecha
+    }
+    EQUIPO_FANTASY {
+        bigint id PK
+        bigint version
+        bigint usuario_id FK "único"
+        varchar nombre
+        timestamp creado
+    }
+    FICHAJE_FANTASY {
+        bigint id PK
+        bigint equipo_id FK
+        bigint jugador_id FK "null si ya no está en la plantilla"
+        bigint club_id FK
+        varchar nombre_jugador
+        varchar posicion
+        numeric precio
+        timestamp desde
+        timestamp hasta
+    }
+    ALERTA_CUOTA {
+        bigint id PK
+        bigint usuario_id FK
+        bigint evento_id FK
+        varchar resultado
+        numeric cuota
+        timestamp creada
+        timestamp avisada
+    }
+    EQUIPO_FAVORITO {
+        bigint id PK
+        bigint usuario_id FK "único por usuario y equipo"
+        bigint equipo_id FK
     }
 ```
+
+Hay además dos tablas sin relaciones: `tarea_realizada` (cuándo se hizo por última vez cada tarea programada, para no repetirla) y `persistent_logins` (los navegadores recordados de Spring Security, HU-115).
 
 ## 8. Despliegue y recorrido de una petición
 
