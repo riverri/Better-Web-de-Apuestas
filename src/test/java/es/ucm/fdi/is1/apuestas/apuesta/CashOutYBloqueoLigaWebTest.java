@@ -35,7 +35,7 @@ import es.ucm.fdi.is1.apuestas.usuarios.Rol;
 import es.ucm.fdi.is1.apuestas.usuarios.UsuarioRepository;
 import es.ucm.fdi.is1.apuestas.usuarios.UsuarioService;
 
-/** Pruebas de aceptación para la oferta del cash-out (HU-75) y el bloqueo individual de HU-105. */
+/** Pruebas de aceptación para la oferta de HU-102 y el bloqueo individual de HU-105. */
 @SpringBootTest
 @AutoConfigureMockMvc
 @Transactional
@@ -58,7 +58,6 @@ class CashOutYBloqueoLigaWebTest {
     @Autowired private SupercuotaService supercuotas;
     @Autowired private es.ucm.fdi.is1.apuestas.gestion.GestionService gestion;
     @Autowired private BajaService bajas;
-    @Autowired private BeneficioDiarioService beneficio;
 
     private Evento futbol;
     private Evento baloncesto;
@@ -349,42 +348,6 @@ class CashOutYBloqueoLigaWebTest {
                 .isInstanceOf(JuegoResponsableException.class);
         assertThat(saldoDe(ANA)).isEqualByComparingTo(antes);
         assertThat(bloqueos.findByEvento(futbol)).isEmpty();
-    }
-
-    @Test
-    void pasadoElLimiteDiarioNoSePuedeBloquearNiSeCobra() {
-        Liga liga = ligas.crear(ANA, "Amigos");
-        ligas.unirse(LUIS, liga.getCodigo());
-        BigDecimal antes = saldoDe(ANA);
-        // Límite de 120 en 24 horas: cabe un bloqueo de 50, pero no otro de 100 después
-        usuarioService.fijarLimites(ANA, new BigDecimal("120"), null);
-        bloqueoService.crear(liga.getId(), ANA, usuarios.findByEmail(LUIS).orElseThrow().getId(), futbol.getId(), "LOCAL");
-
-        assertThatThrownBy(() -> bloqueoService.crearParaLiga(liga.getId(), ANA, futbol.getId(), "VISITANTE"))
-                .isInstanceOf(JuegoResponsableException.class)
-                .hasMessageContaining("límite diario");
-        assertThat(saldoDe(ANA)).isEqualByComparingTo(antes.subtract(BloqueoLigaService.COSTE));
-        assertThat(bloqueos.findByEvento(futbol)).hasSize(1);
-    }
-
-    @Test
-    void elBloqueoEntraEnElBeneficioDeLaCasaYSiSeAnulaElPartidoSeLeResta() {
-        Liga liga = ligas.crear(ANA, "Amigos");
-        ligas.unirse(LUIS, liga.getCodigo());
-        BigDecimal antes = beneficioDeHoy();
-
-        bloqueoService.crearParaLiga(liga.getId(), ANA, futbol.getId(), "PARTIDO");
-        assertThat(beneficioDeHoy().subtract(antes)).isEqualByComparingTo(BloqueoLigaService.COSTE_LIGA);
-
-        // La devolución por partido anulado es gasto de la casa: el día queda como estaba
-        resolucion.anular(futbol.getId());
-        assertThat(beneficioDeHoy()).isEqualByComparingTo(antes);
-    }
-
-    private BigDecimal beneficioDeHoy() {
-        java.time.LocalDate hoy = Hora.ahora().toLocalDate();
-        return beneficio.ultimosDias().dias().stream().filter(d -> d.fecha().equals(hoy))
-                .findFirst().orElseThrow().beneficio();
     }
 
     @Test

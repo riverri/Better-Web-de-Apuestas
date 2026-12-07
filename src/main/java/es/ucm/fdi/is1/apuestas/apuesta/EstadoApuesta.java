@@ -15,6 +15,6 @@ public enum EstadoApuesta {
     ANULADA,
     /** Cancelada por el usuario antes de empezar el evento; se le devolvió el importe (HU-26). */
     CANCELADA,
-    /** Cerrada por cash-out antes del inicio de todos sus eventos (HU-75). */
+    /** Cerrada por cash-out antes del inicio de todos sus eventos (HU-103). */
     COBRADA
 }

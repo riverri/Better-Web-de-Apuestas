@@ -466,7 +466,7 @@ public class ApuestaService {
         return apuestas.findByUsuarioAndEstadoOrderByFechaDesc(usuario, EstadoApuesta.ACTIVA);
     }
 
-    /** Ofertas de cobro anticipado (HU-75) de las apuestas activas, simples o combinadas, que lo admiten. */
+    /** Ofertas de cobro anticipado (HU-75, HU-102) de las apuestas activas, simples o combinadas, que lo admiten. */
     @Transactional(readOnly = true)
     public Map<Long, BigDecimal> ofertasCashOut(List<Apuesta> activas, LocalDateTime ahora) {
         Map<Long, BigDecimal> ofertas = new HashMap<>();

@@ -13,16 +13,16 @@ Relaciona cada criterio de aceptación de las [historias de usuario](historias-d
 | Historias | Criterios | Automática | Manual | Sin prueba |
 |---:|---:|---:|---:|---:|
 | 46 hechas | 100 | 96 (96 %) | 4 | 0 |
-| 54 integradas (HU-55 a HU-84, HU-86 a HU-92, HU-94 a HU-101, HU-105 a HU-107 y HU-111 a HU-116) | 159 | 157 (99 %) | 0 | 0 (y 2 sin hacer, de HU-107) |
+| 57 integradas (HU-55 a HU-84, HU-86 a HU-92, HU-94 a HU-107 y HU-111 a HU-116) | 167 | 165 (99 %) | 0 | 0 (y 2 sin hacer, de HU-107) |
 
 **Fuera de la matriz:**
 - HU-15 y HU-16 (cuenta bancaria y retiradas) y HU-38 a HU-43 (parte social) no se hacen (Won't, filas 25 y 26 del backlog).
 - HU-85 y HU-93 se descartaron el 27/11 porque no eran historias de usuario (se deja su hueco). Lo que pedía HU-85 sigue más abajo como [RNF-01](requisitos-no-funcionales.md), con sus pruebas.
-- HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas de HU-75 (cash-out) y HU-51 (ranking de cada liga), como señaló la RTF del grupo GoodReads; se deja su hueco. Lo que añadían HU-103 y HU-104 está ahora en CA-75.5 a CA-75.7.
+- HU-108 a HU-110 (clasificación de una liga) son propuestas: casi todo lo que piden ya lo da el ranking de cada liga (HU-51).
 
 Todos los criterios de las historias hechas tienen prueba automática, salvo los cuatro que dependen del navegador (estado **Manual**).
 
-**Integradas:** HU-63 a HU-68 (mercados de predicción) y HU-69 a HU-73 (cartera de criptomonedas) el 06/11, y HU-76 a HU-80 y HU-84 (riesgo de la casa, correo de premio, quiniela y ranking por tipo de juego) el 16/11, del Sprint 4. Del Sprint 5: HU-75 (cash-out), HU-86 a HU-92, HU-94 a HU-101 y HU-114 (exportar el historial); HU-105 a HU-107 (bloqueos de liga) y HU-111 a HU-113 (ranking de ligas públicas) el 20/11, y HU-55 (movimientos del saldo), HU-56 a HU-59 y HU-74 (casino), HU-60 a HU-62 (anuncios internos) y HU-81 a HU-83 (liga fantasy) el 21/11, y HU-115 y HU-116 (navegadores recordados y cambio de correo, escritas como historias el 27/11) el 22/11. HU-107 está hecha en parte. Les falta que el Product Owner las acepte en la review de su sprint.
+**Integradas:** HU-63 a HU-68 (mercados de predicción) y HU-69 a HU-73 (cartera de criptomonedas) el 06/11, y HU-76 a HU-80 y HU-84 (riesgo de la casa, correo de premio, quiniela y ranking por tipo de juego) el 16/11, del Sprint 4. Del Sprint 5: HU-75 (cash-out), HU-86 a HU-92, HU-94 a HU-101 y HU-114 (exportar el historial); HU-102 a HU-107 (cash-out de combinadas y bloqueos de liga) y HU-111 a HU-113 (ranking de ligas públicas) el 20/11, y HU-55 (movimientos del saldo), HU-56 a HU-59 y HU-74 (casino), HU-60 a HU-62 (anuncios internos) y HU-81 a HU-83 (liga fantasy) el 21/11, y HU-115 y HU-116 (navegadores recordados y cambio de correo, escritas como historias el 27/11) el 22/11. HU-107 está hecha en parte. Les falta que el Product Owner las acepte en la review de su sprint.
 
 **Sin prueba automática:** ninguno de las historias integradas desde el 27/11, cuando se añadieron las de CA-105.2, CA-105.5, CA-106.3, CA-111.4, CA-112.2 y CA-113.5 (defecto B-08 de la revisión técnica interna).
 
@@ -518,11 +518,6 @@ Al terminar una historia, se añaden aquí sus criterios con sus pruebas. Forma 
 | CA-75.2 | Sin oferta si algún evento ha empezado, se ha suspendido o se ha anulado | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.siUnPartidoSeSuspendeOSeAnulaNoSeOfreceCobrar` |
 | CA-75.3 | Cobrada, queda «Cobro anticipado» y los resultados ya no cambian lo recibido | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
 | CA-75.4 | Si las cuotas han cambiado, no se cobra y se enseña la oferta nueva | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.siLaOfertaCambioNoCierraLaCombinadaNiAbonaNada` |
-| CA-75.5 | Si un partido empieza, se suspende o se anula al confirmar, se rechaza sin abono parcial (antes CA-103.3) | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.siUnPartidoSeSuspendeOSeAnulaNoSeOfreceCobrar` |
-| CA-75.6 | Con dos envíos, se cierra y se abona una sola vez (antes CA-103.4) | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
-| CA-75.7 | Sale como «Cobro anticipado» con lo abonado y cuenta en el balance, pero no como acierto (antes CA-104.1 y CA-104.3) | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
-
-CA-75.5: la prueba comprueba que no se ofrece cobrar con un partido suspendido o anulado; el caso de que pase justo mientras se confirma no tiene prueba propia. CA-75.5 a CA-75.7 vienen de HU-103 y HU-104, descartadas el 07/12 por duplicadas de esta historia.
 
 ## HU-76 · Riesgo de la casa por evento
 
@@ -736,6 +731,36 @@ CA-83.1: el desempate por fecha de creación y la corrección de la clasificaci�
 |---|---|---|---|
 | CA-101.1 | Con «reducir movimiento», sin animaciones | Automática | [`AccesibilidadCssTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/web/AccesibilidadCssTest.java)`.conReducirMovimientoNoHayAnimaciones` |
 | CA-101.2 | Nada parpadea ni se mueve solo | Automática | [`AccesibilidadCssTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/web/AccesibilidadCssTest.java)`.ningunaAnimacionSeRepiteSinFin` |
+
+## HU-102 · Ver la oferta de cash-out de una combinada
+
+| ID | Criterio de aceptación | Estado | Pruebas |
+|---|---|---|---|
+| CA-102.1 | Una combinada activa con todos sus partidos por empezar tiene una sola oferta, de la apuesta entera | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.muestraOfertaDeCashOutParaLaCombinadaCompleta` |
+| CA-102.2 | La oferta es importe × producto(cuota aceptada / cuota actual), redondeada y sin pasar de la ganancia potencial | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.siOtrosJugadoresBajanLaCuotaLaOfertaSubeDeLoApostado`, `.inflarLaCuotaAntesDeApostarYCancelarNoDaDinero` |
+| CA-102.3 | Recién hecha y sin cambios de cuota, la oferta es lo apostado | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.muestraOfertaDeCashOutParaLaCombinadaCompleta`, `.bajarLaCuotaConOtraApuestaPropiaYCancelarlaNoDaDinero` |
+| CA-102.4 | Si un partido ha empezado, se ha suspendido o se ha anulado, no se ofrece cobrar | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.siUnPartidoSeSuspendeOSeAnulaNoSeOfreceCobrar` |
+
+CA-102.2: el tope de la ganancia potencial no tiene prueba propia. CA-102.4: se prueban la suspensión y la anulación, no un partido ya empezado.
+
+## HU-103 · Confirmar el cash-out de toda la combinada
+
+| ID | Criterio de aceptación | Estado | Pruebas |
+|---|---|---|---|
+| CA-103.1 | Al pulsar «Cobrar ya» se cierra la combinada y se abona lo ofrecido | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
+| CA-103.2 | Si la cuota cambió, no se cierra ni se abona y se enseña la oferta nueva | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.siLaOfertaCambioNoCierraLaCombinadaNiAbonaNada` |
+| CA-103.3 | Si un partido empieza, se suspende o se anula al confirmar, se rechaza sin abono parcial | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.siUnPartidoSeSuspendeOSeAnulaNoSeOfreceCobrar` |
+| CA-103.4 | Con dos envíos, se cierra y se abona una sola vez | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
+
+## HU-104 · Consultar el cobro anticipado en el historial
+
+| ID | Criterio de aceptación | Estado | Pruebas |
+|---|---|---|---|
+| CA-104.1 | Sale como «Cobro anticipado» con lo apostado, lo abonado y la fecha | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
+| CA-104.2 | Los resultados posteriores no cambian lo recibido | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
+| CA-104.3 | Cuenta en el balance, pero no como acierto ni como apuesta ganada | Automática | [`CashOutYBloqueoLigaWebTest`](../../src/test/java/es/ucm/fdi/is1/apuestas/apuesta/CashOutYBloqueoLigaWebTest.java)`.confirmaElCashOutUnaVezYLosResultadosPosterioresNoLoCambian` |
+
+CA-104.1: la prueba comprueba el estado y lo abonado; lo apostado y la fecha no.
 
 ## HU-105 · Bloquear a un amigo en un partido o selección
 

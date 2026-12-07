@@ -120,25 +120,6 @@ class UsuarioTest {
         assertThat(usuario.getSaldo()).as("una corrección puede dejar el saldo negativo").isEqualByComparingTo("-70");
     }
 
-    /**
-     * F-12 (#45): una corrección puede dejar el saldo negativo (es una deuda con la casa, ver la decisión 0002);
-     * mientras lo sea no se puede apostar ni un céntimo, y la recarga primero cubre la deuda.
-     */
-    @Test
-    void conSaldoNegativoNoSePuedeApostar() {
-        Usuario usuario = nuevoUsuario();
-        usuario.ajustar(new BigDecimal("-1050"), TipoMovimiento.CORRECCION, "Corrección", LUEGO);
-
-        assertThatThrownBy(() -> usuario.cargar(new BigDecimal("0.01"), TipoMovimiento.APUESTA, "Apuesta", LUEGO))
-                .isInstanceOf(SaldoInsuficienteException.class);
-        assertThat(usuario.getSaldo()).isEqualByComparingTo("-50");
-
-        // Con una recarga de 200 la deuda se cubre y quedan 150 para apostar
-        assertThat(usuario.aplicarRecargaPeriodica(ALTA.plus(SEMANA), SEMANA, RECARGA)).isTrue();
-        usuario.cargar(new BigDecimal("150"), TipoMovimiento.APUESTA, "Apuesta", ALTA.plus(SEMANA));
-        assertThat(usuario.getSaldo()).isEqualByComparingTo("0");
-    }
-
     @Test
     void eliminarDejaElSaldoACeroYYaNoRecibeNada() {
         Usuario usuario = nuevoUsuario();

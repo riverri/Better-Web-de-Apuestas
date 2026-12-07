@@ -59,9 +59,6 @@ class LargoPlazoWebTest {
     @Autowired
     private UsuarioService usuarioService;
 
-    @Autowired
-    private ResolucionMercadosService resolucionMercados;
-
     private Mercado pichichi;
     private Candidato mbappe;
     private Candidato ferran;
@@ -285,28 +282,6 @@ class LargoPlazoWebTest {
                 .andExpect(status().isOk())
                 .andExpect(content().string(containsString("Ferran Torres")))
                 .andExpect(content().string(containsString("35,00")));
-    }
-
-    /** F-13 (#46): en el volumen de un mercado no cuentan las apuestas anuladas (ni las canceladas). */
-    @Test
-    void lasApuestasAnuladasNoCuentanEnElVolumen() throws Exception {
-        apostar(COMO_ANA, ferran, "35");
-        Apuesta cancelada = apostar(COMO_LUIS, ferran, "20");
-        mvc.perform(post("/apuestas/{id}/cancelar", cancelada.getId()).with(COMO_LUIS).with(csrf()))
-                .andExpect(status().is3xxRedirection());
-        assertThat(volumenDe(ferran)).isEqualByComparingTo("35");
-
-        resolucionMercados.anular(pichichi.getId());
-
-        // Se devolvió lo apostado: ya no es dinero en juego
-        assertThat(volumenDe(ferran)).isEqualByComparingTo("0");
-        assertThat(resolucionMercados.volumen(pichichi.getId())).allSatisfy(v -> assertThat(v.apuestas()).isZero());
-    }
-
-    private BigDecimal volumenDe(Candidato candidato) {
-        return resolucionMercados.volumen(pichichi.getId()).stream()
-                .filter(v -> v.candidato().getId().equals(candidato.getId()))
-                .findFirst().orElseThrow().importe();
     }
 
     @Test

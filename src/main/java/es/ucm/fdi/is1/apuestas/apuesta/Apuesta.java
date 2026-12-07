@@ -280,7 +280,7 @@ public class Apuesta {
         usuario.abonar(importe, TipoMovimiento.DEVOLUCION, "Cancelación: " + descripcion(), ahora);
     }
 
-    /** Cierra la apuesta, simple o combinada entera, y abona la oferta vigente una sola vez (HU-75). */
+    /** Cierra la apuesta, simple o combinada entera, y abona la oferta vigente una sola vez (HU-75, HU-103). */
     public void cobrarAnticipado(BigDecimal importeCobro, LocalDateTime ahora) {
         if (estado != EstadoApuesta.ACTIVA || isLargoPlazo()) {
             throw new IllegalStateException("Esta apuesta ya no admite un cobro anticipado");
