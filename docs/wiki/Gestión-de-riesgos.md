@@ -50,6 +50,8 @@ Se ha usado como lista de comprobación el **Top 10 de Boehm** y se han revisado
 
 Cada descripción dice qué puede pasar y **qué consecuencia** tendría.
 
+**31 números, 29 riesgos.** Los identificadores van de R01 a R31, pero R19 y R22 ya no son riesgos propios: el 07/12 se unieron a R07 y R02 porque decían lo mismo (RTF de GoodReads, 2.3). Sus números se dejan sin usar para no renumerar los demás, como los huecos de las historias. Por eso aparecen en esta tabla, pero no se valoran ni se priorizan: en el análisis, la matriz y la tabla ordenada hay 29.
+
 | ID | Riesgo | Tipo | Descripción y consecuencia | Top 10 de Boehm |
 |---|---|:-:|---|---|
 | R01 | Participación desigual | P | El trabajo se concentra en pocos miembros y el resto aporta poco. El proyecto depende de una o dos personas, y quien aporta menos no tiene trabajo propio que defender. | Deficiencias del personal |
@@ -484,7 +486,7 @@ Lo que se hizo en cada sprint y lo que queda hasta la entrega. Todos los riesgos
 
 ## 5. Resumen
 
-- **29 riesgos activos** (R01 a R31, sin R19 ni R22, que se han unido a R07 y R02): 4 intolerables, 8 altos, 8 medios y 9 bajos.
+- **29 riesgos**, aunque los números lleguen a R31: R19 y R22 se unieron a R07 y R02 y sus números se dejan sin usar. Son 4 intolerables, 8 altos, 8 medios y 9 bajos.
 - **Los 12 intolerables y altos tienen plan RSGR completo**, los 8 medios una medida de reducción y los 9 bajos un plan de contingencia. Así el plan cubre el 83 % de la exposición: la regla de Pareto no se cumple, porque el riesgo está muy repartido.
 - **Lo más urgente es un problema, no un riesgo:** la clave de la API que se vio en una captura (R18) hay que cambiarla ya.
 - **El riesgo más grave sigue siendo R21, la pérdida de noción de lo que la IA desarrolla.** El reto ya no es producir código, sino entenderlo, revisarlo y explicarlo. Por eso esta versión fija un tamaño máximo de PR, reserva tiempo para revisar y define qué es «saber explicar».
