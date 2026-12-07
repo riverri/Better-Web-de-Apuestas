@@ -25,7 +25,7 @@ Un riesgo que ya ha ocurrido deja de ser un riesgo: es un **problema** y se trat
 **Contexto del proyecto (7/12):**
 - Equipo de cinco estudiantes. El profesor actúa como Product Owner y el Scrum Master es Carlos Jurado.
 - Scrum con sprints de dos semanas. Se planificaron seis, pero por los exámenes el Sprint 5 (18/11 – 1/12) ha sido el último. Lo que queda hasta la entrega final del 18/12 es cerrar el proyecto: actas, memoria, release y defensa.
-- La aplicación tiene 108 historias de usuario (46 hechas y 54 integradas en `main`) y 783 pruebas automáticas en 126 clases ([totales](https://github.com/riverri/IS1/blob/main/docs/requisitos/totales.md)). Casi todo el código se ha generado con IA: el Sprint 1 se programó en dos días, y en el Sprint 5 se integraron 37 historias, frente a las 16 planificadas.
+- La aplicación tiene 108 historias de usuario (46 hechas y 54 integradas en `main`) y 794 pruebas automáticas en 127 clases ([totales](https://github.com/riverri/IS1/blob/main/docs/requisitos/totales.md)). Casi todo el código se ha generado con IA: el Sprint 1 se programó en dos días, y en el Sprint 5 se integraron 37 historias, frente a las 16 planificadas.
 - El proyecto ha pasado tres revisiones técnicas formales: la del grupo Taller (27/11), la interna (28/11) y la del grupo GoodReads (28/11). Las tres señalaron fallos de este plan, y esta versión los corrige ([RTF](https://github.com/riverri/IS1/tree/main/docs/RTFs)).
 - La nota es individual: proyecto (40 %), defensa sobre lo aprendido en el proyecto (30 %) y examen (30 %).
 
@@ -110,7 +110,7 @@ La probabilidad se valora para lo que queda de proyecto, hasta la defensa. Que u
 | R08 | Conflictos al integrar cambios | Frecuente | Menor | Pasó el 21/11 (cinco PR en otro orden) y el 23/11 (dos migraciones V38); se arregló en horas |
 | R09 | Dependencia de las API externas | Ocasional | Seria | Dos servicios gratuitos con límites |
 | R10 | Errores en la lógica del dinero | Probable | Seria | Las nueve depuraciones del Sprint 5 encontraron casos que creaban dinero (retos, predicciones, cash-out) |
-| R11 | Regresiones al ampliar | Ocasional | Seria | Hay 783 pruebas automáticas que lo detectan, pero el código crece deprisa |
+| R11 | Regresiones al ampliar | Ocasional | Seria | Hay 794 pruebas automáticas que lo detectan, pero el código crece deprisa |
 | R12 | Caída del despliegue | Probable | Seria | Pasó el 25/11: Render reinició la web por pasar de 512 MB |
 | R13 | Fallos de seguridad | Ocasional | Seria | La sexta depuración encontró un robo de cuenta con el cambio de correo antes de que llegara a producción |
 | R14 | Rendimiento insuficiente | Ocasional | Menor | Pasó en el Sprint 5 (portada de 1 s y ranking de 3,8 s) y se arregló con índices y caché |
@@ -444,7 +444,7 @@ La matriz pide para el nivel medio que «debería controlarse». Cada uno tiene 
 |---|---|---|---|---|---|
 | R08 | Conflictos al integrar | Un PR cada vez, sin PR apilados; comprobar el número de la migración justo antes de fusionar | La CI de `main` falla después de una fusión, o dos PR traen la misma migración | Renumerar o revertir el último PR y volver a fusionar de uno en uno | En cada fusión |
 | R09 | Dependencia de las API externas | La aplicación funciona sin las API: los partidos se pueden cargar a mano y los datos de demostración no dependen de ellas | Una API devuelve errores o deja de actualizar durante un día | Cargar los partidos a mano. Sin un precio reciente, la compra de criptomonedas se bloquea sola (CA-70.4) hasta que vuelva | Antes de cada demo |
-| R11 | Regresiones al ampliar | Cada fallo arreglado deja una prueba que falla sin el arreglo; la CI pasa las 783 pruebas con H2 y con PostgreSQL | Una prueba que pasaba empieza a fallar | No se fusiona hasta que vuelva a pasar | En cada PR |
+| R11 | Regresiones al ampliar | Cada fallo arreglado deja una prueba que falla sin el arreglo; la CI pasa las 794 pruebas con H2 y con PostgreSQL | Una prueba que pasaba empieza a fallar | No se fusiona hasta que vuelva a pasar | En cada PR |
 | R13 | Fallos de seguridad | Revisar con especial cuidado los PR que tocan cuentas, correo o sesiones; cabeceras de seguridad y límite de peticiones | Alguien puede ver o cambiar datos que no son suyos | Arreglo inmediato con su prueba; si está en producción, se invalidan las sesiones | En cada PR de cuentas |
 | R18 | Filtración de credenciales | Las claves van solo en variables de entorno; se revisa cada captura antes de compartirla | Una clave aparece en un archivo, un commit o una captura | Cambiar la clave enseguida (ver 2.5) | Antes de compartir capturas |
 | R24 | Dependencia de la herramienta de IA | Cada tarea la puede continuar alguien sin IA de pago: el estado y las decisiones quedan en el issue o en el PR, no en una conversación con la IA | Alguien no puede seguir su parte porque se queda sin la IA | Reasignar la parte o hacerla en pareja con quien tenga la herramienta | En cada planning |
