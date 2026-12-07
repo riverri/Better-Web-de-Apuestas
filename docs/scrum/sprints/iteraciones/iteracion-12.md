@@ -7,7 +7,7 @@
 - **Objetivo:** la aplicación funciona en un servidor permanente con sus datos, cada criterio de aceptación está enlazado con su prueba y el trabajo se sigue en un tablero.
 - **Media de las iteraciones anteriores:** 18,5 puntos · **Puntos comprometidos:** 10 (más tareas del equipo sin estimar)
 
-Desde esta iteración, el trabajo pendiente son los [issues](https://github.com/riverri/IS1/issues) con la etiqueta `sprint-12`, en el tablero de GitHub Projects.
+Desde esta iteración, el trabajo pendiente son los [issues](https://github.com/riverri/IS1/issues) con la etiqueta `iteracion-12` (se llamaba `sprint-12` hasta el 07/12, aunque era la iteración 12 del Sprint 1), en el tablero de GitHub Projects.
 
 | Issue | Descripción | Puntos | Responsable | Estado |
 |---|---|---|---|---|
