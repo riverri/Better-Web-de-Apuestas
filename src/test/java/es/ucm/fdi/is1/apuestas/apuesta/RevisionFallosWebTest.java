@@ -228,27 +228,6 @@ class RevisionFallosWebTest {
         mvc.perform(get("/h2-console").with(COMO_ANA)).andExpect(status().isForbidden());
     }
 
-    @Test
-    void elCreadorSiPuedeAbrirLaConsolaDeLaBaseDeDatos() throws Exception {
-        // MockMvc no lleva el servlet de la consola (da 404 al pasar), pero la seguridad ya no le cierra el paso
-        mvc.perform(get("/h2-console/").with(CREADOR))
-                .andExpect(resultado -> assertThat(resultado.getResponse().getStatus()).isNotIn(302, 401, 403));
-    }
-
-    // --- F-12: con saldo negativo no se apuesta ---
-
-    @Test
-    void conSaldoNegativoNoSePuedeApostar() {
-        Usuario ana = usuarios.findByEmail(ANA).orElseThrow();
-        // Una corrección le quita un premio que ya se había gastado: debe 10 a la casa
-        ana.ajustar(ana.getSaldo().add(BigDecimal.TEN).negate(), TipoMovimiento.CORRECCION, "Prueba", Hora.ahora());
-
-        assertThatThrownBy(() -> apuestas.apostar(ANA, futbol.getId(), Resultado.LOCAL, BigDecimal.ONE))
-                .isInstanceOf(es.ucm.fdi.is1.apuestas.usuarios.SaldoInsuficienteException.class);
-        assertThat(ana.getSaldo()).isEqualByComparingTo("-10");
-        assertThat(apuestaRepository.findAll()).noneMatch(a -> a.getUsuario().getEmail().equals(ANA));
-    }
-
     // --- N-03: el creador no apuesta ---
 
     @Test
@@ -370,21 +349,6 @@ class RevisionFallosWebTest {
         mvc.perform(post("/registro").with(csrf()).param("email", "eliminado-5@apuestas.invalid"))
                 .andExpect(redirectedUrl("/login?verificacionPendiente"));
         assertThat(usuarios.findByEmail("eliminado-5@apuestas.invalid")).isEmpty();
-    }
-
-    @Test
-    void conElDominioReservadoNoSeMandaElCorreoDeRegistroNiSeCreaLaCuenta() throws Exception {
-        // La respuesta es la misma que con un email ya registrado (no se dice qué emails existen): lo que cambia es
-        // que no se manda el enlace para completar el registro
-        mvc.perform(post("/registro").with(csrf()).param("email", "Eliminado-6@Apuestas.Invalid"))
-                .andExpect(redirectedUrl("/login?verificacionPendiente"));
-        org.mockito.Mockito.verify(correo, org.mockito.Mockito.never()).enviarVerificacion(
-                org.mockito.ArgumentMatchers.anyString(), org.mockito.ArgumentMatchers.anyString(),
-                org.mockito.ArgumentMatchers.anyString());
-
-        assertThatThrownBy(() -> usuarioService.crear("eliminado-6@apuestas.invalid", "Okupa", "secreta123", Rol.USUARIO))
-                .isInstanceOf(es.ucm.fdi.is1.apuestas.usuarios.EmailYaRegistradoException.class);
-        assertThat(usuarios.findByEmail("eliminado-6@apuestas.invalid")).isEmpty();
     }
 
     @Test

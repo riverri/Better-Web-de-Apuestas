@@ -10,35 +10,34 @@ La mayoría llevan `@Transactional`: lo que hacen se deshace al terminar. La hor
 
 | Paquete | Clases de prueba (número de pruebas) |
 |---|---|
-| `anuncios` | AnunciosWebTest (11), AnuncioTest (7), ImpresionesYDestinosWebTest (6) |
-| `api` | FootballDataClienteTest (2), SincronizacionPlantillasTest (7), SincronizacionServiceTest (21), TiemposDeEsperaConfigTest (1) |
-| `apuesta` | ApuestaWebTest (10), CancelacionWebTest (3), CashOutYBloqueoLigaWebTest (21), CombinadaWebTest (12), ConcurrenciaSaldoTest (4), CorreoPremioWebTest (6), CorreoResumenTest (3), CorreoTrasGuardarTest (2), EliminarCuentaWebTest (6), EstadisticasCompeticionWebTest (1), EstadisticasTest (2), ExportacionWebTest (3), InterbloqueoCombinadaTest (1), JuegoResponsableWebTest (10), LargoPlazoWebTest (16), LimitesWebTest (7), LogrosWebTest (2), ModificarImporteWebTest (8), MovimientosSaldoWebTest (6), NotificacionesWebTest (6), OtrasApuestasWebTest (9), PerfilJugadorWebTest (4), QuintaDepuracionApuestasTest (4), RankingPorJuegoWebTest (4), ResolucionWebTest (11), ResumenSemanalTest (3), RevisionFallosWebTest (26), RiesgoWebTest (5), SupercuotaWebTest (16) |
+| `anuncios` | AnuncioTest (7), AnunciosWebTest (10), ImpresionesYDestinosWebTest (6) |
+| `api` | FootballDataClienteTest (2), SincronizacionPlantillasTest (7), SincronizacionServiceTest (19), SincronizacionSinClaveTest (1) |
+| `apuesta` | ApuestaWebTest (10), CancelacionWebTest (3), CashOutYBloqueoLigaWebTest (19), CombinadaWebTest (11), ConcurrenciaSaldoTest (4), CorreoPremioWebTest (6), CorreoResumenTest (3), CorreoTrasGuardarTest (2), EliminarCuentaWebTest (6), EstadisticasCompeticionWebTest (1), EstadisticasTest (2), ExportacionWebTest (3), JuegoResponsableWebTest (10), LargoPlazoWebTest (15), LimitesWebTest (7), LogrosWebTest (2), ModificarImporteWebTest (8), MovimientosSaldoWebTest (6), NotificacionesWebTest (6), OtrasApuestasWebTest (9), PerfilJugadorWebTest (4), QuintaDepuracionApuestasTest (4), RankingPorJuegoWebTest (4), ResolucionWebTest (11), ResumenSemanalTest (3), RevisionFallosWebTest (23), RiesgoWebTest (5), SupercuotaWebTest (15) |
 | `apuestas` | ApuestasApplicationTests (2), InvariantesDineroTest (2) |
-| `cache` | CacheDeConsultaTest (4), CachesDeClasificacionesTest (4) |
-| `casino` | CasinoWebTest (27), ManoBaccaratTest (6), ManoBlackjackTest (12), RuletaTest (5) |
-| `config` | ActuatorWebTest (4), CabecerasSeguridadWebTest (4), ContrasenasPruebaTest (1), CorreoHealthIndicatorTest (2), DatosDemoTest (4), DatosInicialesTest (8), IdPeticionTest (3), LimitePeticionesTest (7), PasswordCreadorFijaTest (1), PasswordUsuarioFijaTest (1) |
-| `cripto` | CoinGeckoClienteTest (2), CriptoCuentasEliminadasTest (1), CriptoWebTest (20), PosicionCriptoTest (4) |
+| `casino` | CasinoWebTest (26), ManoBaccaratTest (6), ManoBlackjackTest (10), RuletaTest (5) |
+| `config` | ActuatorWebTest (4), CabecerasSeguridadWebTest (4), ContrasenasPruebaTest (1), DatosDemoTest (4), DatosInicialesTest (8), IdPeticionTest (3), LimitePeticionesTest (6), PasswordCreadorFijaTest (1), PasswordUsuarioFijaTest (1) |
+| `cripto` | CoinGeckoClienteTest (2), CriptoWebTest (20), PosicionCriptoTest (4) |
 | `cuotas` | CalculadoraCuotasTest (19), EspecialTest (5), FormaYVolumenWebTest (4) |
-| `equipos` | AlineacionTest (5), EquiposWebTest (5), EquipoTest (3), PlantillaWebTest (9) |
-| `eventos` | BusquedaWebTest (5), CatalogoWebTest (5), EventoTest (15), FichaEquipoWebTest (11) |
-| `fantasy` | FantasyConcurrenteTest (1), FantasyWebTest (15) |
-| `gestion` | BeneficioDiarioWebTest (1), CasaWebTest (2), EditarEventoConBloqueosTest (1), EditarEventoWebTest (11), GestionWebTest (15) |
-| `ligas` | BloqueoConcurrenteTest (1), BloqueoLigaRechazadoTest (11), ClasificacionLigasWebTest (4), LigasConcurrenteTest (1), LigasSinTransaccionTest (1), LigasWebTest (10), RetoSinTransaccionTest (2), RetoWebTest (15) |
-| `prediccion` | AnularPrediccionDineroTest (2), CompraPrediccionConcurrenteTest (1), LmsrTest (6), PrediccionSextaDepuracionWebTest (6), PrediccionWebTest (16) |
-| `quiniela` | QuinielaWebTest (26) |
-| `seguimiento` | AlertasConcurrenteTest (1), EvolucionCuotaWebTest (2), SeguimientoWebTest (15) |
-| `usuarios` | CambioCorreoWebTest (2), CorreoRecuperacionTest (1), CorreoYNavegadoresSeguridadWebTest (6), CuentaWebTest (9), IntentosLoginWebTest (3), MovimientoSaldoTest (5), NavegadoresWebTest (4), NombresProhibidosTest (5), PerfilYMovimientosWebTest (2), RankingWebTest (3), RecargaAlEntrarHandlerTest (1), RecuperacionWebTest (9), RegistroAuxiliarConCorreoWebTest (2), RegistroAuxiliarWebTest (2), RegistroConcurrenteTest (1), SesionesWebTest (1), UsuariosWebTest (9), UsuarioTest (15), VerificacionCorreoWebTest (3) |
-| `web` | AccesibilidadCssTest (5), AccesibilidadWebTest (8), CompresionTest (2), ConcurrenciaAdviceTest (2), ConsultasExtraWebTest (3), ConsultasWebTest (13), CsvTest (4), FormatoTest (13), KeepAliveTest (3), MonedasTest (3), PingSinBaseDeDatosTest (1), PlantillasSinScriptsTest (1), RendimientoWebTest (2), RevisionOptimizacionTest (2), TemaWebTest (7) |
+| `equipos` | AlineacionTest (5), EquipoTest (3), EquiposWebTest (4), PlantillaWebTest (8) |
+| `eventos` | BusquedaWebTest (5), CatalogoWebTest (5), EventoTest (15), FichaEquipoWebTest (10) |
+| `fantasy` | FantasyConcurrenteTest (1), FantasyWebTest (13) |
+| `gestion` | BeneficioDiarioWebTest (1), CasaWebTest (2), EditarEventoWebTest (11), GestionWebTest (15) |
+| `ligas` | BloqueoConcurrenteTest (1), LigasSinTransaccionTest (1), LigasWebTest (10), RetoSinTransaccionTest (1), RetoWebTest (15) |
+| `prediccion` | LmsrTest (6), PrediccionWebTest (16) |
+| `quiniela` | QuinielaWebTest (25) |
+| `seguimiento` | EvolucionCuotaWebTest (2), SeguimientoWebTest (15) |
+| `usuarios` | CuentaWebTest (9), IntentosLoginWebTest (3), MovimientoSaldoTest (5), NombresProhibidosTest (5), PerfilYMovimientosWebTest (2), RankingWebTest (3), RecargaAlEntrarHandlerTest (1), RecuperacionWebTest (9), RegistroConcurrenteTest (1), SesionesWebTest (1), UsuarioTest (14), UsuariosWebTest (9) |
+| `web` | AccesibilidadCssTest (5), AccesibilidadWebTest (8), CompresionTest (2), ConcurrenciaAdviceTest (2), ConsultasWebTest (6), CsvTest (4), FormatoTest (13), KeepAliveTest (3), MonedasTest (3), PingSinBaseDeDatosTest (1), PlantillasSinScriptsTest (1), RendimientoWebTest (2), TemaWebTest (7) |
 
-**Total, a 07/12: 794 pruebas en 127 clases**, todas en verde con H2 y con PostgreSQL, contando `ApuestasApplicationTests` (2), que comprueba que la aplicación arranca, e `InvariantesDineroTest` (2), que hace cientos de operaciones al azar (apostar, corregir, anular, retos, quinielas, bajas…) y comprueba después de cada una que el dinero cuadra. Esta es la cifra de referencia: el resto de la documentación enlaza aquí.
+**Total, a 28/11: 783 pruebas en 126 clases**, todas en verde con H2 y con PostgreSQL, contando `ApuestasApplicationTests` (2), que comprueba que la aplicación arranca, e `InvariantesDineroTest` (2), que hace cientos de operaciones al azar (apostar, corregir, anular, retos, quinielas, bajas…) y comprueba después de cada una que el dinero cuadra. Esta es la cifra de referencia: el resto de la documentación enlaza aquí.
 
 ## Matriz de trazabilidad
 [`docs/requisitos/trazabilidad.md`](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md) enlaza cada criterio de aceptación (**CA-xx.y**) con la prueba que lo comprueba.
 
 | Historias | Criterios | Automática | Manual | Sin prueba |
 |---|---:|---:|---:|---:|
-| Hechas (46) | 100 | 96 (96 %) | 4 | 0 |
-| Integradas (54) | 159 | 157 (99 %) | 0 | 0 (y 2 sin hacer, de HU-107) |
+| Hechas (45) | 97 | 93 (96 %) | 4 | 0 |
+| Integradas (56) | 161 | 153 (95 %) | 0 | 6 (y 2 sin hacer, de HU-107) |
 
 Manuales (dependen del navegador): la web en el móvil, la ganancia potencial al escribir el importe y la confirmación al eliminar la cuenta.
 

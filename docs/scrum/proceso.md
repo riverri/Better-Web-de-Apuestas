@@ -29,12 +29,12 @@ Las actas de cada sprint van en `docs/scrum/sprints/sprint-N.md` (ver la [planti
 ## Artefactos y su equivalencia en GitHub
 | Artefacto Scrum | En GitHub |
 |---|---|
-| Product Backlog | [product-backlog.md](product-backlog.md) y las fichas de [historias-de-usuario.md](../requisitos/historias-de-usuario.md). Se previó un issue por historia (plantilla "Historia de usuario"), pero no se hizo así: solo HU-17 tiene issue (#27). Los issues se usaron para fallos, tareas y la entrega final |
-| Sprint Backlog | Desde el Sprint 4, las tareas del sprint en el [grafo del equipo](https://grafo-better.vercel.app), enlazadas con sus issues y pull requests ([decisión 0003](../decisiones/0003-seguimiento-en-el-grafo.md)). Hasta el Sprint 3 se previeron milestones, pero no se crearon entonces. El 07/12 se crearon los milestones `Sprint 1` a `Sprint 5` y `Entrega final`, y cada issue y pull request se asignó al sprint en el que se abrió o se fusionó: muestran lo que pasó, no lo que se planificó |
+| Product Backlog | [product-backlog.md](product-backlog.md) y un **Issue por historia** (plantilla "Historia de usuario"), en la columna `Product Backlog` del tablero |
+| Sprint Backlog | Desde el Sprint 4, las tareas del sprint en el [grafo del equipo](https://grafo-better.vercel.app), enlazadas con sus issues y pull requests ([decisión 0003](../decisiones/0003-seguimiento-en-el-grafo.md)). Hasta el Sprint 3 se previeron milestones, pero no se llegaron a crear |
 | Incremento | Rama `main` al final del sprint, marcada con un **tag/release** (`sprint-1`, `sprint-2`…) |
 
 ## Tablero Kanban (GitHub Projects)
-Desde la iteración 12 del Sprint 1 (2/10), cada tarea o fallo es un [issue](https://github.com/riverri/IS1/issues) con su etiqueta (`bug`, `tarea`, `documentación`, `entrega-final`, `iteracion-12`…) y su milestone (el sprint) y está en el tablero de la pestaña *Projects* del repositorio. Un PR que termina un issue lo cierra con `Closes #N` en su descripción. Desde el Sprint 4, el estado de cada tarea, sus dependencias y la carga de cada persona se siguen en el [grafo del equipo](https://grafo-better.vercel.app).
+Desde la iteración 12 del Sprint 1 (2/10), cada historia o tarea es un [issue](https://github.com/riverri/IS1/issues) con su etiqueta (`historia`, `tarea`, `documentación`, `sprint-12`…) y está en el tablero de la pestaña *Projects* del repositorio. Un PR que termina un issue lo cierra con `Closes #N` en su descripción. Desde el Sprint 4, el estado de cada tarea, sus dependencias y la carga de cada persona se siguen en el [grafo del equipo](https://grafo-better.vercel.app).
 
 Columnas: `Product Backlog` → `Sprint Backlog` → `En curso` → `En revisión (PR)` → `Terminado`
 - **Límite de trabajo en curso (WIP):** como máximo **1 tarea en curso por persona**. No se empieza otra hasta mover la anterior a revisión.

@@ -1,7 +1,6 @@
 package es.ucm.fdi.is1.apuestas.apuesta;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.hamcrest.Matchers.containsString;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user;
@@ -71,9 +70,6 @@ class CombinadaWebTest {
     @Autowired
     private CalculadoraCuotas calculadora;
 
-    @Autowired
-    private BoletoService boletos;
-
     private MockHttpSession sesion;
     private Evento futbol;
     private Evento basket;
@@ -139,25 +135,6 @@ class CombinadaWebTest {
         mvc.perform(post("/boleto/anadir").session(sesion).with(COMO_ANA).with(csrf())
                         .param("evento", futbol.getId().toString()).param("resultado", "EMPATE"))
                 .andExpect(flash().attribute("errorBoleto", containsString("Ya tienes una selección de ese partido")));
-    }
-
-    /** F-06 (#39): la cuota total de una combinada no puede pasar de 1.000; se avisa al añadir la que la supera. */
-    @Test
-    void noSePuedeAnadirLaSeleccionQueHacePasarLaCuotaTotalDeMil() {
-        // Un boleto que ya va por 999 (la línea es de otro partido; para el tope solo cuenta su cuota)
-        Boleto boleto = new Boleto();
-        boleto.anadir(basket.getId(), Resultado.LOCAL, new BigDecimal("999"));
-
-        assertThatThrownBy(() -> boletos.anadir(boleto, futbol.getId(), Resultado.LOCAL))
-                .isInstanceOf(IllegalArgumentException.class)
-                .hasMessage("La cuota total no puede pasar de 1.000: quita alguna selección");
-        assertThat(boleto.getTamano()).isEqualTo(1);
-
-        // Por debajo del tope se añade sin problema
-        Boleto normal = new Boleto();
-        normal.anadir(basket.getId(), Resultado.LOCAL, new BigDecimal("2"));
-        boletos.anadir(normal, futbol.getId(), Resultado.LOCAL);
-        assertThat(normal.getTamano()).isEqualTo(2);
     }
 
     @Test

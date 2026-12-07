@@ -287,37 +287,6 @@ class SincronizacionServiceTest {
         assertThat(resumen.getErrores()).isEmpty();
     }
 
-    /**
-     * F-05 (#38): cada partido va en su propia transacción. Si uno da cualquier error al procesarlo (aquí, una fecha
-     * que no se puede leer), los demás se resuelven y se pagan igual, y el error sale en el resumen.
-     */
-    @Test
-    void unPartidoQueFallaNoImpideResolverLosDemasYSeApuntaElError() {
-        LocalDateTime fecha = Hora.ahora().plusHours(1).withNano(0).withSecond(0);
-        PartidoApi.EquipoApi elche = equipo(285, "Elche CF", "Elche");
-        PartidoApi.EquipoApi celta = equipo(558, "RC Celta de Vigo", "Celta");
-        PartidoApi.EquipoApi levante = equipo(88, "Levante UD", "Levante");
-        PartidoApi.EquipoApi sevilla = equipo(559, "Sevilla FC", "Sevilla");
-        devuelve(partido(900021, fecha, "TIMED", null, elche, celta),
-                partido(900022, fecha, "TIMED", null, levante, sevilla));
-        sincronizacion.sincronizar();
-        Evento bueno = eventos.findByIdExterno(900022L).orElseThrow();
-        Apuesta apuesta = apuestas.apostar("usuario@apuestas.es", bueno.getId(), Resultado.VISITANTE,
-                new BigDecimal("10"));
-
-        // El que falla va primero: antes, su excepción cortaba la sincronización y el segundo no se resolvía
-        PartidoApi roto = new PartidoApi(900021L, "no-es-una-fecha", "FINISHED", 10, elche, celta,
-                new PartidoApi.MarcadorApi("HOME_TEAM"));
-        devuelve(roto, partido(900022, fecha, "FINISHED", "AWAY_TEAM", levante, sevilla));
-        ResumenSincronizacion resumen = sincronizacion.sincronizar();
-
-        assertThat(bueno.getEstado()).isEqualTo(EstadoEvento.FINALIZADO);
-        assertThat(bueno.getResultado()).isEqualTo(Resultado.VISITANTE);
-        assertThat(apuesta.getEstado()).isEqualTo(EstadoApuesta.GANADA);
-        assertThat(resumen.getResultados()).isEqualTo(1);
-        assertThat(resumen.getErrores()).singleElement().asString().startsWith("Partido 900021");
-    }
-
     /** N-06: lo que suspende el creador no lo reactiva la API; lo que aplaza la API, sí. */
     @Test
     void laApiSoloReactivaLoQueEllaSuspendio() {

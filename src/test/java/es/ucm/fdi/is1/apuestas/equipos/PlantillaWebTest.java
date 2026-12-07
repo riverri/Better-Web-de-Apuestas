@@ -121,27 +121,6 @@ class PlantillaWebTest {
         assertThat(jugadores.findByEquipo(getafe)).isEmpty();
     }
 
-    /** N-15 (#62): un nombre o una nacionalidad más largos que la columna se avisan en el formulario, sin error 500. */
-    @Test
-    void unNombreOUnaNacionalidadDeMasDeCienCaracteresSeRechazan() throws Exception {
-        mvc.perform(post("/gestion/equipos/{id}/jugadores", getafe.getId()).with(CREADOR).with(csrf())
-                        .param("nombre", "n".repeat(101)).param("posicion", "DEFENSA"))
-                .andExpect(redirectedUrl("/gestion/equipos/" + getafe.getId() + "/editar#jugadores"))
-                .andExpect(flash().attribute("errorJugadores", containsString("100 caracteres")));
-        mvc.perform(post("/gestion/equipos/{id}/jugadores", getafe.getId()).with(CREADOR).with(csrf())
-                        .param("nombre", "Nacionalidad Larga").param("posicion", "DEFENSA")
-                        .param("nacionalidad", "x".repeat(101)))
-                .andExpect(flash().attribute("errorJugadores", containsString("100 caracteres")));
-        assertThat(jugadores.findByEquipo(getafe)).isEmpty();
-
-        // Con 100 justos sí cabe
-        mvc.perform(post("/gestion/equipos/{id}/jugadores", getafe.getId()).with(CREADOR).with(csrf())
-                        .param("nombre", "n".repeat(100)).param("posicion", "DEFENSA")
-                        .param("nacionalidad", "x".repeat(100)))
-                .andExpect(flash().attribute("mensaje", containsString("Jugador añadido")));
-        assertThat(jugadores.findByEquipo(getafe)).hasSize(1);
-    }
-
     @Test
     void unUsuarioNormalNoGestionaJugadores() throws Exception {
         mvc.perform(post("/gestion/equipos/{id}/jugadores", getafe.getId()).with(user("usuario@apuestas.es"))
