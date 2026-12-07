@@ -35,7 +35,7 @@ import es.ucm.fdi.is1.apuestas.usuarios.Rol;
 import es.ucm.fdi.is1.apuestas.usuarios.UsuarioRepository;
 import es.ucm.fdi.is1.apuestas.usuarios.UsuarioService;
 
-/** Pruebas de aceptación para la oferta del cash-out (HU-75) y el bloqueo individual de HU-105. */
+/** Pruebas de aceptación para la oferta de HU-102 y el bloqueo individual de HU-105. */
 @SpringBootTest
 @AutoConfigureMockMvc
 @Transactional
