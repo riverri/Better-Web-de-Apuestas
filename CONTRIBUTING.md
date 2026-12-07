@@ -1,7 +1,7 @@
 # Cómo contribuir
 
 ## Ramas
-- `main`: siempre funcional. **Nadie hace push directo**: solo se entra por Pull Request. Es una norma del equipo: GitHub todavía no lo impone, porque la protección de la rama no está activada (a 07/12). Para activarla, un administrador va a *Settings → Branches* y añade una regla para `main` que pida un PR con la aprobación de otro miembro y la CI en verde (build, postgresql, mutacion y accesibilidad), también para los administradores.
+- `main`: siempre funcional. **Nadie hace push directo**: solo se entra por Pull Request. Es una norma del equipo: GitHub todavía no lo impone, porque la protección de la rama no está activada (a 07/12), y desde el 30/11 han entrado 14 commits directos, la mayoría desde la web de GitHub (*Add file* o editar un archivo). Para subir algo desde la web, hay que elegir «Create a new branch for this commit and start a pull request» en vez de «Commit directly to the main branch». Para activarla, un administrador va a *Settings → Branches* y añade una regla para `main` que pida un PR con la aprobación de otro miembro y la CI en verde (build, postgresql, mutacion y accesibilidad), también para los administradores.
 - Una rama por issue: `tipo/NUM-descripcion-corta`, p. ej. `feature/6-apuesta-combinada`, `fix/21-saldo-negativo`, `docs/3-backlog`.
 
 ## Flujo de trabajo
