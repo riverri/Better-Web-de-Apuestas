@@ -44,7 +44,7 @@ Las horas estimadas son las «horas con IA» de cada historia en [historias-de-u
 **Hecho hasta ahora:** las dieciséis historias (HU-86 a HU-92, HU-94 a HU-101 y HU-114) están integradas en `main`, con sus 41 criterios de aceptación cubiertos por pruebas automáticas ([trazabilidad](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md)). La fusión de las historias propuestas con `historias-de-usuario.md`, que el acta del Sprint 4 dejaba para este sprint, también está hecha ([#107](https://github.com/riverri/IS1/pull/107)).
 
 ## Sprint Review (28/11)
-- **Historias completadas:** En este Sprint se integraron 37 HU: 24 nuevas, que son más que las 16 HU planificadas porque se adelantaron 8 del Sprint 6 (HU-105 a HU-107, HU-111 a HU-113, HU-115 y HU-116), y 13 programadas en sprints anteriores que se integraron en este: 8 del Sprint 3 (HU-55 a HU-62) y 5 del Sprint 4 (HU-74, HU-75 y HU-81 a HU-83). Antes se contaban 30 nuevas; HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas
+- **Historias completadas:** En este Sprint se realizaron 24 HU (79 puntos), que son más que las 16 HU planificadas porque se adelantaron 8 del Sprint 6 (HU-105 a HU-107, HU-111 a HU-113, HU-115 y HU-116). Además entraron en `main` 13 HU que se programaron en ramas en sprints anteriores y cuentan en ellos: 8 del Sprint 3 (HU-55 a HU-62) y 5 del Sprint 4 (HU-74, HU-75 y HU-81 a HU-83). Antes se contaban 30; HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas
 - **Historias no completadas (vuelven al Product Backlog):** Ninguna se han realizado todas las HU propuestas para el proyecto
 - **Horas reales frente a estimadas:**
 

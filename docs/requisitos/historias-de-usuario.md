@@ -154,14 +154,14 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-52 | Doble oportunidad, goles y ambos marcan | Hecha | 3 | 3 (Media) | 8 | 656 | 47 | 7,5 | 7,8 $ |
 | HU-53 | Cuentas de la casa | Hecha | 2 | 3 (Media) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 | HU-54 | Nombres ofensivos | Hecha | 1 | 4 (Baja) | 2 | 153 | 12 | 1,7 | 1,8 $ |
-| HU-55 | Movimientos del saldo | Integrada (Sprint 5) | 3 | 3 (Media) | 5 | 410 | 29 | 4,9 | 4,8 $ |
-| HU-56 | Ruleta europea | Integrada (Sprint 5) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,9 | 4,8 $ |
-| HU-57 | Blackjack | Integrada (Sprint 5) | 5 | 4 (Baja) | 8 | 656 | 47 | 7,6 | 7,8 $ |
-| HU-58 | Historial de partidas del casino | Integrada (Sprint 5) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
-| HU-59 | Configurar el casino | Integrada (Sprint 5) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
-| HU-60 | Anuncios de otras secciones | Integrada (Sprint 5) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,0 | 2,9 $ |
-| HU-61 | Gestionar los anuncios | Integrada (Sprint 5) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
-| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 5) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-55 | Movimientos del saldo | Integrada (Sprint 3) | 3 | 3 (Media) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| HU-56 | Ruleta europea | Integrada (Sprint 3) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| HU-57 | Blackjack | Integrada (Sprint 3) | 5 | 4 (Baja) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| HU-58 | Historial de partidas del casino | Integrada (Sprint 3) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-59 | Configurar el casino | Integrada (Sprint 3) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| HU-60 | Anuncios de otras secciones | Integrada (Sprint 3) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,0 | 2,9 $ |
+| HU-61 | Gestionar los anuncios | Integrada (Sprint 3) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 3) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-63 | Crear, cerrar y anular mercados de predicción | Integrada (06/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 | HU-64 | Comprar participaciones | Integrada (06/11) | 3 | 4 (Baja) | 8 | 656 | 47 | 7,5 | 7,8 $ |
 | HU-65 | Vender participaciones | Integrada (06/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
@@ -173,16 +173,16 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-71 | Vender criptomonedas | Integrada (06/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 | HU-72 | Mi cartera de criptomonedas | Integrada (06/11) | 2 | 4 (Baja) | 2 | 164 | 12 | 2,0 | 1,9 $ |
 | HU-73 | Configurar las criptomonedas | Integrada (06/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 2,7 | 2,9 $ |
-| HU-74 | Baccarat | Integrada (Sprint 5) | 4 | 4 (Baja) | 5 | 410 | 29 | 5,0 | 4,8 $ |
-| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 5) | 7 | 3 (Media) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| HU-74 | Baccarat | Integrada (Sprint 4) | 4 | 4 (Baja) | 5 | 410 | 29 | 5,0 | 4,8 $ |
+| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 4) | 7 | 3 (Media) | 8 | 656 | 47 | 7,6 | 7,8 $ |
 | HU-76 | Riesgo de la casa por evento | Integrada (16/11) | 3 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 | HU-77 | Correo al ganar una apuesta | Integrada (16/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-78 | Montar una quiniela | Integrada (16/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,1 | 2,9 $ |
 | HU-79 | Echar un boleto | Integrada (16/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,1 | 2,9 $ |
 | HU-80 | Repartir el bote de la quiniela | Integrada (16/11) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,8 | 4,8 $ |
-| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 5) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,8 | 4,8 $ |
-| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 5) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,7 | 4,8 $ |
-| HU-83 | Clasificación fantasy | Integrada (Sprint 5) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 4) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 4) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,7 | 4,8 $ |
+| HU-83 | Clasificación fantasy | Integrada (Sprint 4) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-84 | Ranking por tipo de juego | Integrada (16/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-85 | Descartada: no era una historia de usuario (ahora es [RNF-01](requisitos-no-funcionales.md#rnf-01--tiempo-de-carga)) | Descartada (27/11) | 0 | — | — | — | — | — | — |
 | HU-86 | Equipos favoritos | Integrada (Sprint 5) | 3 | 4 (Baja) | 3 | 246 | 18 | 2,9 | 2,9 $ |
@@ -217,7 +217,7 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-115 | Recordar este navegador | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-116 | Cambiar el correo de mi cuenta | Integrada (Sprint 5) | 5 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
-**108 historias** (116 números): 46 hechas; 54 integradas en `main` (HU-63 a HU-73 el 06/11 y HU-76 a HU-80 y HU-84 el 16/11, del Sprint 4; y del Sprint 5, HU-86 a HU-92, HU-94 a HU-96 y HU-114 el 17/11, HU-97 a HU-101 el 19/11, HU-105 a HU-107 y HU-111 a HU-113 el 20/11, HU-55 a HU-62, HU-74, HU-75 y HU-81 a HU-83, programadas en los Sprints 3 y 4, el 21/11, y HU-115 y HU-116 el 22/11), y 16 descartadas. Ocho de las descartadas son huecos que se dejan para no cambiar la numeración: HU-85 y HU-93 se quitaron el 27/11 porque no eran historias de usuario (lo que pedía HU-85, ya hecho, es ahora el requisito no funcional [RNF-01](requisitos-no-funcionales.md#rnf-01--tiempo-de-carga)), y HU-102 a HU-104 y HU-108 a HU-110 el 07/12, porque repetían HU-75 (cash-out) y HU-51 (ranking de cada liga), como señaló la RTF del grupo GoodReads. HU-55 a HU-62 se quitaron de `main` el 06/11, al deshacer una subida que se llevó más de lo previsto, y volvieron el 21/11 ([#125](https://github.com/riverri/IS1/pull/125) y [#131](https://github.com/riverri/IS1/pull/131)); desde entonces están integradas. HU-107 tiene dos criterios sin hacer: los bloqueos no se ven en la página del partido ni en el boleto (CA-107.2), y al empezar o suspenderse el partido no se devuelven (CA-107.4). Las integradas están programadas y probadas, pero aún no las ha aceptado el Product Owner en una review, el último punto de la [Definition of Done](../scrum/proceso.md#definition-of-done-una-historia-está-terminada-si). **272 criterios de aceptación** en total: 100 de historias hechas, 159 de las integradas y 13 de las descartadas.
+**108 historias** (116 números): 46 hechas; 54 integradas en `main`: del Sprint 3, HU-55 a HU-62, hechas en una rama y en `main` el 21/11; del Sprint 4, HU-63 a HU-73 el 06/11, HU-76 a HU-80 y HU-84 el 16/11, y HU-74, HU-75 y HU-81 a HU-83, hechas en ramas y en `main` el 21/11; y del Sprint 5, HU-86 a HU-92, HU-94 a HU-96 y HU-114 el 17/11, HU-97 a HU-101 el 19/11, HU-105 a HU-107 y HU-111 a HU-113 el 20/11, y HU-115 y HU-116 el 22/11, y 16 descartadas. Ocho de las descartadas son huecos que se dejan para no cambiar la numeración: HU-85 y HU-93 se quitaron el 27/11 porque no eran historias de usuario (lo que pedía HU-85, ya hecho, es ahora el requisito no funcional [RNF-01](requisitos-no-funcionales.md#rnf-01--tiempo-de-carga)), y HU-102 a HU-104 y HU-108 a HU-110 el 07/12, porque repetían HU-75 (cash-out) y HU-51 (ranking de cada liga), como señaló la RTF del grupo GoodReads. HU-55 a HU-62 se quitaron de `main` el 06/11, al deshacer una subida que se llevó más de lo previsto, y volvieron el 21/11 ([#125](https://github.com/riverri/IS1/pull/125) y [#131](https://github.com/riverri/IS1/pull/131)); desde entonces están integradas. HU-107 tiene dos criterios sin hacer: los bloqueos no se ven en la página del partido ni en el boleto (CA-107.2), y al empezar o suspenderse el partido no se devuelven (CA-107.4). Las integradas están programadas y probadas, pero aún no las ha aceptado el Product Owner en una review, el último punto de la [Definition of Done](../scrum/proceso.md#definition-of-done-una-historia-está-terminada-si). **272 criterios de aceptación** en total: 100 de historias hechas, 159 de las integradas y 13 de las descartadas.
 
 ---
 
@@ -576,7 +576,7 @@ Es un enlace y no un formulario para no crear una sesión a cada visitante.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 36 | 3 (Media) | 3 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| 36 | 3 (Media) | 3 | Integrada (Sprint 3) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -870,7 +870,7 @@ Es la base común de la ampliación: el casino y los mercados de predicción apu
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 42 | 3 (Media) | 4 | Integrada (Sprint 5) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| 42 | 3 (Media) | 4 | Integrada (Sprint 4) | 8 | 656 | 47 | 7,6 | 7,8 $ |
 
 **Criterios de aceptación**
 
@@ -1492,7 +1492,7 @@ Juegos de azar con moneditas virtuales. El azar lo decide siempre el servidor; c
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1508,7 +1508,7 @@ Juegos de azar con moneditas virtuales. El azar lo decide siempre el servidor; c
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 8 | 656 | 47 | 7,6 | 7,8 $ |
 
 **Criterios de aceptación**
 
@@ -1528,7 +1528,7 @@ Sin dividir parejas ni seguro (fuera del alcance).
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 
@@ -1542,7 +1542,7 @@ Sin dividir parejas ni seguro (fuera del alcance).
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1559,7 +1559,7 @@ La ventaja de la casa se controla con reglas reales: la ruleta europea siempre t
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 4 | Integrada (Sprint 5) | 5 | 410 | 29 | 5,0 | 4,8 $ |
+| 37 | 4 (Baja) | 4 | Integrada (Sprint 4) | 5 | 410 | 29 | 5,0 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1582,7 +1582,7 @@ Se juega con 8 barajas y va junto al blackjack (HU-57), en la misma página del 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 38 | 4 (Baja) | 3 | Integrada (Sprint 5) | 3 | 246 | 18 | 3,0 | 2,9 $ |
+| 38 | 4 (Baja) | 3 | Integrada (Sprint 3) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1598,7 +1598,7 @@ Se juega con 8 barajas y va junto al blackjack (HU-57), en la misma página del 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 38 | 4 (Baja) | 3 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| 38 | 4 (Baja) | 3 | Integrada (Sprint 3) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1613,7 +1613,7 @@ Se juega con 8 barajas y va junto al blackjack (HU-57), en la misma página del 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 38 | 4 (Baja) | 3 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| 38 | 4 (Baja) | 3 | Integrada (Sprint 3) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 
@@ -1878,7 +1878,7 @@ Cada usuario se hace un equipo con jugadores reales de las plantillas (HU-49 y H
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 46 | 4 (Baja) | 4 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| 46 | 4 (Baja) | 4 | Integrada (Sprint 4) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1896,7 +1896,7 @@ El precio de cada jugador sale de su nota y de la calidad de su equipo (de unos 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 46 | 4 (Baja) | 4 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,7 | 4,8 $ |
+| 46 | 4 (Baja) | 4 | Integrada (Sprint 4) | 5 | 410 | 29 | 4,7 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1914,7 +1914,7 @@ No hay estadísticas de cada jugador (goles, tarjetas…): todo sale del resulta
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 46 | 4 (Baja) | 4 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| 46 | 4 (Baja) | 4 | Integrada (Sprint 4) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 

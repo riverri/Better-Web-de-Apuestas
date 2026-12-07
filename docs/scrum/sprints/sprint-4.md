@@ -34,6 +34,8 @@ Las historias HU-74 a HU-84 están en [historias-ampliacion-propuestas.md](https
 Por el chat del grupo, los días que se trabaja en el proyecto ([proceso](https://github.com/riverri/IS1/blob/main/docs/scrum/proceso.md)). Se abandona la idea de la línea por persona: qué hice, qué haré y qué me bloquea, y se enfoca a una manera más práctica donde los integrantes del grupo detallan los cambios que se van haciendo al proyecto, así como ideas, avances, problemas, dudas y conflictos técnicos. Se mantendrá está tónica durante los siguientes Sprints.
 
 ## Sprint Review 
+**Historias programadas en este sprint que entraron en `main` en el Sprint 5:** HU-74 (baccarat) y HU-81 a HU-83 (liga fantasy), de David, y HU-75 (cash-out). Suman 25 puntos y se cuentan en este sprint ([métricas](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md#historias-programadas-en-ramas)).
+
 Se han alcanzado los objetivos planeados en el Sprint Planning haciendo hincapié en las facetas detectadas en anteriores Sprints como mejorables. En concreto se ha realizado una revisión de los riesgos decidiendo si ha cambiado su posible impacto sobre el proyecto y se han actualizado los medios de comunicación entre los miembros del proyecto ya que los propuestos en un primer lugar se han considerado ineficientes. Por último, se ha decido poner y dedicar más tiempo a la preparación de la presentación ya que es cuando podemos exponerle al Product Owner nuestro progreso y que él nos de el feedback necesario para el correcto desarrollo del mismo.
 
 ## Sprint Retrospective (_fecha_)

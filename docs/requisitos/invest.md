@@ -83,14 +83,14 @@ Las descartadas (Won't) también se escribieron con este criterio; se incluyen p
 | HU-52 | Doble oportunidad, goles y ambos marcan | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-53 | Cuentas de la casa | Hecha | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-54 | Nombres ofensivos | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
-| HU-55 | Movimientos del saldo | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-56 | Ruleta europea | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-57 | Blackjack | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |
-| HU-58 | Historial de partidas del casino | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
-| HU-59 | Configurar el casino | Integrada (Sprint 5) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
-| HU-60 | Anuncios de otras secciones | Integrada (Sprint 5) | Visitante o usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-61 | Gestionar los anuncios | Integrada (Sprint 5) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
-| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 5) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
+| HU-55 | Movimientos del saldo | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-56 | Ruleta europea | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-57 | Blackjack | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |
+| HU-58 | Historial de partidas del casino | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
+| HU-59 | Configurar el casino | Integrada (Sprint 3) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
+| HU-60 | Anuncios de otras secciones | Integrada (Sprint 3) | Visitante o usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-61 | Gestionar los anuncios | Integrada (Sprint 3) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
+| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 3) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
 | HU-63 | Crear, cerrar y anular mercados de predicción | Integrada (06/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-64 | Comprar participaciones | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-65 | Vender participaciones | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
@@ -102,16 +102,16 @@ Las descartadas (Won't) también se escribieron con este criterio; se incluyen p
 | HU-71 | Vender criptomonedas | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-72 | Mi cartera de criptomonedas | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-73 | Configurar las criptomonedas | Integrada (06/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-74 | Baccarat | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) | I: se apoya en el casino (HU-56 a HU-59), que ya estaba hecho al planificarla. |
-| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (7) |  |
+| HU-74 | Baccarat | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) | I: se apoya en el casino (HU-56 a HU-59), que ya estaba hecho al planificarla. |
+| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (7) |  |
 | HU-76 | Riesgo de la casa por evento | Integrada (16/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-77 | Correo al ganar una apuesta | Integrada (16/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-78 | Montar una quiniela | Integrada (16/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-79 | Echar un boleto | Integrada (16/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-80 | Repartir el bote de la quiniela | Integrada (16/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-83 | Clasificación fantasy | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
+| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-83 | Clasificación fantasy | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
 | HU-84 | Ranking por tipo de juego | Integrada (16/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) | I: filtra por los juegos de otras historias (casino, predicciones, cripto y quiniela), ya hechas al planificarla. |
 | HU-85 | Hueco: no era una historia de usuario | Descartada (27/11) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que pedía es ahora [RNF-01](requisitos-no-funcionales.md). |
 | HU-86 | Equipos favoritos | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
