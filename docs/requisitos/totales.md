@@ -4,7 +4,7 @@
 
 - **Historias:** 108 (116 números; HU-85, HU-93, HU-102, HU-103, HU-104, HU-108, HU-109, HU-110 son huecos de historias descartadas porque no lo eran o estaban duplicadas).
 - **Criterios de aceptación:** 272.
-- **Pruebas automáticas:** 783 en 126 clases.
+- **Pruebas automáticas:** 794 en 127 clases.
 
 | Estado | Historias | Criterios | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---:|---:|---:|---:|---:|---:|---:|

@@ -1,4 +1,4 @@
-# Sprint 3 · _(21/10-03/11)_
+# Sprint 3 · 21/10 – 03/11
 
 > Acta del sprint, por completar por el equipo. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-3.md`: para cambiarla, edita ese archivo.
 
