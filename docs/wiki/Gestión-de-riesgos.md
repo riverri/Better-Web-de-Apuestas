@@ -123,7 +123,7 @@ La probabilidad se valora para lo que queda de proyecto, hasta la defensa. Que u
 | R23 | Dependencia de GitHub | Remota | Seria | Servicio fiable, pero toda la CI y la wiki dependen de él |
 | R24 | Dependencia de la herramienta de IA | Ocasional | Seria | Casi todo el código sale de ella y no todos tienen un plan de pago |
 | R25 | Actualizaciones que rompen la compilación | Ocasional | Menor | Dependabot abrió más de diez PR de actualización; ninguno rompió `main` porque la CI los comprueba |
-| R26 | Permisos concentrados en una cuenta | Remota | Seria | Una sola cuenta administra el repositorio, y la protección de `main` sigue sin activar |
+| R26 | Permisos concentrados en una cuenta | Remota | Seria | Una sola cuenta administra el repositorio; la protección de `main` tardó en activarse (07/12) porque solo podía hacerlo esa cuenta |
 | R27 | Configuración incompleta del despliegue | Ocasional | Menor | Pasó el 23/11 (despliegue sin `REMEMBER_ME_KEY`); Render sigue sin servidor de correo (decisión 0008) |
 | R28 | Enlaces rotos al reorganizar la documentación | Probable | Despreciable | Pasó el 07/12, al mover las RTF a carpetas |
 | R29 | Comunicación deficiente en el equipo | Ocasional | Menor | Es una acción de mejora del Sprint 4 y hay mensajes del grupo sin leer |
@@ -221,7 +221,7 @@ Las secciones 3.1 a 3.12 son los 12 riesgos intolerables y altos. La 3.13 son lo
 **Qué cubre:** que el equipo no entienda el código que hay en `main` y no pueda mantenerlo ni encontrar sus fallos. No saber explicarlo en la defensa es R07.
 
 #### 3.1.1 Reducción
-- Nada entra en `main` sin un pull request revisado y aprobado por un miembro que no lo haya generado. Quien lo aprueba tiene que poder explicarlo, en el sentido de la supervisión (3.1.2).
+- Nada entra en `main` sin un pull request revisado y aprobado por un miembro que no lo haya generado. Quien lo aprueba tiene que poder explicarlo, en el sentido de la supervisión (3.1.2). Desde el 07/12, GitHub lo impone con la protección de `main`.
 - **Tamaño máximo de un pull request: 400 líneas de código cambiadas**, sin contar pruebas ni documentación. Al ritmo de revisión medido (138 líneas por hora) son unas tres horas, una sesión de revisión. Una historia más grande se divide en varios PR.
 - **Tiempo reservado para revisar:** al planificar un sprint, una tercera parte de las horas del equipo es para revisar. Revisar es lo que más pesa en las horas con IA (111 de 180 en las historias hechas).
 - Quien abre el pull request explica con sus palabras qué cambia y por qué, en la plantilla del PR.
@@ -516,4 +516,5 @@ Lo que se ha apuntado en las retrospectivas y en las actas de cada sprint, reuni
 | 5 | R27 · Configuración incompleta del despliegue | Se hizo real | Un despliegue sin `REMEMBER_ME_KEY` (23/11) y Render sin servidor de correo | La aplicación arranca sin la clave; registro sin correo mientras no haya servidor (decisión 0008) |
 | Cierre (7/12) | Todos | Nueva valoración | Versión del 7/12, con lo que señalaron las RTF del Taller, la interna y la de GoodReads | R19 se une a R07 y R22 a R02; nueve riesgos nuevos (R23 a R31); plan RSGR completo para los 12 intolerables y altos; problemas en la sección 2.5 |
 | Cierre (7/12) | R05 · Requisitos poco claros o cambiantes | Se hizo real | HU-102 a HU-104 repetían HU-75 y HU-108 a HU-110 repetían HU-51 (RTF de GoodReads) | Descartadas como huecos; lo que añadían HU-103 y HU-104 pasa a CA-75.5 a CA-75.7 |
+| Cierre (7/12) | R21 · Pérdida de noción de lo que la IA desarrolla | Baja | Entre el 30/11 y el 07/12 entraron 14 commits directos en `main`, sin PR. El 07/12 se activó la protección de `main`: GitHub ya exige un PR con la CI en verde y la aprobación de otro miembro, también a los administradores | El primer paso de reducción de R21 (3.1.1) lo impone ya GitHub |
 | Cierre (7/12) | R28 · Enlaces rotos | Se hizo real | Al mover las RTF a carpetas, los enlaces del índice dejaron de funcionar | Arreglar los enlaces de `docs/RTFs/README.md` |
