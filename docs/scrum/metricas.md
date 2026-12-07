@@ -10,7 +10,7 @@ Puntos de historia de cada sprint, sacados de las [actas de los sprints](sprints
 | [2](sprints/sprint-2.md) | 3/10 – 17/10 | 5 | HU-17, recuperar la contraseña. El resto del sprint fue trabajo sin puntos: 34 fallos corregidos, criterios de aceptación, prioridades, wiki y gestión de riesgos |
 | [3](sprints/sprint-3.md) | 21/10 – 3/11 | 2 | HU-54, nombres ofensivos (22/10). El objetivo del sprint fue entender el código que ya había: comentarlo, resumirlo y revisarlo, trabajo sin puntos |
 | [4](sprints/sprint-4.md) | 4/11 – 17/11 | 65 | HU-63 a HU-73 (predicciones y cripto, 06/11), HU-76 a HU-80 y HU-84 (16/11): 62 puntos de historias, más los 3 del requisito no funcional RNF-01 (15/11) |
-| [5](sprints/sprint-5.md) | 18/11 – 1/12 | 111 (a 27/11) | 26 historias estimadas: HU-55 a HU-62, HU-74, HU-75, HU-81 a HU-83, HU-86 a HU-92, HU-94 a HU-101 y HU-114 a HU-116. Además, 9 integradas sin estimar (HU-102 a HU-107 y HU-111 a HU-113), que no suman. Sprint en curso |
+| [5](sprints/sprint-5.md) | 18/11 – 1/12 | 135 | 37 historias: HU-55 a HU-62, HU-74, HU-75, HU-81 a HU-83, HU-86 a HU-92, HU-94 a HU-101, HU-105 a HU-107 y HU-111 a HU-116. HU-105 a HU-107 y HU-111 a HU-113 se estimaron el 30/11, después de integrarlas, y HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas de HU-75 y HU-51 |
 
 - La mayor parte del código se escribió en el Sprint 1 con ayuda de IA, en dos días. Por eso **estas velocidades no sirven para planificar** los siguientes sprints: no dicen cuánto trabajo cabe en un sprint del equipo.
 - Desde el Sprint 3 se planifica con la estimación en horas de cada historia ([historias de usuario](../requisitos/historias-de-usuario.md#estimación)) y las horas que cada persona puede dedicar.
@@ -65,7 +65,7 @@ Puntos de historia de cada sprint, sacados de las [actas de los sprints](sprints
 - El 17/11, un día antes de empezar, ya se habían integrado 34 puntos (#113, HU-86 a HU-96 y HU-114).
 - El 21/11 se integró todo lo que quedaba (56 puntos: casino, anuncios, movimientos, baccarat, cash-out y liga fantasy). Desde entonces el sprint ha sido depuración y documentación, trabajo sin puntos.
 - El 22/11 entraron HU-115 y HU-116 (6 puntos), que no estaban planificadas: el alcance sube de 105 a 111.
-- No cuentan HU-102 a HU-107 ni HU-111 a HU-113, integradas el 20/11 pero sin estimar.
+- No cuentan HU-102 a HU-107 ni HU-111 a HU-113, integradas el 20/11 pero sin estimar el 27/11, cuando se hizo esta tabla. Al cerrar el sprint, el alcance es de 135 puntos: HU-105 a HU-107 y HU-111 a HU-113 (24 puntos) se estimaron el 30/11, y HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas. Con ellas, los 24 puntos también se integraron el 20/11.
 - **Lectura:** el burndown cae de golpe en vez de seguir la línea ideal porque las historias se integraron en bloques grandes y no una a una. Es la misma señal que el defecto B-03 de la revisión interna (pull requests muy grandes).
 - Para el Sprint 6: apuntar en cada daily los puntos pendientes, en el acta del sprint, con esta tabla.
 

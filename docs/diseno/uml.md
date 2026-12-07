@@ -51,7 +51,7 @@ flowchart LR
         cu24(["Jugar al casino: ruleta, blackjack y baccarat (HU-56, HU-57, HU-58, HU-74)"])
         cu25(["Comprar y vender en mercados de predicción (HU-64 a HU-68)"])
         cu26(["Comprar y vender criptomonedas y ver mi cartera (HU-69 a HU-72)"])
-        cu27(["Cobrar una apuesta antes de tiempo (HU-75, HU-102 a HU-104)"])
+        cu27(["Cobrar una apuesta antes de tiempo (HU-75)"])
         cu28(["Echar un boleto de la quiniela (HU-79)"])
         cu29(["Equipo fantasy: fichar y ver la clasificación (HU-81, HU-82, HU-83)"])
         cu30(["Retar a otro jugador 1 contra 1 (HU-89)"])
