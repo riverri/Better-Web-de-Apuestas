@@ -43,17 +43,14 @@ Las horas estimadas son las «horas con IA» de cada historia en [historias-de-u
 
 **Hecho hasta ahora:** las dieciséis historias (HU-86 a HU-92, HU-94 a HU-101 y HU-114) están integradas en `main`, con sus 41 criterios de aceptación cubiertos por pruebas automáticas ([trazabilidad](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md)). La fusión de las historias propuestas con `historias-de-usuario.md`, que el acta del Sprint 4 dejaba para este sprint, también está hecha ([#107](https://github.com/riverri/IS1/pull/107)).
 
-## Daily scrums
-- **_fecha_:**
-
-## Sprint Review (_fecha_)
+## Sprint Review (28/11)
 - **Historias completadas:** En este Sprint se realizaron 30 HU, que son más que el número inicial de 16 HU planificadas
 - **Historias no completadas (vuelven al Product Backlog):** Ninguna se han realizado todas las HU propuestas para el proyecto
 - **Horas reales frente a estimadas:**
 
 Como ya ha sido mencionado en el Sprint Planning el equipo contaba con un Sprint más para terminar el proyecto, por ello cuando fuimos notificados de que este sería el último Sprint se decidió desarrollar todas las HU que estaban planificadas para estos dos últimos Sprints (Sabemos que en SCRUM se planifica Sprint a Sprint, pero como eran los dos últimos, todo lo que no se había planificado para este Sprint se había dejado para el siguiente o descartado ) para dejar terminado y cerrado el proyecto y para dar la oportunidad de participar a aquellos miembros que habían realizado menos tareas durante los Sprints precedentes. Por todo ello, somos conscientes de que este Sprint conllevó una carga de trabajo descompensada con los realizados con anterioridad.
 
-## Sprint Retrospective (_fecha_)
+## Sprint Retrospective (28/11)
 
 ### Seguimiento de las acciones del Sprint 4
 | Acción | ¿Se cumplió? |
