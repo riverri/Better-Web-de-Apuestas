@@ -23,11 +23,13 @@ ITERACIONES = [
 ]
 
 # Sprint 5 (18/11 – 01/12): (día, puntos de las historias del sprint, puntos ya integrados en main al acabar el día).
-# El 17/11, antes de empezar, ya se habían integrado 34 puntos (#113). El 22/11 entraron HU-115 y HU-116 (6 puntos),
-# que no estaban planificadas: el alcance sube de 105 a 111. HU-102 a HU-107 y HU-111 a HU-113 no cuentan: sin estimar.
+# El 17/11, antes de empezar, ya se habían integrado 34 puntos (#113). El alcance planificado son 105 puntos: las 16
+# historias del Sprint Backlog (49) y las 13 de los Sprints 3 y 4 que faltaba integrar (56). El 20/11 entran 24 puntos
+# adelantados del Sprint 6 (HU-105 a HU-107 y HU-111 a HU-113) y el 22/11, 6 más (HU-115 y HU-116): alcance final, 135.
 SPRINT_5 = [
-    ("18/11", 105, 34), ("19/11", 105, 49), ("20/11", 105, 49), ("21/11", 105, 105), ("22/11", 111, 111),
-    ("23/11", 111, 111), ("24/11", 111, 111), ("25/11", 111, 111), ("26/11", 111, 111), ("27/11", 111, 111),
+    ("18/11", 105, 34), ("19/11", 105, 49), ("20/11", 129, 73), ("21/11", 129, 129), ("22/11", 135, 135),
+    ("23/11", 135, 135), ("24/11", 135, 135), ("25/11", 135, 135), ("26/11", 135, 135), ("27/11", 135, 135),
+    ("28/11", 135, 135), ("29/11", 135, 135), ("30/11", 135, 135), ("01/12", 135, 135),
 ]
 DIAS_SPRINT_5 = ["18/11", "19/11", "20/11", "21/11", "22/11", "23/11", "24/11", "25/11", "26/11", "27/11",
                  "28/11", "29/11", "30/11", "01/12"]
