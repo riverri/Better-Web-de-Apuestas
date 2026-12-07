@@ -50,7 +50,7 @@ Se ha usado como lista de comprobación el **Top 10 de Boehm** y se han revisado
 
 Cada descripción dice qué puede pasar y **qué consecuencia** tendría.
 
-**31 números, 29 riesgos.** Los identificadores van de R01 a R31, pero R19 y R22 ya no son riesgos propios: el 07/12 se unieron a R07 y R02 porque decían lo mismo (RTF de GoodReads, 2.3). Sus números se dejan sin usar para no renumerar los demás, como los huecos de las historias. Por eso aparecen en esta tabla, pero no se valoran ni se priorizan: en el análisis, la matriz y la tabla ordenada hay 29.
+**29 riesgos.** No hay R19 ni R22: el 07/12 se unieron a R07 y R02 porque decían lo mismo (RTF de GoodReads, 2.3). Sus números no se reutilizan para que las actas antiguas que los citan sigan apuntando al mismo riesgo.
 
 | ID | Riesgo | Tipo | Descripción y consecuencia | Top 10 de Boehm |
 |---|---|:-:|---|---|
@@ -72,10 +72,8 @@ Cada descripción dice qué puede pasar y **qué consecuencia** tendría.
 | R16 | Construir algo que el Product Owner no valora | N | La ampliación no es lo que el profesor esperaba. El esfuerzo no cuenta en la nota. | Desarrollo de funciones erróneas |
 | R17 | Interfaz poco usable | T | Las pantallas nuevas se ven mal en el móvil o son confusas. El usuario no encuentra lo que busca y la accesibilidad empeora. | Desarrollo erróneo del interfaz |
 | R18 | Filtración de credenciales | T | La clave de la API o las contraseñas del servidor acaban en el repositorio o en capturas compartidas. Otra persona puede usarlas y gastar el cupo o entrar en el servidor. | — |
-| R19 | *Se une a R07 desde el 07/12* | — | — | — |
 | R20 | Subestimación de la capacidad de la IA | P | La IA produce en horas lo que se planificó para semanas, y se integra más código del que el equipo puede revisar. *Es lo contrario de R03: aquí el plan se queda corto.* | Planificaciones y presupuestos poco realistas |
 | R21 | Pérdida de noción de lo que la IA desarrolla | N | El código crece más deprisa de lo que el equipo lo lee. Los fallos pasan sin que nadie los vea y el proyecto no se puede mantener. *Este riesgo es el producto; no saber explicarlo en la defensa es R07.* | Deficiencias del personal |
-| R22 | *Se une a R02 desde el 07/12* | — | — | — |
 | R23 | Dependencia de GitHub | T | GitHub o GitHub Actions se caen o se quedan sin minutos gratuitos. No se pueden fusionar PR con la CI en verde ni publicar la wiki. | Deficiencias en componentes externos |
 | R24 | Dependencia de la herramienta de IA | P | La herramienta de IA se cae, llega a su límite de uso o deja de ser asequible, y no todos los miembros tienen un plan de pago. Quien no la tiene depende de otro para su parte. | Deficiencias en componentes externos |
 | R25 | Actualizaciones que rompen la compilación | T | Una actualización de dependencias (Dependabot, Spring Boot, Java) cambia el comportamiento. La CI falla o el despliegue no arranca. | — |
@@ -486,7 +484,7 @@ Lo que se hizo en cada sprint y lo que queda hasta la entrega. Todos los riesgos
 
 ## 5. Resumen
 
-- **29 riesgos**, aunque los números lleguen a R31: R19 y R22 se unieron a R07 y R02 y sus números se dejan sin usar. Son 4 intolerables, 8 altos, 8 medios y 9 bajos.
+- **29 riesgos:** 4 intolerables, 8 altos, 8 medios y 9 bajos. R19 y R22 se unieron a R07 y R02.
 - **Los 12 intolerables y altos tienen plan RSGR completo**, los 8 medios una medida de reducción y los 9 bajos un plan de contingencia. Así el plan cubre el 83 % de la exposición: la regla de Pareto no se cumple, porque el riesgo está muy repartido.
 - **Lo más urgente es un problema, no un riesgo:** la clave de la API que se vio en una captura (R18) hay que cambiarla ya.
 - **El riesgo más grave sigue siendo R21, la pérdida de noción de lo que la IA desarrolla.** El reto ya no es producir código, sino entenderlo, revisarlo y explicarlo. Por eso esta versión fija un tamaño máximo de PR, reserva tiempo para revisar y define qué es «saber explicar».
