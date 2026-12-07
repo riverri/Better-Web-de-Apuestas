@@ -125,17 +125,17 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-23 | Apuesta simple | Hecha | 2 | 1 (Muy alta) | 5 | 410 | 29 | 4,7 | 4,8 $ |
 | HU-24 | Apuestas activas | Hecha | 1 | 2 (Alta) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 | HU-25 | Resolución automática | Hecha | 3 | 2 (Alta) | 8 | 656 | 47 | 7,5 | 7,8 $ |
-| HU-26 | Cancelar una apuesta | Hecha | 2 | 2 (Alta) | 2 | 164 | 12 | 1,9 | 1,9 $ |
-| HU-27 | Cambiar el importe | Hecha | 2 | 2 (Alta) | 2 | 164 | 12 | 2,1 | 1,9 $ |
+| HU-26 | Cancelar una apuesta | Hecha | 2 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-27 | Cambiar el importe | Hecha | 2 | 3 (Media) | 2 | 164 | 12 | 2,1 | 1,9 $ |
 | HU-28 | Boleto de combinadas | Hecha | 3 | 2 (Alta) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 | HU-29 | Multiplicador total y ganancia potencial | Hecha | 3 | 2 (Alta) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 | HU-30 | Resolución de combinadas | Hecha | 3 | 2 (Alta) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 | HU-31 | Ficha del equipo | Hecha | 2 | 3 (Media) | 5 | 410 | 29 | 4,7 | 4,8 $ |
-| HU-32 | Gráfico de evolución | Hecha | 1 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| HU-32 | Gráfico de evolución | Hecha | 1 | 3 (Media) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 | HU-33 | Cara a cara | Hecha | 2 | 3 (Media) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 | HU-34 | Historial | Hecha | 1 | 2 (Alta) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-35 | Estadísticas personales | Hecha | 1 | 2 (Alta) | 3 | 246 | 18 | 2,8 | 2,9 $ |
-| HU-36 | Ranking | Hecha | 4 | 2 (Alta) | 5 | 410 | 29 | 5,0 | 4,8 $ |
+| HU-36 | Ranking | Hecha | 4 | 3 (Media) | 5 | 410 | 29 | 5,0 | 4,8 $ |
 | HU-37 | Avisos | Hecha | 3 | 4 (Baja) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 | HU-38 | Seguir a otro usuario | Descartada (Won't) | 1 | 5 (Muy baja) | 3 | — | — | — | — |
 | HU-39 | Seguidos y seguidores | Descartada (Won't) | 1 | 5 (Muy baja) | 2 | — | — | — | — |
@@ -145,10 +145,10 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-43 | Copiar una apuesta | Descartada (Won't) | 2 | 5 (Muy baja) | 5 | — | — | — | — |
 | HU-44 | Apuestas a largo plazo | Hecha | 3 | 3 (Media) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 | HU-45 | Gestión de mercados | Hecha | 3 | 3 (Media) | 5 | 410 | 29 | 4,9 | 4,8 $ |
-| HU-46 | Editar o borrar un evento | Hecha | 2 | 1 (Muy alta) | 3 | 246 | 18 | 3,0 | 2,9 $ |
+| HU-46 | Editar o borrar un evento | Hecha | 2 | 2 (Alta) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 | HU-47 | Cambiar nombre y contraseña | Hecha | 3 | 3 (Media) | 2 | 164 | 12 | 2,2 | 1,9 $ |
 | HU-48 | Perfil público de un jugador | Hecha | 1 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
-| HU-49 | Plantilla y alineación probable | Hecha | 2 | 4 (Baja) | 5 | 410 | 29 | 4,7 | 4,8 $ |
+| HU-49 | Plantilla y alineación probable | Hecha | 2 | 3 (Media) | 5 | 410 | 29 | 4,7 | 4,8 $ |
 | HU-50 | Plantillas desde la API y a mano | Hecha | 2 | 3 (Media) | 5 | 410 | 29 | 4,7 | 4,8 $ |
 | HU-51 | Ligas privadas | Hecha | 3 | 4 (Baja) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 | HU-52 | Doble oportunidad, goles y ambos marcan | Hecha | 3 | 3 (Media) | 8 | 656 | 47 | 7,5 | 7,8 $ |
@@ -332,7 +332,7 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 29 | 1 (Muy alta) | 1 (it. 8) | Hecha | 3 | 246 | 18 | 3,0 | 2,9 $ |
+| 29 | 2 (Alta) | 1 (it. 8) | Hecha | 3 | 246 | 18 | 3,0 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -824,7 +824,7 @@ Es la base común de la ampliación: el casino y los mercados de predicción apu
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 14 | 2 (Alta) | 1 (it. 2) | Hecha | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| 14 | 3 (Media) | 1 (it. 2) | Hecha | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 
@@ -839,7 +839,7 @@ Es la base común de la ampliación: el casino y los mercados de predicción apu
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 14 | 2 (Alta) | 1 (it. 7) | Hecha | 2 | 164 | 12 | 2,1 | 1,9 $ |
+| 14 | 3 (Media) | 1 (it. 7) | Hecha | 2 | 164 | 12 | 2,1 | 1,9 $ |
 
 **Criterios de aceptación**
 
@@ -1016,7 +1016,7 @@ Estas tres propuestas concretan HU-75 para combinadas y quedan fuera de la [matr
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 20 | 4 (Baja) | 1 (it. 9) | Hecha | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| 20 | 3 (Media) | 1 (it. 9) | Hecha | 3 | 246 | 18 | 2,8 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1030,7 +1030,7 @@ Estas tres propuestas concretan HU-75 para combinadas y quedan fuera de la [matr
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 32 | 4 (Baja) | 1 (it. 10) | Hecha | 5 | 410 | 29 | 4,7 | 4,8 $ |
+| 32 | 3 (Media) | 1 (it. 10) | Hecha | 5 | 410 | 29 | 4,7 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1111,7 +1111,7 @@ Estas tres propuestas concretan HU-75 para combinadas y quedan fuera de la [matr
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 24 | 2 (Alta) | 1 (it. 2 y 3) | Hecha | 5 (3 + 2) | 410 | 29 | 5,0 | 4,8 $ |
+| 24 | 3 (Media) | 1 (it. 2 y 3) | Hecha | 5 (3 + 2) | 410 | 29 | 5,0 | 4,8 $ |
 
 **Criterios de aceptación**
 
