@@ -461,7 +461,7 @@ Los prompts no se guardaron en el repositorio: no hay ningún archivo de instruc
 - **Encargos demasiado grandes.** #108 metía 12 historias en un PR de 4.596 líneas. Se deshizo (#112) y se volvió a subir sin el cash-out (#113).
 - **Revisión obligatoria.** El 07/12, #205 deshizo #203 y #204 porque se habían fusionado sin revisión, y #206 los vuelve a proponer para que los revise otro miembro.
 
-**Instrucciones permanentes fuera del repositorio (David Ortega).** David no escribía las reglas en cada prompt. Las dejó fijas en la configuración de Claude Code, en su equipo y no en el repositorio (por eso no hay `CLAUDE.md` en Git):
+**Instrucciones permanentes fuera del repositorio (David Ortega).** No escribía las reglas en cada prompt: las dejó fijas en la configuración de Claude Code, en su equipo y no en el repositorio (por eso no hay `CLAUDE.md` en Git):
 
 - **GitHub solo para leer:** la IA trabaja en ramas locales y no hace push, no abre PR ni borra ramas sin una autorización explícita en el chat. Cada subida empieza con una frase suya («sube toda la documentación sin PR», «cierra ramas», «fusiona los PR») y cada parada también («no lo subas todavía»).
 - **Reparto de tareas entre modelos:** Claude planifica, revisa y depura. El trabajo mecánico (implementar con una especificación cerrada, escribir pruebas, resumir documentos largos) se delega a otros modelos con un script, y Claude comprueba el resultado y ejecuta él las pruebas.
@@ -489,19 +489,12 @@ El repositorio no guarda las conversaciones. Guarda lo que la IA escribió al fi
 - *Qué hizo la IA:* aprobó y fusionó #206. La CI de `main` falló en el job de PostgreSQL; leyó el log y vio que era un error 429 de Maven Central (demasiadas peticiones), no del código. Relanzó solo ese job, esperó al verde y después fusionó #207.
 - *Qué muestra:* el humano decide cuándo se toca el repositorio, y la IA comprueba cada paso en vez de dar por buena la primera señal.
 
-**2. Revisión del código de otro miembro (21/11).**
+**2. Revisión del cash-out (21/11).**
 
 - *Prompt (resumido):* revisar el código de los demás que había entrado en `main`, sobre todo el cash-out del PR #128.
-- *Qué hizo la IA:* encontró un fallo grave y lo demostró con una prueba: apostando fuerte al mismo resultado, cobrando una apuesta y cancelando la otra se ganaba dinero (con 20 de saldo, +1,83 cada vez, repetible). Encontró además que el cash-out solo valía para combinadas, aunque el criterio CA-75.1 decía «simple o combinada».
-- *Decisión humana:* David pidió abrir issues y un PR con el arreglo: issues #134 a #137 y PR #138, con dos pruebas que fallan sin el arreglo.
+- *Qué hizo la IA:* detectó un fallo y lo comprobó con una prueba: apostando fuerte al mismo resultado, cobrando una apuesta y cancelando la otra se ganaba dinero (con 20 de saldo, +1,83 cada vez, repetible). Encontró además que el cash-out solo valía para combinadas, aunque el criterio CA-75.1 decía «simple o combinada».
+- *Decisión humana:* abrir issues y un PR con el arreglo: issues #134 a #137 y PR #138, con dos pruebas que fallan sin el arreglo.
 - *Qué muestra:* la IA sirve para revisar, no solo para generar; qué se arregla y cómo se comunica al equipo lo decide una persona.
-
-**3. Un error de la IA (21/11).**
-
-- *Prompt (resumido):* fusionar en orden los PR pendientes del Sprint 5, cuya integración ya se había probado en local (584 pruebas en verde).
-- *Qué pasó:* la IA fusionó el PR #132 21 segundos después de su base (#125). GitHub aún no había cambiado la base a `main`, así que #132 entró en una rama equivocada y hubo que rehacerlo en #140.
-- *Qué se hizo:* se documentó como incidencia I-01 (PR #141) y quedó una regla en «Cómo contribuir»: no fusionar un PR apilado justo después de su base.
-- *Qué muestra:* la IA también se equivoca. Que fuese visible y quedara una regla se debe a que se registró, no a que no pasara.
 
 *A completar por los demás miembros: sus propios ejemplos (por ejemplo, el encargo de una iteración del Sprint 1, el de una ronda de depuración o uno de Codex).*
 
