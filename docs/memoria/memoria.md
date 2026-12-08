@@ -565,7 +565,7 @@ Dependabot es un bot: abrió 12 PR para actualizar dependencias y no cuenta para
 |---|---|---|---|---|
 | Carlos Martín-Salas | Equipo de Desarrollo | Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe | 8 | 73 |
 | Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios | 0 | 13 |
-| David Ortega | Equipo de Desarrollo | Ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; RTF del Planificador | 21 | 47 |
+| David Ortega | Equipo de Desarrollo | Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del código de otros; grafo del equipo; RTF del Planificador | 21 | 47 |
 | Jing Li | Equipo de Desarrollo | MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna | 90 | 151 |
 | Carlos Jurado | Scrum Master y Equipo de Desarrollo | Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF | 3 | 58 |
 
@@ -618,28 +618,37 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 
 **Rol:** Equipo de Desarrollo.
 
-- **Sprints 1 y 2:** no hay commits ni PR suyos en el repositorio.
+- **Sprints 1 y 2:** no hay commits ni PR suyos en el repositorio. Participó en las reuniones del equipo de esos sprints. En la sesión de ideas del Sprint 2 ([discusión #74](https://github.com/riverri/Better-Web-de-Apuestas/discussions/74), 16/10) propuso la mayor parte de lo que después fue la ampliación: un casino con blackjack, póker, baccarat y ruleta, mercados de predicción tipo Polymarket, anuncios propios de la plataforma y un tutorial para los usuarios nuevos. También apoyó la liga fantasy que propuso Jing Li. De esas ideas salieron las historias HU-55 a HU-74 y HU-81 a HU-83, que programó él en los sprints siguientes.
 - **Sprint 3:**
   - PR #85 (23–26/10): comentarios explicativos en el código y arreglo para compilar con el compilador de Eclipse. Es la tarea «Comentar el código» que le asignó la planificación.
-  - PR #86 a #90 (23–24/10), con el código, las pruebas y la documentación de cada parte de la ampliación: movimientos del saldo (HU-55), anuncios internos (HU-60 a HU-62), casino con ruleta y blackjack (HU-56 a HU-59), mercados de predicción (HU-63 a HU-68) y cartera de criptomonedas (HU-69 a HU-73).
+  - PR #86 a #90 (23–24/10): la ampliación, con su código, sus pruebas y su documentación. Son los movimientos del saldo (HU-55), los anuncios internos (HU-60 a HU-62), el casino con ruleta y blackjack (HU-56 a HU-59), los mercados de predicción (HU-63 a HU-68) y la cartera de criptomonedas (HU-69 a HU-73).
 - **Sprint 4:**
-  - PR #99 (06/11): diez arreglos de la revisión del código de `main`, cada uno con su prueba; integración en orden de los PR #86 a #90; y arreglo de los cuatro fallos que la revisión del Sprint 3 encontró en ellos.
-  - Commit del 06/11: revisión de la documentación frente a la teoría, acta del Sprint 4, historias propuestas HU-74 a HU-84 y decisión 0003 (seguir el Sprint Backlog en el grafo).
-  - PR #100 (06/11) y #101 (13/11): quitan de `main` los anuncios, la página de movimientos y el casino, hasta que se aprueben.
-  - Horas reales del Sprint Backlog en el acta del Sprint 4 (13/11) y PR #114 (17/11), enlace de solo lectura del grafo.
+  - PR #99 (06/11): diez arreglos de la revisión del código de `main`, cada uno con su prueba. Además integra en orden los PR #86 a #90 y arregla los cuatro fallos que la revisión del Sprint 3 encontró en ellos.
+  - Commit del 06/11: revisión de la documentación frente a la teoría de la asignatura, acta del Sprint 4, historias propuestas HU-74 a HU-84 y decisión 0003 (seguir el Sprint Backlog en el grafo).
+  - **Grafo de seguimiento del equipo (05/11–17/11).** Puso en marcha la aplicación del grafo de tareas: base de datos en Supabase, publicación en Vercel (grafo-better.vercel.app) e importación del proyecto (159 tareas, 7 sprints y 22 riesgos). Después la mantuvo: el 13/11 y el 17/11 actualizó el estado de las historias y corrigió los accesos de los miembros que no veían el proyecto.
+  - PR #100 (06/11) y #101 (13/11): quitan de `main` los anuncios, la página de movimientos y el casino hasta que se aprueben.
+  - Horas reales del Sprint Backlog en el acta del Sprint 4 (13/11). PR #114 (17/11): enlace de solo lectura del grafo.
 - **Sprint 5:**
   - PR #125 y #131 (19–21/11): vuelven a `main` el casino (HU-56 a HU-59), los anuncios (HU-60 a HU-62) y la página de movimientos (HU-55).
   - PR #133 (21/11): liga fantasy (HU-81 a HU-83).
   - PR #132 y #140 (21/11): baccarat (HU-74). El #132 se fusionó en una rama equivocada y el #140 lo volvió a llevar a `main`.
-  - PR #138 (21/11): arreglo del cash-out con el dinero apostado por el propio jugador.
+  - **Revisión del código de otros (21/11).** Al revisar el cash-out del PR #128 encontró un fallo grave: apostando fuerte al mismo resultado, cobrando y cancelando la otra apuesta se ganaba dinero de forma repetible. Lo demostró con una prueba y abrió los issues #134 a #137.
+  - PR #138 (21/11): arreglo del cash-out (cierra #134), con dos pruebas nuevas que fallan sin el arreglo.
   - PR #141 (21/11): explica en el acta del Sprint 5 y en la wiki la fusión de PR en desorden de ese día (incidencia I-01).
-  - Fusionó 7 PR de Dependabot (22/11) y el PR #178.
+  - Fusionó 7 PR de Dependabot (22/11) uno a uno, comprobando la CI de `main` después de cada uno, y el PR #178.
   - PR #179 (abierto el 30/11): informe y acta de la RTF al Planificador de Estudios. El acta lo nombra jefe de la revisión y registrador.
-- **Cierre (04/12):** PR #185 (reflexión sobre las estimaciones en `metricas.md`), #199 (diagramas UML al día con la ampliación) y #200 (cómo se estimó en cada Sprint Planning). Fusionó 5 PR de Dependabot y el PR #202.
+- **Cierre:**
+  - 04/12: revisó qué faltaba según las instrucciones de la entrega final y lo dejó en GitHub como los issues #186 a #198, con las etiquetas `entrega-final`, `prioridad: alta` y `prioridad: baja`.
+  - 04/12: PR #185 (reflexión sobre las estimaciones), #199 (diagramas UML al día con la ampliación) y #200 (cómo se estimó en cada Sprint Planning). Fusionó 5 PR de Dependabot y el PR #202.
+  - 08/12: revisó, aprobó y fusionó los PR #206 y #207 de Jing Li, los primeros que pasaron por la protección de `main`.
 
-**Datos:** 21 PR abiertos (16 fusionados; los #86 a #90 entraron a través del #99). 47 commits en `main` (43 como «David» y 4 como «davidortega75»). Fusionó 14 PR de otros (12 de Dependabot).
+**Uso de IA y supervisión:** casi todo su trabajo (el código de la ampliación, las revisiones, los arreglos y la documentación) lo hizo con un asistente de IA, Claude Code, siempre bajo su supervisión directa y con un control estrecho:
 
-*Pendiente: que David Ortega lo revise y lo complete.*
+- **Él decidía qué se hacía y en qué orden.** Cada bloque de trabajo empezaba con un plan por pasos acordado con él, y la IA no pasaba al siguiente paso sin su confirmación.
+- **Nada llegaba a GitHub sin su permiso.** La IA trabajaba solo en ramas locales. Cada push, cada PR, cada fusión y cada borrado de ramas necesitaba una autorización explícita suya en el chat, y también paraba subidas cuando no lo veía claro.
+- **Revisaba el resultado antes de aprobarlo:** los cambios, las pruebas ejecutadas en local y la CI. Cuando la IA se equivocó (la fusión en desorden del 21/11, incidencia I-01), lo documentó y dejó una regla para que no se repitiera.
+
+**Datos a 08/12:** 21 PR abiertos (16 fusionados; los #86 a #90 entraron a través del #99). 47 commits en `main` (43 como «David» y 4 como «davidortega75»). Fusionó 16 PR de otros miembros y de Dependabot (12 de Dependabot).
 
 ### 6.4 Jing Li
 
