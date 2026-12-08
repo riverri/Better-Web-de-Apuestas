@@ -25,6 +25,11 @@ SALIDA = RAIZ / "docs/requisitos/totales.md"
 GRUPOS = ["Hechas", "Integradas", "Propuestas", "Descartadas"]
 
 
+def es_hueco(estado):
+    """Descartadas sin estimar que se quedan como hueco: no eran historias (27/11) o estaban duplicadas (07/12)."""
+    return re.match(r"Descartada \(\d\d/\d\d\)", estado) is not None
+
+
 def numero(texto):
     """'1.091' → 1091, '2,9 $' → 2.9, '—' → 0."""
     texto = texto.replace("$", "").replace(".", "").replace(",", ".").strip()
@@ -117,7 +122,7 @@ def calcular():
         t["criterios"] += d["criterios"]
         if d["puntos"].isdigit():
             t["puntos"] += int(d["puntos"])
-        elif not d["estado"].startswith("Descartada (27/11)"):
+        elif not es_hueco(d["estado"]):
             t["sin_estimar"].append(n)
         for clave in ("lineas", "horas_sin", "horas_con", "coste"):
             t[clave] += d[clave]
@@ -127,7 +132,7 @@ def calcular():
 
 
 def markdown(resumen, totales, metodos, clases):
-    huecos = [n for n, d in resumen.items() if d["estado"].startswith("Descartada (27/11)")]
+    huecos = [n for n, d in resumen.items() if es_hueco(d["estado"])]
     reales = len(resumen) - len(huecos)
     criterios = sum(t["criterios"] for t in totales.values())
     filas = []
@@ -145,8 +150,8 @@ def markdown(resumen, totales, metodos, clases):
         "las pruebas de `src/test/java`. No se edita a mano: la CI comprueba que está al día. Los demás documentos "
         "citan estas cifras.",
         "",
-        f"- **Historias:** {reales} ({len(resumen)} números; {' y '.join(f'HU-{n}' for n in huecos)} son huecos de "
-        f"historias descartadas porque no lo eran).",
+        f"- **Historias:** {reales} ({len(resumen)} números; {', '.join(f'HU-{n}' for n in huecos)} son huecos de "
+        f"historias descartadas porque no lo eran o estaban duplicadas).",
         f"- **Criterios de aceptación:** {criterios}.",
         f"- **Pruebas automáticas:** {metodos} en {clases} clases.",
         "",

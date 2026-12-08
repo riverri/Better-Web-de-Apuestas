@@ -2,22 +2,22 @@
 
 En esta carpeta van las actas de las **revisiones técnicas formales** del proyecto: reuniones en las que el equipo revisa un producto de trabajo concreto (historias de usuario, código, pruebas, diseño o documentación) para encontrar errores antes de darlo por bueno.
 
-Cada revisión va en su propio archivo, con la fecha y lo que se revisa en el nombre. Por ejemplo, `2026-11-27-historias-de-usuario.md`. Se puede copiar la plantilla de abajo.
+Cada revisión va en la carpeta del grupo con el que se hizo (`GoodReads`, `PlanificadorEstudios`, `RENFE` y `Taller`; la revisión interna está en `Taller`), y cada archivo lleva la fecha y lo que se revisa en el nombre. Por ejemplo, `2026-11-27-historias-de-usuario.md`. Se puede copiar la plantilla de abajo.
 
 ## Actas
 
 | Fecha | Qué se revisó | Quién revisó | Dictamen | Documentos |
 |---|---|---|---|---|
-| 27/11/2026 | Documentación de requisitos, gestión de riesgos y proceso de trabajo (`main`, commit `c21b72d`) | Otro grupo de la asignatura | Aceptado con cambios (21/27) | [Acta](2026-11-27-acta-rtf.pdf) · [Seguimiento de los compromisos](2026-11-27-seguimiento.md) |
-| 28/11/2026 | Revisión técnica interna: requisitos, proceso, historial de Git, configuración y código (`main`, commit `7ef7f34`) | Jing Li (del equipo) | Aceptado con modificaciones (15 defectos: 3 altos) | [Seguimiento de los defectos](2026-11-28-seguimiento-revision-interna.md) |
-| 28/11/2026 | Historias de usuario y gestión de riesgos | Grupo 3 de la asignatura | — | [Informe](Revisi%C3%B3n%20grupo%203%20(5).pdf) |
+| 27/11/2026 | Documentación de requisitos, gestión de riesgos y proceso de trabajo (`main`, commit `c21b72d`) | Grupo Taller | Aceptado con cambios (21/27) | [Acta](Taller/2026-11-27-acta-rtf.pdf) · [Informe completo](Taller/Informe%20Completo.pdf) · [Seguimiento de los compromisos](Taller/2026-11-27-seguimiento.md) |
+| 28/11/2026 | Revisión técnica interna: requisitos, proceso, historial de Git, configuración y código (`main`, commit `7ef7f34`) | Jing Li (del equipo) | Aceptado con modificaciones (15 defectos: 3 altos) | [Seguimiento de los defectos](Taller/2026-11-28-seguimiento-revision-interna.md) |
+| 28/11/2026 | Historias de usuario y gestión de riesgos (estado del 27/11) | Grupo GoodReads (grupo 3 de la asignatura) | Sin dictamen en el informe; se propone aceptar con modificaciones | [Informe](GoodReads/Revisi%C3%B3n%20grupo%203%20%285%29.pdf) · [Acta y seguimiento](GoodReads/2026-11-28-acta-rtf-goodreads.md) |
 
 ## RTF que hemos hecho a otros equipos
 
 | Fecha | Proyecto revisado | Revisores | Dictamen | Documentos |
 |---|---|---|---|---|
-| 26/11/2026 | Renfe (Sergio Vázquez y Rodrigo Antequera) | Carlos Jurado y Carlos Martín-Salas | Aceptada con cambios sin necesidad de una reunion posterior | [RTF](RTF%20-%20Renfe.md) |
-| 29–30/11/2026 | Planificador de Estudios (Grupo 6, commit `6169443`) | David Peñaranda y Jaime Martin | Aceptar con modificaciones, sin nueva RTF | [Informe](2026-11-29-rtf-planificador-de-estudios.pdf) · [Acta de la reunión](2026-11-30-acta-rtf-planificador-de-estudios.md) |
+| 26/11/2026 | Renfe (Sergio Vázquez y Rodrigo Antequera) | Carlos Jurado y Carlos Martín-Salas | Aceptada con cambios sin necesidad de una reunion posterior | [RTF](RENFE/RTF%20-%20Renfe.md) · [Acta](RENFE/Acta_%20RFT_RENFE.md) |
+| 29–30/11/2026 | Planificador de Estudios (Grupo 6, commit `6169443`) | David Peñaranda y Jaime Martin | Aceptar con modificaciones, sin nueva RTF | [Informe](PlanificadorEstudios/2026-11-29-rtf-planificador-de-estudios.pdf) · [Acta de la reunión](PlanificadorEstudios/2026-11-30-acta-rtf-planificador-de-estudios.md) |
 
 ## Plantilla del acta
 

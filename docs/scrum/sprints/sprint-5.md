@@ -44,7 +44,7 @@ Las horas estimadas son las «horas con IA» de cada historia en [historias-de-u
 **Hecho hasta ahora:** las dieciséis historias (HU-86 a HU-92, HU-94 a HU-101 y HU-114) están integradas en `main`, con sus 41 criterios de aceptación cubiertos por pruebas automáticas ([trazabilidad](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md)). La fusión de las historias propuestas con `historias-de-usuario.md`, que el acta del Sprint 4 dejaba para este sprint, también está hecha ([#107](https://github.com/riverri/IS1/pull/107)).
 
 ## Sprint Review (28/11)
-- **Historias completadas:** En este Sprint se realizaron 30 HU, que son más que el número inicial de 16 HU planificadas
+- **Historias completadas:** En este Sprint se realizaron 24 HU (79 puntos), que son más que las 16 HU planificadas porque se adelantaron 8 del Sprint 6 (HU-105 a HU-107, HU-111 a HU-113, HU-115 y HU-116). Además entraron en `main` 13 HU que se programaron en ramas en sprints anteriores y cuentan en ellos: 8 del Sprint 3 (HU-55 a HU-62) y 5 del Sprint 4 (HU-74, HU-75 y HU-81 a HU-83). Antes se contaban 30; HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas
 - **Historias no completadas (vuelven al Product Backlog):** Ninguna se han realizado todas las HU propuestas para el proyecto
 - **Horas reales frente a estimadas:**
 
@@ -60,7 +60,7 @@ Como ya ha sido mencionado en el Sprint Planning el equipo contaba con un Sprint
 ### Seguimiento de riesgos
 | Riesgo | Cambio | Por qué | Acción |
 |---|---|---|---|
-| 8 · Conflictos al integrar cambios | Se materializó | El 21/11 se fusionaron cinco PR en un orden distinto del previsto: el baccarat no llegó a `main` y su migración quedó detrás de otra ya aplicada (ver abajo, I-01 en [Revisión de fallos](../../wiki/Revisión-de-fallos.md#al-integrar)) | Un PR cada vez, sin PR apilados, y el número de migración se revisa justo antes de fusionar |
+| R08 · Conflictos al integrar cambios | Se materializó | El 21/11 se fusionaron cinco PR en un orden distinto del previsto: el baccarat no llegó a `main` y su migración quedó detrás de otra ya aplicada (ver abajo, I-01 en [Revisión de fallos](../../wiki/Revisión-de-fallos.md#al-integrar)) | Un PR cada vez, sin PR apilados, y el número de migración se revisa justo antes de fusionar |
 
 **Nota:** El resto de cambios en los riesgos y sus variaciones fueron anotados en la nueva versión de la gestión de riesgos como fue sugerido por los grupos que nos realizaron las pertinentes RFTs, este riego se deja notado aquí pues es especialmente relevante para desarrollo del proyecto pues refleja un riesgo que se hizo real. Este se detallará en la siguiente sección
 

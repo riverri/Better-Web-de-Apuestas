@@ -15,10 +15,9 @@ Las historias de [historias-de-usuario.md](historias-de-usuario.md) siguen el cr
 
 ## Resultado
 
-Hay 114 historias: los números HU-85 y HU-93 son huecos de dos historias descartadas el 27/11 porque no lo eran (lo que pedía HU-85, ya hecho, es ahora el requisito no funcional [RNF-01](requisitos-no-funcionales.md)). **101 de las 114** cumplen las seis letras sin reservas. El resto:
+Hay 108 historias. Los números HU-85, HU-93, HU-102 a HU-104 y HU-108 a HU-110 son huecos: HU-85 y HU-93 se descartaron el 27/11 porque no eran historias (lo que pedía HU-85, ya hecho, es ahora el requisito no funcional [RNF-01](requisitos-no-funcionales.md)), y las otras seis el 07/12, por duplicadas de HU-75 y HU-51 (RTF del grupo GoodReads). **105 de las 108** cumplen las seis letras sin reservas. El resto:
 
-- **I (independiente), con reservas:** HU-103 y HU-104, HU-107 a HU-111. Son historias de un mismo grupo que se hacen juntas (cash-out de combinadas, bloqueos y clasificación de ligas) o que se solapan con el ranking de cada liga (HU-51).
-- **E (estimable), sin estimar todavía:** HU-102 a HU-113. Están bien definidas y se pueden estimar; falta poner sus puntos. Por eso tampoco se puede comprobar la S.
+- **I (independiente), con reservas:** HU-107 y HU-111. Se hacen junto con otra historia de su grupo (bloqueos y clasificación de ligas).
 - **S (pequeña), con reservas:** HU-03.
 - **V (valiosa) y T (comprobable):** todas las historias cumplen.
 
@@ -84,14 +83,14 @@ Las descartadas (Won't) también se escribieron con este criterio; se incluyen p
 | HU-52 | Doble oportunidad, goles y ambos marcan | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-53 | Cuentas de la casa | Hecha | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-54 | Nombres ofensivos | Hecha | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
-| HU-55 | Movimientos del saldo | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-56 | Ruleta europea | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-57 | Blackjack | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |
-| HU-58 | Historial de partidas del casino | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
-| HU-59 | Configurar el casino | Integrada (Sprint 5) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
-| HU-60 | Anuncios de otras secciones | Integrada (Sprint 5) | Visitante o usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-61 | Gestionar los anuncios | Integrada (Sprint 5) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
-| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 5) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
+| HU-55 | Movimientos del saldo | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-56 | Ruleta europea | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-57 | Blackjack | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |
+| HU-58 | Historial de partidas del casino | Integrada (Sprint 3) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
+| HU-59 | Configurar el casino | Integrada (Sprint 3) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
+| HU-60 | Anuncios de otras secciones | Integrada (Sprint 3) | Visitante o usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-61 | Gestionar los anuncios | Integrada (Sprint 3) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
+| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 3) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
 | HU-63 | Crear, cerrar y anular mercados de predicción | Integrada (06/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-64 | Comprar participaciones | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-65 | Vender participaciones | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
@@ -103,16 +102,16 @@ Las descartadas (Won't) también se escribieron con este criterio; se incluyen p
 | HU-71 | Vender criptomonedas | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-72 | Mi cartera de criptomonedas | Integrada (06/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-73 | Configurar las criptomonedas | Integrada (06/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-74 | Baccarat | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) | I: se apoya en el casino (HU-56 a HU-59), que ya estaba hecho al planificarla. |
-| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) |  |
+| HU-74 | Baccarat | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) | I: se apoya en el casino (HU-56 a HU-59), que ya estaba hecho al planificarla. |
+| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (7) |  |
 | HU-76 | Riesgo de la casa por evento | Integrada (16/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-77 | Correo al ganar una apuesta | Integrada (16/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-78 | Montar una quiniela | Integrada (16/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-79 | Echar un boleto | Integrada (16/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-80 | Repartir el bote de la quiniela | Integrada (16/11) | Creador | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
-| HU-83 | Clasificación fantasy | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
+| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
+| HU-83 | Clasificación fantasy | Integrada (Sprint 4) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (1) |  |
 | HU-84 | Ranking por tipo de juego | Integrada (16/11) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) | I: filtra por los juegos de otras historias (casino, predicciones, cripto y quiniela), ya hechas al planificarla. |
 | HU-85 | Hueco: no era una historia de usuario | Descartada (27/11) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que pedía es ahora [RNF-01](requisitos-no-funcionales.md). |
 | HU-86 | Equipos favoritos | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
@@ -131,18 +130,18 @@ Las descartadas (Won't) también se escribieron con este criterio; se incluyen p
 | HU-99 | Leer bien con poca visión | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-100 | No depender solo del color | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (3) |  |
 | HU-101 | Menos movimiento | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
-| HU-102 | Ver la oferta de cash-out de una combinada | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✗ | — | ✓ (4) | E: falta estimarla. |
-| HU-103 | Confirmar el cash-out de toda la combinada | Integrada (Sprint 5) | Usuario | ⚠ | ✓ | ✓ | ✗ | — | ✓ (4) | I: va después de HU-102 (confirma la oferta que muestra esa historia). E: falta estimarla. |
-| HU-104 | Consultar el cobro anticipado en el historial | Integrada (Sprint 5) | Usuario | ⚠ | ✓ | ✓ | ✗ | — | ✓ (3) | I: va después de HU-103 (enseña el cash-out ya cobrado). E: falta estimarla. |
-| HU-105 | Bloquear a un amigo en un partido o selección | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✗ | — | ✓ (5) | E: falta estimarla. |
-| HU-106 | Bloquear a toda la liga en un partido o selección | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✗ | — | ✓ (4) | E: falta estimarla. |
-| HU-107 | Aplicar y caducar los bloqueos de la liga | Integrada en parte (Sprint 5) | Usuario | ⚠ | ✓ | ✓ | ✗ | — | ✓ (5) | I: aplica los bloqueos que crean HU-105 y HU-106; se hace con ellas. E: falta estimarla. |
-| HU-108 | Consultar la clasificación de una liga (propuesta) | Propuesta | Usuario | ⚠ | ✓ | ✓ | ✗ | — | ✓ (3) | I: se solapa con el ranking de cada liga (HU-51), que ya da casi todo lo que pide. E: falta estimarla. |
-| HU-109 | Ordenar la clasificación y consultar mi puesto (propuesta) | Propuesta | Usuario | ⚠ | ✓ | ✓ | ✗ | — | ✓ (4) | I: se solapa con el ranking de cada liga (HU-51). E: falta estimarla. |
-| HU-110 | Mantener la clasificación limitada a los miembros (propuesta) | Propuesta | Usuario | ⚠ | ✓ | ✓ | ✗ | — | ✓ (3) | I: se solapa con el ranking de cada liga (HU-51). E: falta estimarla. |
-| HU-111 | Alternar entre mis ligas y la clasificación global | Integrada (Sprint 5) | Usuario | ⚠ | ✓ | ✓ | ✗ | — | ✓ (4) | I: necesita la clasificación global de HU-112. E: falta estimarla. |
-| HU-112 | Consultar la clasificación global de ligas públicas | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✗ | — | ✓ (4) | E: falta estimarla. |
-| HU-113 | Cambiar la visibilidad de una liga | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✗ | — | ✓ (5) | E: falta estimarla. |
+| HU-102 | Hueco: duplicada de HU-75 | Descartada (07/12) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que añadía está en HU-75. |
+| HU-103 | Hueco: duplicada de HU-75 | Descartada (07/12) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que añadía está en HU-75. |
+| HU-104 | Hueco: duplicada de HU-75 | Descartada (07/12) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que añadía está en HU-75. |
+| HU-105 | Bloquear a un amigo en un partido o selección | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |
+| HU-106 | Bloquear a toda la liga en un partido o selección | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) |  |
+| HU-107 | Aplicar y caducar los bloqueos de la liga | Integrada (Sprint 5) | Usuario | ⚠ | ✓ | ✓ | ✓ | ✓ | ✓ (5) | I: aplica los bloqueos que crean HU-105 y HU-106; se hace con ellas. |
+| HU-108 | Hueco: duplicada de HU-51 | Descartada (07/12) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que añadía está en HU-51. |
+| HU-109 | Hueco: duplicada de HU-51 | Descartada (07/12) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que añadía está en HU-51. |
+| HU-110 | Hueco: duplicada de HU-51 | Descartada (07/12) | — | — | — | — | — | — | — | Se mantiene el número para no cambiar el orden. Lo que añadía está en HU-51. |
+| HU-111 | Alternar entre mis ligas y la clasificación global | Integrada (Sprint 5) | Usuario | ⚠ | ✓ | ✓ | ✓ | ✓ | ✓ (4) | I: necesita la clasificación global de HU-112. |
+| HU-112 | Consultar la clasificación global de ligas públicas | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) |  |
+| HU-113 | Cambiar la visibilidad de una liga | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |
 | HU-114 | Exportar mi historial | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (2) |  |
 | HU-115 | Recordar este navegador | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (4) |  |
 | HU-116 | Cambiar el correo de mi cuenta | Integrada (Sprint 5) | Usuario | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (5) |  |

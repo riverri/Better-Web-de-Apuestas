@@ -1,7 +1,7 @@
 # Cómo contribuir
 
 ## Ramas
-- `main`: siempre funcional. **Nadie hace push directo**: solo se entra por Pull Request. Desde el 28/11 GitHub lo impone (protección de la rama, también para los administradores): no admite push directo ni fusionar un PR sin la CI en verde (build, postgresql, mutacion y accesibilidad) y sin la aprobación de otro miembro.
+- `main`: siempre funcional. **Nadie hace push directo**: solo se entra por Pull Request. Desde el 07/12 GitHub lo impone: `main` está protegida, también para los administradores, y no se puede fusionar un PR sin la CI en verde (build, postgresql, mutacion y accesibilidad) ni sin la aprobación de otro miembro. Antes era solo una norma del equipo, y entre el 30/11 y el 07/12 entraron 14 commits directos, la mayoría desde la web de GitHub. Para subir algo desde la web, hay que elegir «Create a new branch for this commit and start a pull request».
 - Una rama por issue: `tipo/NUM-descripcion-corta`, p. ej. `feature/6-apuesta-combinada`, `fix/21-saldo-negativo`, `docs/3-backlog`.
 
 ## Flujo de trabajo

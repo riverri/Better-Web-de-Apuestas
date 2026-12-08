@@ -72,10 +72,10 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | | Puntos | Líneas | Horas sin IA | Horas con IA | Tokens generados | Coste de la IA |
 |---|---:|---:|---:|---:|---:|---:|
 | **Historias hechas (46)** | 189 | 15.323 | 1.102 | 180 | 1,4 millones | 180 $ |
-| Historias integradas (57; sin estimar 9 de ellas: HU-102 a HU-107 y HU-111 a HU-113) | 173 | 14.186 | 1.023 | 166 | 1,3 millones | 167 $ |
-| Historias descartadas (10) | 29 | — | — | — | — | — |
+| Historias integradas (54) | 197 | 16.154 | 1.164 | 190 | 1,5 millones | 190 $ |
+| Historias descartadas (16) | 29 | — | — | — | — | — |
 
-**Descartadas:** las 8 Won't conservan los puntos con los que se estimaron antes de descartarlas (29), pero no se les imputan líneas, horas ni coste porque no se programaron. HU-85 y HU-93 no tienen estimación: no eran historias de usuario.
+**Descartadas:** las 8 Won't conservan los puntos con los que se estimaron antes de descartarlas (29), pero no se les imputan líneas, horas ni coste porque no se programaron. HU-85 y HU-93 no tienen estimación: no eran historias de usuario. Tampoco HU-102 a HU-104 y HU-108 a HU-110, descartadas el 07/12 por duplicadas: sus puntos ya contaban en HU-75 y HU-51.
 
 **Cómo se reparten las 180 horas con IA de las historias hechas:** 14 h dirigiendo a la IA, 111 h revisando el código, 16 h comprobando criterios y 39 h corrigiendo fallos.
 
@@ -154,14 +154,14 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-52 | Doble oportunidad, goles y ambos marcan | Hecha | 3 | 3 (Media) | 8 | 656 | 47 | 7,5 | 7,8 $ |
 | HU-53 | Cuentas de la casa | Hecha | 2 | 3 (Media) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 | HU-54 | Nombres ofensivos | Hecha | 1 | 4 (Baja) | 2 | 153 | 12 | 1,7 | 1,8 $ |
-| HU-55 | Movimientos del saldo | Integrada (Sprint 5) | 3 | 3 (Media) | 5 | 410 | 29 | 4,9 | 4,8 $ |
-| HU-56 | Ruleta europea | Integrada (Sprint 5) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,9 | 4,8 $ |
-| HU-57 | Blackjack | Integrada (Sprint 5) | 5 | 4 (Baja) | 8 | 656 | 47 | 7,6 | 7,8 $ |
-| HU-58 | Historial de partidas del casino | Integrada (Sprint 5) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
-| HU-59 | Configurar el casino | Integrada (Sprint 5) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
-| HU-60 | Anuncios de otras secciones | Integrada (Sprint 5) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,0 | 2,9 $ |
-| HU-61 | Gestionar los anuncios | Integrada (Sprint 5) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
-| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 5) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-55 | Movimientos del saldo | Integrada (Sprint 3) | 3 | 3 (Media) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| HU-56 | Ruleta europea | Integrada (Sprint 3) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| HU-57 | Blackjack | Integrada (Sprint 3) | 5 | 4 (Baja) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| HU-58 | Historial de partidas del casino | Integrada (Sprint 3) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-59 | Configurar el casino | Integrada (Sprint 3) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| HU-60 | Anuncios de otras secciones | Integrada (Sprint 3) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,0 | 2,9 $ |
+| HU-61 | Gestionar los anuncios | Integrada (Sprint 3) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| HU-62 | Medir los clics de cada anuncio | Integrada (Sprint 3) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-63 | Crear, cerrar y anular mercados de predicción | Integrada (06/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 | HU-64 | Comprar participaciones | Integrada (06/11) | 3 | 4 (Baja) | 8 | 656 | 47 | 7,5 | 7,8 $ |
 | HU-65 | Vender participaciones | Integrada (06/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
@@ -173,16 +173,16 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-71 | Vender criptomonedas | Integrada (06/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 | HU-72 | Mi cartera de criptomonedas | Integrada (06/11) | 2 | 4 (Baja) | 2 | 164 | 12 | 2,0 | 1,9 $ |
 | HU-73 | Configurar las criptomonedas | Integrada (06/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 2,7 | 2,9 $ |
-| HU-74 | Baccarat | Integrada (Sprint 5) | 4 | 4 (Baja) | 5 | 410 | 29 | 5,0 | 4,8 $ |
-| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 5) | 4 | 3 (Media) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| HU-74 | Baccarat | Integrada (Sprint 4) | 4 | 4 (Baja) | 5 | 410 | 29 | 5,0 | 4,8 $ |
+| HU-75 | Cobrar antes de tiempo (cash-out) | Integrada (Sprint 4) | 7 | 3 (Media) | 8 | 656 | 47 | 7,6 | 7,8 $ |
 | HU-76 | Riesgo de la casa por evento | Integrada (16/11) | 3 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 | HU-77 | Correo al ganar una apuesta | Integrada (16/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-78 | Montar una quiniela | Integrada (16/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,1 | 2,9 $ |
 | HU-79 | Echar un boleto | Integrada (16/11) | 3 | 4 (Baja) | 3 | 246 | 18 | 3,1 | 2,9 $ |
 | HU-80 | Repartir el bote de la quiniela | Integrada (16/11) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,8 | 4,8 $ |
-| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 5) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,8 | 4,8 $ |
-| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 5) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,7 | 4,8 $ |
-| HU-83 | Clasificación fantasy | Integrada (Sprint 5) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-81 | Crear un equipo fantasy y fichar | Integrada (Sprint 4) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| HU-82 | Puntos de los jugadores fantasy | Integrada (Sprint 4) | 3 | 4 (Baja) | 5 | 410 | 29 | 4,7 | 4,8 $ |
+| HU-83 | Clasificación fantasy | Integrada (Sprint 4) | 1 | 4 (Baja) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-84 | Ranking por tipo de juego | Integrada (16/11) | 2 | 4 (Baja) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-85 | Descartada: no era una historia de usuario (ahora es [RNF-01](requisitos-no-funcionales.md#rnf-01--tiempo-de-carga)) | Descartada (27/11) | 0 | — | — | — | — | — | — |
 | HU-86 | Equipos favoritos | Integrada (Sprint 5) | 3 | 4 (Baja) | 3 | 246 | 18 | 2,9 | 2,9 $ |
@@ -201,15 +201,15 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-99 | Leer bien con poca visión | Integrada (Sprint 5) | 3 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-100 | No depender solo del color | Integrada (Sprint 5) | 3 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 | HU-101 | Menos movimiento | Integrada (Sprint 5) | 2 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
-| HU-102 | Ver la oferta de cash-out de una combinada | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
-| HU-103 | Confirmar el cash-out de toda la combinada | Integrada (Sprint 5) | 4 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
-| HU-104 | Consultar el cobro anticipado en el historial | Integrada (Sprint 5) | 3 | 3 (Media) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| HU-102 | Descartada: duplicada de HU-75 (ver la oferta de cash-out de una combinada) | Descartada (07/12) | 0 | — | — | — | — | — | — |
+| HU-103 | Descartada: duplicada de HU-75 (confirmar el cash-out de toda la combinada) | Descartada (07/12) | 0 | — | — | — | — | — | — |
+| HU-104 | Descartada: duplicada de HU-75 (consultar el cobro anticipado en el historial) | Descartada (07/12) | 0 | — | — | — | — | — | — |
 | HU-105 | Bloquear a un amigo en un partido o selección | Integrada (Sprint 5) | 5 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 | HU-106 | Bloquear a toda la liga en un partido o selección | Integrada (Sprint 5) | 4 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 | HU-107 | Aplicar y caducar los bloqueos de la liga | Integrada (Sprint 5) | 5 | 3 (Media) | 5 | 410 | 29 | 4,8 | 4,8 $ |
-| HU-108 | Consultar la clasificación de una liga | Integrada (Sprint 5) | 3 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
-| HU-109 | Ordenar la clasificación y consultar mi puesto | Integrada (Sprint 5) | 4 | 3 (Media) | 4 | 328 | 24 | 3,8 | 3,9 $ |
-| HU-110 | Mantener la clasificación limitada a los miembros | Integrada (Sprint 5) | 3 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+| HU-108 | Descartada: duplicada de HU-51 (consultar la clasificación de una liga) | Descartada (07/12) | 0 | — | — | — | — | — | — |
+| HU-109 | Descartada: duplicada de HU-51 (ordenar la clasificación y consultar mi puesto) | Descartada (07/12) | 0 | — | — | — | — | — | — |
+| HU-110 | Descartada: duplicada de HU-51 (mantener la clasificación limitada a los miembros) | Descartada (07/12) | 0 | — | — | — | — | — | — |
 | HU-111 | Alternar entre mis ligas y la clasificación global | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-112 | Consultar la clasificación global de ligas públicas | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-113 | Cambiar la visibilidad de una liga | Integrada (Sprint 5) | 5 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
@@ -217,7 +217,7 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 | HU-115 | Recordar este navegador | Integrada (Sprint 5) | 4 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 | HU-116 | Cambiar el correo de mi cuenta | Integrada (Sprint 5) | 5 | 3 (Media) | 3 | 246 | 18 | 2,9 | 2,9 $ |
 
-**114 historias** (116 números): 46 hechas; 57 integradas en `main` (HU-63 a HU-73 el 06/11 y HU-76 a HU-80 y HU-84 el 16/11, del Sprint 4; y del Sprint 5, HU-102 a HU-107 y HU-111 a HU-113 el 20/11, HU-55 a HU-62, HU-74 y HU-81 a HU-83 el 21/11, y HU-75, HU-86 a HU-92, HU-94 a HU-101 y HU-114, y HU-115 y HU-116 el 22/11); 10 descartadas, y 3 propuestas (HU-108 a HU-110). Dos de las descartadas, HU-85 y HU-93, se quitaron el 27/11 porque no eran historias de usuario; se deja su hueco para no cambiar la numeración, y lo que pedía HU-85 (ya hecho) es ahora el requisito no funcional [RNF-01](requisitos-no-funcionales.md#rnf-01--tiempo-de-carga). HU-55 a HU-62 se quitaron de `main` el 06/11, al deshacer una subida que se llevó más de lo previsto, y volvieron el 21/11 ([#125](https://github.com/riverri/IS1/pull/125) y [#131](https://github.com/riverri/IS1/pull/131)); desde entonces están integradas. HU-107 está integrada en parte: los bloqueos no se ven en la página del partido ni en el boleto (CA-107.2), y al empezar o suspenderse el partido no se devuelven (CA-107.4). HU-108 a HU-110 están cubiertas casi del todo por el ranking de cada liga (HU-51). Las integradas están programadas y probadas, pero aún no las ha aceptado el Product Owner en una review, el último punto de la [Definition of Done](../scrum/proceso.md#definition-of-done-una-historia-está-terminada-si). **290 criterios de aceptación** en total: 100 de historias hechas, 167 de las integradas, 13 de las descartadas y 10 de las propuestas. Las propuestas aún no están estimadas ni añadidas como filas independientes al [Product Backlog](../scrum/product-backlog.md).
+**108 historias** (116 números): 46 hechas; 54 integradas en `main`: del Sprint 3, HU-55 a HU-62, hechas en una rama y en `main` el 21/11; del Sprint 4, HU-63 a HU-73 el 06/11, HU-76 a HU-80 y HU-84 el 16/11, y HU-74, HU-75 y HU-81 a HU-83, hechas en ramas y en `main` el 21/11; y del Sprint 5, HU-86 a HU-92, HU-94 a HU-96 y HU-114 el 17/11, HU-97 a HU-101 el 19/11, HU-105 a HU-107 y HU-111 a HU-113 el 20/11, y HU-115 y HU-116 el 22/11, y 16 descartadas. Ocho de las descartadas son huecos que se dejan para no cambiar la numeración: HU-85 y HU-93 se quitaron el 27/11 porque no eran historias de usuario (lo que pedía HU-85, ya hecho, es ahora el requisito no funcional [RNF-01](requisitos-no-funcionales.md#rnf-01--tiempo-de-carga)), y HU-102 a HU-104 y HU-108 a HU-110 el 07/12, porque repetían HU-75 (cash-out) y HU-51 (ranking de cada liga), como señaló la RTF del grupo GoodReads. HU-55 a HU-62 se quitaron de `main` el 06/11, al deshacer una subida que se llevó más de lo previsto, y volvieron el 21/11 ([#125](https://github.com/riverri/IS1/pull/125) y [#131](https://github.com/riverri/IS1/pull/131)); desde entonces están integradas. HU-107 tiene dos criterios sin hacer: los bloqueos no se ven en la página del partido ni en el boleto (CA-107.2), y al empezar o suspenderse el partido no se devuelven (CA-107.4). Las integradas están programadas y probadas, pero aún no las ha aceptado el Product Owner en una review, el último punto de la [Definition of Done](../scrum/proceso.md#definition-of-done-una-historia-está-terminada-si). **272 criterios de aceptación** en total: 100 de historias hechas, 159 de las integradas y 13 de las descartadas.
 
 ---
 
@@ -280,7 +280,7 @@ Las mismas cifras, calculadas con un script, están en [totales.md](totales.md) 
 
 | ID | Dado | Cuando | Entonces |
 |---|---|---|---|
-| CA-04.1 | Un evento ha terminado | Introduzco su resultado y lo confirmo | El evento pasa a "finalizado" y se lanza la resolución de sus apuestas. |
+| CA-04.1 | Un evento ha terminado | Introduzco su resultado y lo confirmo | El evento pasa a "finalizado" con ese resultado. Resolver sus apuestas es cosa de HU-25. |
 | CA-04.2 | Me he equivocado al introducir el resultado | Lo corrijo | Las apuestas se vuelven a resolver y los saldos se ajustan. |
 
 ### HU-05 · Suspender o anular un evento
@@ -576,7 +576,7 @@ Es un enlace y no un formulario para no crear una sesión a cada visitante.
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 36 | 3 (Media) | 3 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| 36 | 3 (Media) | 3 | Integrada (Sprint 3) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -870,74 +870,43 @@ Es la base común de la ampliación: el casino y los mercados de predicción apu
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 42 | 3 (Media) | 4 | Integrada (Sprint 5) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| 42 | 3 (Media) | 4 | Integrada (Sprint 4) | 8 | 656 | 47 | 7,6 | 7,8 $ |
 
 **Criterios de aceptación**
 
 | ID | Dado | Cuando | Entonces |
 |---|---|---|---|
-| CA-75.1 | Una apuesta activa, simple o combinada, y todos sus eventos siguen programados y futuros | Abro *Mis apuestas* | Veo «Cobrar ya» con el valor actual de la apuesta completa: importe × producto de (cuota aceptada al apostar / cuota actual) para todas sus selecciones, sin pasar de la ganancia potencial original. Recién hecha vale lo apostado. Para una combinada se aplican las reglas detalladas en HU-102 a HU-104. |
+| CA-75.1 | Una apuesta activa, simple o combinada, y todos sus eventos siguen programados y futuros | Abro *Mis apuestas* | Veo «Cobrar ya» con el valor actual de la apuesta completa: importe × producto de (cuota aceptada al apostar / cuota actual) para todas sus selecciones, sin pasar de la ganancia potencial original. Recién hecha vale lo apostado. Una combinada tiene una sola oferta, de la apuesta entera, no una por selección. |
 | CA-75.2 | Ha empezado, se ha suspendido o se ha anulado cualquiera de los eventos de la apuesta | Abro *Mis apuestas* | No se ofrece cobrar la apuesta. |
 | CA-75.3 | He cobrado una apuesta | Después se juegan sus partidos | La apuesta queda cerrada con el estado «Cobro anticipado» y el resultado ya no cambia el importe recibido. |
 | CA-75.4 | Las cuotas cambian mientras decido | Pulso «Cobrar ya» | No se cobra y se me enseña la oferta nueva. |
+| CA-75.5 | Un evento de la apuesta empieza, se suspende o se anula mientras confirmo | Se procesa el cobro | Se rechaza sin abonar nada: no hay cobros parciales. |
+| CA-75.6 | Envío dos veces la misma confirmación (doble clic o reintento) | El servidor procesa las dos | La apuesta se cierra y el importe se abona una sola vez. |
+| CA-75.7 | He cobrado una apuesta | Abro *Mis apuestas* | La veo como «Cobro anticipado» con lo abonado. Cuenta en el balance (abonado menos apostado), pero no como acierto ni como apuesta ganada. |
 
 La cuota actual no cuenta el dinero que ha apostado el propio jugador, para que apostar y cobrar al momento no dé ganancia. El cash-out cierra la apuesta completa: no se pueden retirar selecciones sueltas de una combinada. Una apuesta cobrada cuenta en el balance y en el ranking, pero no como acierto.
 
 Una simple hecha con supercuota (HU-87) no tiene cash-out: su cuota aceptada es mayor que la normal desde que se apuesta, y valdría más de lo apostado nada más apostar (#135).
 
-**Pruebas:** `CashOutYBloqueoLigaWebTest`. En `main` desde #128 (combinadas, con la oferta de HU-102 y el cobro de HU-103) y #153 (simples).
+**Pruebas:** `CashOutYBloqueoLigaWebTest`. En `main` desde #128 (combinadas) y #153 (simples). CA-75.5 a CA-75.7 vienen de HU-103 y HU-104, que se descartaron el 07/12 por duplicadas.
 
-### HU-102 · Ver la oferta de cash-out de una combinada
+### HU-102 · Descartada: duplicada de HU-75
 
-**Como** usuario, **quiero** ver cuánto recibiría por cerrar una apuesta combinada completa antes de que empiece cualquiera de sus eventos, **para** decidir si aseguro el importe ofrecido.
+Era «Ver la oferta de cash-out de una combinada». Se descartó el 07/12, después de la RTF del grupo GoodReads, porque se solapaba con HU-75. Sus criterios repetían los de HU-75, que ya cubre las combinadas y su fórmula (CA-75.1 y CA-102.2 eran la misma regla). Lo que añadía y está programado y probado pasa a HU-75: la oferta de una combinada es una sola, de la apuesta entera (CA-75.1).
 
-| Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+Se mantiene el número para no cambiar el orden de las demás historias.
 
-**Criterios de aceptación**
+### HU-103 · Descartada: duplicada de HU-75
 
-| ID | Dado | Cuando | Entonces |
-|---|---|---|---|
-| CA-102.1 | Tengo una combinada activa con dos o más selecciones y todos sus eventos siguen programados y no han empezado | Abro *Mis apuestas* | Veo una oferta de cash-out para la apuesta principal completa, no una oferta independiente por selección. |
-| CA-102.2 | La oferta se calcula para una combinada que todavía no ha empezado | El sistema calcula su valor | Usa importe × producto(cuota aceptada al apostar / cuota actual) para todas las selecciones, redondea a dos decimales, no supera la ganancia potencial original y muestra el importe total que se abonará. |
-| CA-102.3 | La combinada acaba de hacerse y ninguna cuota ha cambiado | Consulto su oferta | La oferta inicial coincide con el importe apostado; la propia apuesta no se cuenta al calcular las cuotas actuales. |
-| CA-102.4 | Ha empezado, se ha suspendido o se ha anulado cualquiera de los eventos de la combinada | Abro *Mis apuestas* | No veo la acción de cash-out para esa combinada, aunque los demás eventos aún no hayan empezado. |
+Era «Confirmar el cash-out de toda la combinada». Se descartó el 07/12, después de la RTF del grupo GoodReads, porque se solapaba con HU-75. Sus criterios repetían los de HU-75, que ya cubre las combinadas y su fórmula (CA-75.1 y CA-102.2 eran la misma regla). Lo que añadía y está programado y probado pasa a HU-75: el rechazo sin abono parcial si un partido empieza mientras se confirma (CA-75.5) y el abono una sola vez con dos envíos (CA-75.6).
 
-### HU-103 · Confirmar el cash-out de toda la combinada
+Se mantiene el número para no cambiar el orden de las demás historias.
 
-**Como** usuario con una combinada activa, **quiero** confirmar una oferta de cash-out vigente, **para** recibirla una sola vez y cerrar todas las selecciones juntas.
+### HU-104 · Descartada: duplicada de HU-75
 
-| Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+Era «Consultar el cobro anticipado en el historial». Se descartó el 07/12, después de la RTF del grupo GoodReads, porque se solapaba con HU-75. Sus criterios repetían los de HU-75, que ya cubre las combinadas y su fórmula (CA-75.1 y CA-102.2 eran la misma regla). Lo que añadía y está programado y probado pasa a HU-75: cómo se ve en *Mis apuestas* y cómo cuenta en el balance (CA-75.7); que los resultados posteriores no cambian lo cobrado ya era CA-75.3.
 
-**Criterios de aceptación**
-
-| ID | Dado | Cuando | Entonces |
-|---|---|---|---|
-| CA-103.1 | La combinada conserva la oferta mostrada y todos sus eventos siguen programados y futuros | Pulso «Cobrar ya» | Se cierra la apuesta principal completa y se abona exactamente el importe ofrecido. |
-| CA-103.2 | Cambió una cuota desde que vi la oferta | Confirmo el cobro | No se cierra ni se abona nada; se muestra la oferta recalculada y tengo que confirmarla de nuevo. |
-| CA-103.3 | Un evento empieza, se suspende o se anula mientras confirmo | Se procesa la solicitud | El sistema vuelve a comprobar todos los eventos; si alguno ya no cumple las condiciones, rechaza el cash-out sin abono parcial. |
-| CA-103.4 | Envío dos veces la misma confirmación, por ejemplo al pulsar dos veces o reintentar la petición | El servidor procesa las solicitudes | La combinada se cierra y el importe se abona como máximo una vez. |
-
-### HU-104 · Consultar el cobro anticipado en el historial
-
-**Como** usuario que ha cerrado una combinada con cash-out, **quiero** reconocerla en mi saldo, mis apuestas y mis estadísticas, **para** entender cómo terminó y cuánto gané o perdí.
-
-| Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| 42 (ampliación de HU-75) | 3 (Media) | 5 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
-
-**Criterios de aceptación**
-
-| ID | Dado | Cuando | Entonces |
-|---|---|---|---|
-| CA-104.1 | Cobré anticipadamente una combinada | Abro *Mis apuestas* o el historial | La veo con el estado «Cobro anticipado», su importe original, el importe abonado y la fecha del cobro. |
-| CA-104.2 | Una combinada ya se cerró con cash-out | Se introducen después los resultados de sus eventos | Sus selecciones no vuelven a resolverse ni cambian el importe que recibí. |
-| CA-104.3 | Se calculan el saldo, el balance y las estadísticas | La combinada se cerró con cash-out | El abono y el resultado neto (importe abonado menos importe apostado) cuentan en el balance; no se clasifica como acierto ni como apuesta ganada. |
-
-Estas tres propuestas concretan HU-75 para combinadas y quedan fuera de la [matriz de trazabilidad](trazabilidad.md) hasta que se acepten y se implementen.
+Se mantiene el número para no cambiar el orden de las demás historias.
 
 ---
 
@@ -1405,54 +1374,23 @@ La casa no se queda nada. Un evento con retos no se puede borrar, solo anular.
 | CA-107.4 | Llega la hora de inicio del evento, o el evento se suspende o anula antes de empezar | El sistema actualiza los bloqueos | El bloqueo caduca y se devuelve el coste pagado. No se puede crear un bloqueo nuevo para un evento empezado, suspendido o anulado. |
 | CA-107.5 | El evento empieza a la vez que se solicita un bloqueo, o falla la operación al guardar el bloqueo o cobrar su coste | El sistema procesa la solicitud | El bloqueo y el descuento se confirman juntos o se cancelan juntos; nunca se cobra sin aplicar el bloqueo ni se bloquea sin cobrar. |
 
-### HU-108 · Consultar la clasificación de una liga (propuesta)
+### HU-108 · Descartada: duplicada de HU-51
 
-**Como** miembro de una liga, **quiero** consultar su clasificación desde un apartado propio, **para** comparar mi posición con la de mis amigos.
+Era «Consultar la clasificación de una liga». Se descartó el 07/12, después de la RTF del grupo GoodReads, porque se solapaba con HU-51. Lo que pedía ya lo da el ranking de cada liga de HU-51 (CA-51.2: ver el ranking de la liga con los mismos criterios que el general). Lo que añadía es detalle de esa misma pantalla (el estado vacío y la lista completa).
 
-| Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
+Se mantiene el número para no cambiar el orden de las demás historias.
 
-**Criterios de aceptación**
+### HU-109 · Descartada: duplicada de HU-51
 
-| ID | Dado | Cuando | Entonces |
-|---|---|---|---|
-| CA-108.1 | Soy miembro de una liga | Abro su apartado «Clasificación» | Veo una tabla con los miembros de esa liga y sus posiciones, separada del ranking general. |
-| CA-108.2 | La liga aún no tiene actividad suficiente para comparar a sus miembros | Consulto su clasificación | Se muestra un estado vacío que explica que todavía no hay resultados para clasificar. |
-| CA-108.3 | Una liga tiene muchos miembros | Abro su clasificación | Puedo recorrer la lista completa sin que se omitan miembros por el tamaño inicial de la página. |
+Era «Ordenar la clasificación y consultar mi puesto». Se descartó el 07/12, después de la RTF del grupo GoodReads, porque se solapaba con HU-51. Lo que pedía ya lo da el ranking de cada liga de HU-51 (CA-51.2: ver el ranking de la liga con los mismos criterios que el general). Lo que añadía es detalle de esa misma pantalla (el criterio de orden activo, el puesto propio y los empates).
 
-### HU-109 · Ordenar la clasificación y consultar mi puesto (propuesta)
+Se mantiene el número para no cambiar el orden de las demás historias.
 
-**Como** miembro de una liga, **quiero** ordenar su clasificación con los mismos criterios que el ranking general y localizar mi puesto, **para** entender cómo se compara mi rendimiento con el del grupo.
+### HU-110 · Descartada: duplicada de HU-51
 
-| Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 4 | 328 | 24 | 3,8 | 3,9 $ |
+Era «Mantener la clasificación limitada a los miembros». Se descartó el 07/12, después de la RTF del grupo GoodReads, porque se solapaba con HU-51. Lo que pedía ya lo da el ranking de cada liga de HU-51 (CA-51.2: ver el ranking de la liga con los mismos criterios que el general). Lo que añadía es detalle de esa misma pantalla (que solo la vean sus miembros).
 
-**Criterios de aceptación**
-
-| ID | Dado | Cuando | Entonces |
-|---|---|---|---|
-| CA-109.1 | Estoy viendo la clasificación de una liga | Elijo ganancias, porcentaje de aciertos o saldo | Los miembros se ordenan usando ese criterio, con el mismo cálculo que en el ranking general. |
-| CA-109.2 | Cambio el criterio de ordenación | Se actualiza la lista | Se indica qué criterio está activo y el orden corresponde a los valores mostrados. |
-| CA-109.3 | Mi puesto queda fuera de los primeros resultados visibles | Consulto la clasificación | Puedo localizar mi posición y ver mi puesto dentro de la liga. |
-| CA-109.4 | Dos miembros tienen el mismo valor para el criterio elegido | Se calcula su posición | Se aplica un desempate estable y se muestra el mismo puesto a quienes estén empatados. |
-
-### HU-110 · Mantener la clasificación limitada a los miembros (propuesta)
-
-**Como** miembro de una liga, **quiero** que su clasificación solo esté disponible para sus miembros, **para** comparar resultados dentro del grupo sin hacer públicas las estadísticas de la liga.
-
-| Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| 33 (ampliación de HU-51) | 3 (Media) | 5 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,9 | 2,9 $ |
-
-**Criterios de aceptación**
-
-| ID | Dado | Cuando | Entonces |
-|---|---|---|---|
-| CA-110.1 | No pertenezco a una liga | Intento abrir su clasificación, también mediante una petición directa | No puedo consultar ni obtener sus datos. |
-| CA-110.2 | Un usuario deja de pertenecer a una liga | Se consulta su clasificación | Ya no aparece como miembro clasificado de esa liga. |
-| CA-110.3 | Soy miembro de una liga y veo su clasificación | Consulto la fila de otra persona | Veo las estadísticas permitidas por el ranking, pero no sus apuestas individuales. |
+Se mantiene el número para no cambiar el orden de las demás historias.
 
 ### HU-111 · Alternar entre mis ligas y la clasificación global
 
@@ -1554,7 +1492,7 @@ Juegos de azar con moneditas virtuales. El azar lo decide siempre el servidor; c
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,9 | 4,8 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 5 | 410 | 29 | 4,9 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1570,7 +1508,7 @@ Juegos de azar con moneditas virtuales. El azar lo decide siempre el servidor; c
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 8 | 656 | 47 | 7,6 | 7,8 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 8 | 656 | 47 | 7,6 | 7,8 $ |
 
 **Criterios de aceptación**
 
@@ -1590,7 +1528,7 @@ Sin dividir parejas ni seguro (fuera del alcance).
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 
@@ -1604,7 +1542,7 @@ Sin dividir parejas ni seguro (fuera del alcance).
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 3 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| 37 | 4 (Baja) | 3 | Integrada (Sprint 3) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1621,7 +1559,7 @@ La ventaja de la casa se controla con reglas reales: la ruleta europea siempre t
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 37 | 4 (Baja) | 4 | Integrada (Sprint 5) | 5 | 410 | 29 | 5,0 | 4,8 $ |
+| 37 | 4 (Baja) | 4 | Integrada (Sprint 4) | 5 | 410 | 29 | 5,0 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1644,7 +1582,7 @@ Se juega con 8 barajas y va junto al blackjack (HU-57), en la misma página del 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 38 | 4 (Baja) | 3 | Integrada (Sprint 5) | 3 | 246 | 18 | 3,0 | 2,9 $ |
+| 38 | 4 (Baja) | 3 | Integrada (Sprint 3) | 3 | 246 | 18 | 3,0 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1660,7 +1598,7 @@ Se juega con 8 barajas y va junto al blackjack (HU-57), en la misma página del 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 38 | 4 (Baja) | 3 | Integrada (Sprint 5) | 3 | 246 | 18 | 2,8 | 2,9 $ |
+| 38 | 4 (Baja) | 3 | Integrada (Sprint 3) | 3 | 246 | 18 | 2,8 | 2,9 $ |
 
 **Criterios de aceptación**
 
@@ -1675,7 +1613,7 @@ Se juega con 8 barajas y va junto al blackjack (HU-57), en la misma página del 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 38 | 4 (Baja) | 3 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| 38 | 4 (Baja) | 3 | Integrada (Sprint 3) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 
@@ -1940,7 +1878,7 @@ Cada usuario se hace un equipo con jugadores reales de las plantillas (HU-49 y H
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 46 | 4 (Baja) | 4 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,8 | 4,8 $ |
+| 46 | 4 (Baja) | 4 | Integrada (Sprint 4) | 5 | 410 | 29 | 4,8 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1958,7 +1896,7 @@ El precio de cada jugador sale de su nota y de la calidad de su equipo (de unos 
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 46 | 4 (Baja) | 4 | Integrada (Sprint 5) | 5 | 410 | 29 | 4,7 | 4,8 $ |
+| 46 | 4 (Baja) | 4 | Integrada (Sprint 4) | 5 | 410 | 29 | 4,7 | 4,8 $ |
 
 **Criterios de aceptación**
 
@@ -1976,7 +1914,7 @@ No hay estadísticas de cada jugador (goles, tarjetas…): todo sale del resulta
 
 | Fila del backlog | Prioridad | Sprint | Estado | Puntos | Líneas | Horas sin IA | Horas con IA | Coste de la IA |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 46 | 4 (Baja) | 4 | Integrada (Sprint 5) | 2 | 164 | 12 | 1,9 | 1,9 $ |
+| 46 | 4 (Baja) | 4 | Integrada (Sprint 4) | 2 | 164 | 12 | 1,9 | 1,9 $ |
 
 **Criterios de aceptación**
 

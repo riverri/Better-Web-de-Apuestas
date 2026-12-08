@@ -1,4 +1,4 @@
-# Sprint 3 · _(21/10-03/11)_
+# Sprint 3 · 21/10 – 03/11
 
 > Acta del sprint, por completar por el equipo. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-3.md`: para cambiarla, edita ese archivo.
 
@@ -23,7 +23,7 @@ El sprint no tiene historias de usuario nuevas: son tareas para entender el cód
 | — | Acta del Sprint 3 y retrospectiva del Sprint 2 | — | 2 | Jaime Martín |
 | | **Total** | | **20** | |
 
-**Fuera de la planificación:** David Ortega abrió los pull requests #86 a #90 (libro de movimientos del saldo, anuncios, casino, mercados de predicción y criptomonedas). Sus 19 historias están en un archivo aparte de propuestas (hoy en [historias-de-usuario.md](https://github.com/riverri/IS1/blob/main/docs/requisitos/historias-de-usuario.md)), pendientes de revisar por el equipo y de aprobar por el Product Owner. El 06/11 se integraron en `main` sin esa aprobación (ver el [Sprint 4](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-4.md)).
+**Fuera de la planificación:** David Ortega abrió los pull requests #86 a #90 (libro de movimientos del saldo, anuncios, casino, mercados de predicción y criptomonedas). Sus 19 historias están en un archivo aparte de propuestas (hoy en [historias-de-usuario.md](https://github.com/riverri/IS1/blob/main/docs/requisitos/historias-de-usuario.md)), pendientes de revisar por el equipo y de aprobar por el Product Owner. El 06/11 se integraron en `main` sin esa aprobación (ver el [Sprint 4](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-4.md)). **HU-55 a HU-62** (movimientos, casino y anuncios, 31 puntos) se cuentan en este sprint, en el que se programaron, aunque entraron en `main` definitivamente el 21/11 ([métricas](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md#historias-programadas-en-ramas)).
 
 ## Daily scrums
 _Por completar por el equipo: una línea por persona en cada daily (qué hice, qué haré, qué me bloquea)._
