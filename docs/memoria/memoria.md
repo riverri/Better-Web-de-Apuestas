@@ -146,7 +146,7 @@ Fechas de fusión en `main`. Cuando un cambio se hizo en una rama y entró en `m
 | 27/11 | **Fila 59 para HU-54.** HU-102 a HU-113 figuran como ampliación de las filas 33 y 42. Puntos fuera de la escala de Fibonacci corregidos (HU-03 a 13, HU-05 a 5, HU-10 a 5). Las Won't conservan sus puntos, pero no tienen líneas, horas ni coste. | Compromisos de la revisión técnica formal (RTF) del 27/11. | #173 |
 | 27/11 | **HU-115 y HU-116** (recordar el navegador, cambiar el correo) y **fila 60**. Ya estaban integradas desde el 22/11, pero sin historia. `scripts/totales.py` genera `totales.md` y la CI comprueba que está al día. | Revisión técnica interna: funciones sin historia (B-09) y totales que no cuadraban entre documentos (B-07). | #174 |
 | 30/11 | **HU-102 a HU-113 estimadas.** HU-108 a HU-110 pasan de «Propuesta» a «Integrada (Sprint 5)». | La estimación era un compromiso de la RTF del 27/11. El cambio de estado de HU-108 a HU-110 no se explica en el PR. | #178 (Carlos Martín-Salas) |
-| 07/12 | **HU-102 a HU-104 se descartan dentro de HU-75** (lo que añadían pasa a CA-75.5 a CA-75.7) y **HU-108 a HU-110 dentro de HU-51**. | Estaban duplicadas (RTF del grupo GoodReads, punto 1.4). | Se fusionó en #203, se revirtió ese mismo día en #205 porque había entrado sin revisión, y está **propuesto en #206** (abierto, sin fusionar) |
+| 07/12 | **HU-102 a HU-104 se descartan dentro de HU-75** (lo que añadían pasa a CA-75.5 a CA-75.7) y **HU-108 a HU-110 dentro de HU-51**. | Estaban duplicadas (RTF del grupo GoodReads, punto 1.4). | Se fusionó en #203, se revirtió ese mismo día en #205 porque había entrado sin revisión, y se volvió a proponer en #206, que se integró el 08/12 con la aprobación de otro miembro |
 
 Las historias Won't (HU-15, HU-16 y HU-38 a HU-43) siguen descartadas desde el 02/10. Después solo cambiaron dos cosas. Su prioridad, que el 16/10–19/10 iba del 3 al 5 y desde el 06/11 es 5 en todas, por la regla W → 5 (`d177ad8`). Y cómo se cuentan, desde el 27/11 (#173).
 
@@ -162,8 +162,9 @@ Las historias Won't (HU-15, HU-16 y HU-38 a HU-43) siguen descartadas desde el 0
 | 19/11 | 57 | 101 | #119 |
 | 22/11 | 58 | 114 | #163 |
 | 27/11 | 60 | 114 (116 números) | #174 |
+| 08/12 | 60 | 108 (116 números) | #206 |
 
-**Hoy en `main`** (según `docs/requisitos/totales.md`): 60 filas, **114 historias** (116 números; HU-85 y HU-93 son huecos) y **290 criterios de aceptación**. De ellas, 46 están hechas, 60 integradas y 10 descartadas. Si se fusiona #206, quedan **108 historias y 272 criterios**: las descartadas pasan a 16, con los seis huecos nuevos de HU-102 a HU-104 y HU-108 a HU-110.
+**Hoy en `main`** (según `docs/requisitos/totales.md`): 60 filas, **108 historias** (116 números; HU-85, HU-93, HU-102 a HU-104 y HU-108 a HU-110 son huecos) y **272 criterios de aceptación**. De los 116 números, 46 están hechos, 54 integrados y 16 descartados. Antes de #206 eran 114 historias y 290 criterios.
 
 ### Qué aprendimos
 
@@ -482,7 +483,7 @@ El repositorio no guarda las conversaciones. Guarda lo que la IA escribió al fi
 | **Actas** | Las doce actas de iteración del Sprint 1. Completó las actas de los sprints con datos del repositorio (Sprint Backlog, seguimiento de acciones y de riesgos). La planificación, la review y la retrospectiva las escribió el equipo, como dice la cabecera de cada acta | [iteraciones](../scrum/sprints/iteraciones/), #98, #105, #117, #118, #173 |
 | **Retrospectivas** | Borradores marcados como suyos: «Qué fue bien y qué mejorar» del Sprint 4, añadido en #173 («*Redactado el 27/11…; el equipo puede completarlo*») y el incidente de los PR fusionados en desorden del Sprint 5. El Scrum Master retocó este último el 04/12 y quitó la marca | [sprint-4.md](../scrum/sprints/sprint-4.md), #141, commit `fae7f2c` |
 | **Estimación** | El modelo de puntos, líneas, horas sin IA, horas con IA y coste de la IA (#82 y #83). La reflexión sobre las estimaciones está marcada como texto de la IA (#185). En la RTF del 27/11 el equipo reconoció que «las horas y costes se estimaron apoyándose en herramientas de IA» y que desconocía «el origen exacto del cálculo de líneas por historia» | [historias de usuario](../requisitos/historias-de-usuario.md#estimación), [métricas](../scrum/metricas.md#reflexión-sobre-las-estimaciones), [acta RTF](../RTFs/Taller/2026-11-27-acta-rtf.pdf) |
-| **Plan de riesgos** | La primera versión (#76, 16/10), la versión RSGR con R19 a R21 (#95, 01/11) y la del 07/12 (#203, deshecha en #205 y propuesta otra vez en #206) | [Gestión de riesgos](../wiki/Gestión-de-riesgos.md) |
+| **Plan de riesgos** | La primera versión (#76, 16/10), la versión RSGR con R19 a R21 (#95, 01/11) y la del 07/12 (#203, deshecha en #205 e integrada el 08/12 con #206) | [Gestión de riesgos](../wiki/Gestión-de-riesgos.md) |
 | **RTF** | El informe y el acta de la RTF que hicimos al Planificador de Estudios (#179). El seguimiento de la RTF recibida el 27/11 y de la revisión interna del 28/11 (#173, #174, #177) | [RTFs](../RTFs/) |
 | **Documentación** | La wiki publicada sola (#71), UML y guía del proyecto (#81), presentaciones (#80, #96, #109), reglas de contribución («*Regla propuesta por la IA*», [Cómo contribuir](../wiki/Cómo-contribuir.md)) y la revisión de fallos | [wiki](../wiki/) |
 
@@ -523,7 +524,7 @@ La estimación de cada historia separa las horas con IA en cuatro partes ([histo
 | R20 · Subestimación de la capacidad de desarrollo de la IA | Alto (exposición 12) | La retrospectiva del Sprint 2 lo describe: la IA superó de lejos el ritmo que el equipo podía manejar |
 | R21 · Pérdida de noción de lo que la IA desarrolla | **Intolerable (exposición 25)**, el más grave del plan | Se hizo real en el Sprint 3 y subió en el Sprint 4. Es el único de la IA con plan RSGR completo: ningún PR sin la revisión de otro miembro que sepa explicarlo, PR pequeños y parar las funcionalidades nuevas hasta ponerse al día |
 
-La RTF de GoodReads señaló que R07, R19 y R21 se solapan y que ningún riesgo cubre la dependencia de la propia herramienta de IA (caídas, límites de uso y coste). La versión del 07/12, pendiente de revisión en #206, une R19 con R07.
+La RTF de GoodReads señaló que R07, R19 y R21 se solapan y que ningún riesgo cubre la dependencia de la propia herramienta de IA (caídas, límites de uso y coste). La versión del 07/12 (#206) une R19 con R07 y añade R24, la dependencia de la herramienta de IA.
 
 **Lo que encontraron las revisiones.** La revisión técnica interna del 28/11 ([seguimiento](../RTFs/Taller/2026-11-28-seguimiento-revision-interna.md)) dio tres defectos altos que vienen de cómo usamos la IA:
 
@@ -537,7 +538,7 @@ GitHub lo confirma. Ninguno de los 109 PR de Claude Code y Codex fusionados tien
 
 - **Con IA el trabajo pasa de escribir código a leerlo.** Revisar es la parte más grande de las horas con IA (111 de 180 h), y en el Sprint 2 ya costaba más leer los cambios que desarrollarlos.
 - **Ir más rápido que el equipo no es avanzar.** El Sprint 1 se hizo en dos días, pero el resto del equipo tardó días en saber qué había, y el Sprint 3 se dedicó a entender el código. Ese ritmo era insostenible (retrospectiva del Sprint 3).
-- **La revisión tiene que ser obligatoria, no solo una buena intención.** Se acordó en el README del primer día, en el Sprint 3 y en el Sprint 4, y aun así GitHub no registra ninguna aprobación en los PR hechos con IA (B-02, B-03, #205).
+- **La revisión tiene que ser obligatoria, no solo una buena intención.** Se acordó en el README del primer día, en el Sprint 3 y en el Sprint 4, y aun así GitHub no registra ninguna aprobación en los PR hechos con IA hasta que se protegió `main` (B-02, B-03, #205).
 - **La velocidad con IA no sirve para planificar.** Los 214 puntos del Sprint 1 no medían el esfuerzo del equipo. Hay que estimar antes de construir y apuntar las horas reales, también las de dirigir y revisar a la IA ([métricas](../scrum/metricas.md#reflexión-sobre-las-estimaciones)).
 - **No delegar a ciegas.** Marcar el texto de la IA y que una persona lo firme hace visible lo que falta por revisar (retrospectiva del Sprint 2).
 
@@ -672,7 +673,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   - Documentación: HU-114 (#130), estados y trazabilidad (#155, #163).
   - Revisión técnica interna del 28/11 (15 defectos), según el README de `docs/RTFs/`.
   - Compromisos de la RTF del 27/11 y defectos de la revisión interna (PR #171 a #175 y #177).
-- **Cierre (07/12):** PR #203 y #204 (historias duplicadas, riesgos, acta de GoodReads y guía del 4/12). Se fusionaron sin revisión y se revirtieron en el #205. El #206, que los vuelve a aplicar, está abierto.
+- **Cierre (07/12–08/12):** PR #203 y #204 (historias duplicadas, riesgos, acta de GoodReads y guía del 4/12). Se fusionaron sin revisión y se revirtieron en el #205. El #206 los volvió a aplicar con los cambios que pidió el Scrum Master, y el #207 añadió esta memoria. Los dos los revisó y fusionó David Ortega el 08/12, ya con `main` protegida.
 
 **Datos:** 90 PR abiertos (88 fusionados). 151 commits en `main`. Fusionó 2 PR de otros miembros (#176 y #201).
 
