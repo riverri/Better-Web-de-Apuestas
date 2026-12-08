@@ -102,7 +102,7 @@ De los tres graves, el equipo revisado justifica G-01, se compromete a modificar
 
 Aceptar con modificaciones, sin necesidad de una nueva RTF. Es el dictamen propuesto por el Grupo 4.
 
-El seguimiento se realizará mediante las evidencias de las correcciones en el repositorio y la wiki. La conformidad de los participantes queda pendiente de firma.
+El seguimiento se realizará mediante las evidencias de las correcciones en el repositorio y la wiki. Los participantes firmaron su conformidad con el acta (actualizado el 08/12).
 
 ## 8. Registro de conformidad
 
