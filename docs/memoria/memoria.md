@@ -531,7 +531,7 @@ La RTF de GoodReads señaló que R07, R19 y R21 se solapan y que ningún riesgo 
 - **B-03:** PR fusionados por su único autor, algunos muy grandes;
 - **B-04:** el trabajo, concentrado en una cuenta.
 
-GitHub lo confirma. Ninguno de los 109 PR de Claude Code y Codex fusionados tiene una aprobación («Approved») de otro miembro. 92 de los 103 de Claude Code los fusionó su propio autor. Hoy `main` está protegida: GitHub exige la CI en verde y, según `CONTRIBUTING.md`, la aprobación de otro miembro. El seguimiento de la revisión interna dice que desde el 28/11. #206, aún abierto, lo corrige: la protección se activó el 07/12, y antes entraron 14 commits directos desde el 30/11. También dejamos ramas generadas con IA sin integrar: `codex/optimizacion-fluidez` tiene 25 commits que no están en `main` (B-15).
+GitHub lo confirma. Ninguno de los 109 PR de Claude Code y Codex fusionados tiene una aprobación («Approved») de otro miembro. 92 de los 103 de Claude Code los fusionó su propio autor. Hoy `main` está protegida: GitHub exige la CI en verde y, según `CONTRIBUTING.md`, la aprobación de otro miembro. El seguimiento de la revisión interna dice que desde el 28/11. #206, aún abierto, lo corrige: la protección se activó el 07/12, y antes entraron 14 commits directos desde el 30/11. También quedaron sin borrar ramas ya fusionadas (B-15). La revisión creyó que `codex/optimizacion-fluidez` tenía 25 commits sin integrar, pero había entrado con *squash* en #165: se comprobó y se borraron el 08/12 las 14 ramas ya integradas.
 
 ### 5.8 Lo que aprendimos
 
