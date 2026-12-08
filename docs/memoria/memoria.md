@@ -597,6 +597,28 @@ Dependabot es un bot: abrió 12 PR para actualizar dependencias y no cuenta para
 
 *PR:* abiertos por la cuenta. *Commits:* commits en `main` que no son de fusión (en total hay 354; 12 son de Dependabot).
 
+**Autoría de las historias.** Quién programó cada historia, según el autor del PR o de los commits con los que entró en `main`. Quien escribió la ficha puede ser otra persona. No hay horas por historia, porque no se apuntaron y Git solo dice cuándo se subió cada cosa.
+
+| Historias | Qué son | Quién las programó | Dónde |
+|---|---|---|---|
+| HU-01 a HU-53, salvo HU-17 y las Won't (HU-15, HU-16 y HU-38 a HU-43) | El MVP del Sprint 1: 44 historias | Jing Li | Iteraciones 1 a 12 del [Sprint 1](../scrum/sprints/sprint-1.md) |
+| HU-11 | Registro: la cuenta se crea solo tras confirmar el correo (renegociada) | Jing Li; la versión renegociada, Carlos Martín-Salas | Sprint 1 y PR #167 |
+| HU-17 | Recuperar la contraseña | Jing Li | PR #72 |
+| HU-54 | Nombres ofensivos | Jing Li | PR #84 |
+| HU-55 a HU-62 | Movimientos del saldo, casino (ruleta y blackjack) y anuncios | David Ortega | PR #86 a #90; vuelven a `main` en #125 y #131 |
+| HU-63 a HU-73 | Mercados de predicción y cartera de criptomonedas | David Ortega | PR #86 a #90, integradas en #99 |
+| HU-74 | Baccarat | David Ortega | PR #132 y #140 |
+| HU-75 | Cash-out | Combinadas: Carlos Martín-Salas; simples: Jing Li | PR #128 y #153 |
+| HU-76 a HU-80 y HU-84 | Riesgo de la casa, correo de premio, quiniela y ranking por tipo de juego | Jing Li | PR #106 |
+| HU-81 a HU-83 | Liga fantasy | David Ortega | PR #133 |
+| HU-86 a HU-92, HU-94 a HU-96 y HU-114 | Seguimiento, supercuota, logros, retos, resumen semanal, modo oscuro, beneficio de la casa, estadísticas y exportar el historial | Jing Li | PR #113 (antes #108) y #130 |
+| HU-97 a HU-101 | Accesibilidad | Jing Li | PR #119 y #120 |
+| HU-105 a HU-107 | Bloqueos de liga | Carlos Martín-Salas | PR #128 |
+| HU-111 a HU-113 | Clasificación pública y privada de las ligas y su visibilidad | Carlos Martín-Salas | Commits directos en `main` del 20/11 |
+| HU-115 y HU-116 | Recordar el navegador y cambiar el correo | Carlos Martín-Salas | PR #166 (las fichas se escribieron después, el 27/11) |
+
+Jaime Martín y Carlos Jurado no programaron historias. Su trabajo está en las actas, las presentaciones, las prioridades, los riesgos y las RTF (6.2 y 6.5).
+
 Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 3, 21/10–03/11; Sprint 4, 04/11–17/11; Sprint 5, 18/11–01/12. Lo que se hizo del 02/12 en adelante va en «Cierre».
 
 ### 6.1 Carlos Martín-Salas
