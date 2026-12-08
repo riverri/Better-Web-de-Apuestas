@@ -218,7 +218,9 @@ Todas están en [`docs/RTFs/`](../RTFs/), con un índice en su [README](../RTFs/
 
 **Cómo las preparamos.** Los criterios salieron de la teoría de la asignatura: Scrum, historias de usuario, Product Backlog, pruebas, gestión de riesgos y RTF. Por ejemplo, el informe de Renfe recoge en su apartado 2 qué se revisa y con qué referencias. Cada hallazgo se clasificó por gravedad (graves, moderados y leves en la del Planificador) y se convirtió en una acción de seguimiento. En la reunión con el equipo revisado se anotó su respuesta a cada hallazgo y el dictamen.
 
-*A completar por quienes las hicieron: cuánto tiempo llevó, cómo se repartió y si se usó IA para preparar los informes.*
+**Planificador de Estudios (David Ortega y Jaime Martín).** David hizo el primer borrador del informe, con ayuda de Claude Code, a partir del repositorio del grupo 6 (versión del commit `6169443`) y de los criterios de la teoría. Jaime lo revisó y aportó algunos matices. En la reunión del 30/11 lo presentaron los dos: David como jefe de revisión y registrador, y Jaime como revisor. Los nueve defectos leves quedaron sujetos al tiempo disponible del equipo revisado, y los participantes dieron su conformidad en la reunión. En total llevó unas 5 horas entre los dos.
+
+*A completar por quienes hicieron la de Renfe: cuánto tiempo llevó, cómo se repartió y si se usó IA para preparar los informes.*
 
 **Las que nos hicieron:**
 
