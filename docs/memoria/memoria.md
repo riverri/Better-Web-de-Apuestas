@@ -1,6 +1,6 @@
 # Memoria del proyecto Better
 
-> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Las cifras de historias son las de `main` con el PR #206, pendiente de fusionar (108 historias y 272 criterios). Las de pruebas y cobertura se midieron en `main` antes de ese PR, que añade 11 pruebas.
+> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Las cifras de historias son las de `main` con el PR #206, pendiente de fusionar (108 historias y 272 criterios). Las de pruebas y cobertura se midieron en `main` antes de ese PR, que añade 11 pruebas. Falta añadir los ultimos PR e issues.
 
 **Better** es una web de apuestas deportivas con moneditas, sin dinero real. Incluye catálogo de partidos con cuotas calculadas por un algoritmo propio, apuestas simples y combinadas, cash-out, quinielas, ligas entre amigos, casino, mercados de predicción, cartera de criptomonedas ficticia y liga fantasy. Está hecha con Spring Boot y Thymeleaf, se publica en Render y tiene su documentación en la [wiki](https://github.com/riverri/Better-Web-de-Apuestas/wiki).
 
@@ -43,7 +43,7 @@ Sprints de dos semanas, del 19/09 al 01/12: cinco en total, aunque se planificar
 | Cierre (2/12 – 18/12) | Protección de `main` (desde el 07/12, ningún cambio entra sin PR aprobado y CI en verde). Issues de la entrega final y milestones por sprint | 14 commits directos a `main` entre el 30/11 y el 07/12 y la revisión del repositorio frente a la teoría |
 
 **Herramientas de coordinación:**
-- **Chat del grupo:** las dailies, los días que había trabajo en el proyecto ([nota sobre el Daily](../scrum/proceso.md#eventos)), y los avisos de cambios.
+- **Chat del grupo:** las dailies, los días que había trabajo en el proyecto ([nota sobre el Daily](../scrum/proceso.md#eventos)), y los avisos de cambios; actuó como sustituto a los Daily Scrums.
 - **Grafo del equipo** (desde el Sprint 4): tareas, dependencias, responsable y estado.
 - **GitHub:** issues, pull requests, milestones y la wiki (apartado 2.8).
 
@@ -92,9 +92,9 @@ La tabla completa, sprint a sprint, está en [proceso.md](../scrum/proceso.md#c�
 | 5 | Horas con IA por historia, de su ficha (47,1 h de las 16 planificadas) | No se apuntaron las horas reales |
 
 **El modelo de estimación** ([historias de usuario, «Estimación»](../requisitos/historias-de-usuario.md#estimación)):
-- puntos de Fibonacci y líneas de código (82 líneas por punto);
-- horas sin IA con tres valores (PERT) y COCOMO para comprobar;
-- horas con IA repartidas en dirigir a la IA, revisar el código, comprobar los criterios y corregir fallos;
+- puntos de Fibonacci y líneas de código (82 líneas por punto)
+- horas sin IA con tres valores (PERT) y COCOMO para comprobar
+- horas con IA repartidas en dirigir a la IA, revisar el código, comprobar los criterios y corregir fallos
 - coste de la IA en dólares.
 
 **Qué refinamos:** pasamos de puntos puestos después a horas antes de empezar, y separamos el tiempo de revisar, que es lo que más pesa cuando el código lo escribe la IA. Lo que no llegamos a hacer bien es apuntar siempre las horas reales, así que solo el Sprint 4 tiene comparación.
@@ -231,9 +231,9 @@ Todas están en [`docs/RTFs/`](../RTFs/), con un índice en su [README](../RTFs/
 | 28/11 | Grupo GoodReads (grupo 3) | El informe no da dictamen | [Acta y seguimiento](../RTFs/GoodReads/2026-11-28-acta-rtf-goodreads.md) (#206) |
 
 Cada seguimiento dice, hallazgo a hallazgo, qué se corrigió, cuándo y dónde comprobarlo, y qué quedó pendiente. Las acciones más importantes que salieron de ellas:
-- totales calculados por un script que la CI comprueba;
-- historias duplicadas o que no lo eran, descartadas;
-- plan de riesgos rehecho;
+- totales calculados por un script que la CI comprueba
+- historias duplicadas o que no lo eran, descartadas
+- plan de riesgos rehecho
 - protección de `main`.
 
 ### 3.2 Gestión de riesgos
@@ -253,14 +253,14 @@ El plan es la página [Gestión de riesgos](https://github.com/riverri/Better-We
 - Los planes se ajustaron para que fueran realistas: PR de 400 líneas como máximo, que se revisan en unas tres horas al ritmo medido, y el repaso de la defensa justo después del simulacro, no al final.
 
 **Cómo se hizo el seguimiento:**
-- en cada retrospectiva, una tabla «Seguimiento de riesgos» en el acta del sprint;
+- en cada retrospectiva, una tabla «Seguimiento de riesgos» en el acta del sprint
 - todo reunido en la sección 6 del plan.
 
 Los riesgos que se hicieron reales, sobre todo en el Sprint 5, se tratan como problemas, cada uno con su acción inmediata:
-- conflictos al integrar;
-- caída del despliegue;
-- errores en la lógica del dinero;
-- requisitos duplicados;
+- conflictos al integrar
+- caída del despliegue
+- errores en la lógica del dinero
+- requisitos duplicados
 - la clave de la API vista en una captura.
 
 ## 4. Estrategia de pruebas
@@ -420,9 +420,7 @@ Casi todo el código de Better y buena parte de la documentación se hicieron co
 
 Las líneas incluyen documentación y los PR que deshacen otros (por ejemplo #111 y #112), así que dan el orden de magnitud, no el tamaño del producto. Que un PR no tenga marca no prueba que se hiciera sin IA.
 
-**Los commits.** `main` tiene 488 commits. 109 commits de todas las ramas llevan la línea `Co-Authored-By` de Claude (52 de `riverri` y 57 de David Ortega). La cifra se queda corta: en el Sprint 1 solo la llevan 17 de los 38 commits de `main` (sin contar las fusiones), aunque todos sus PR salen de la rama `claude/…`.
-
-*A completar por el equipo: si alguien usó otras herramientas (ChatGPT, Copilot, Gemini…) fuera del repositorio, para qué, y si #166 y #167 se hicieron con IA.*
+**Los commits.** `main` tiene 488 commits. 109 commits de todas las ramas llevan la línea `Co-Authored-By` de Claude (52 de `riverri` y 57 de David Ortega). La cifra se queda corta: en el Sprint 1 solo la llevan 17 de los 38 commits de `main` (sin contar las fusiones), aunque todos sus PR salen de la rama `claude/…`. 
 
 ### 5.2 Qué partes del código generó la IA
 
@@ -430,7 +428,7 @@ Las líneas incluyen documentación y los PR que deshacen otros (por ejemplo #11
 |---|---|---|---|
 | **Todo el Sprint 1** | 01/10 y 02/10 | #1 a #23 y #30 | 12 iteraciones, 44 historias y 214 puntos ([sprint-1.md](../scrum/sprints/sprint-1.md)). Unas 13.625 líneas en unas 13 horas de reloj ([estimación](../requisitos/historias-de-usuario.md#estimación)). El MVP quedó completo en la iteración 4. Lo hizo una persona con IA |
 | Corrección de los 34 fallos de la primera revisión | 06/10 | #70 | Un arreglo y una prueba por fallo (issues #34–#67), más los criterios de aceptación de todas las historias |
-| Comentarios en todo el código | 20/10 y 26/10 | #83, #85 | La tarea del Sprint 3 «comentar el código para saber con certeza lo que ha hecho la IA» también se hizo con IA |
+| Comentarios en todo el código | 20/10 y 26/10 | #83, #85 | La tarea del Sprint 3 «comentar el código para saber con certeza lo que ha hecho la IA» también se hizo con IA, se revisó y corrigió por `jaimemes1` |
 | Primera ampliación (movimientos, anuncios, casino, predicciones y cripto) | 24/10, integrada el 06/11 | #86 a #90, integradas en #99 | Casi 10.000 líneas en cinco PR abiertos el mismo día. El plan de riesgos lo cita en su contexto: «más de 10.000 líneas añadidas en dos días» |
 | Historias de los Sprints 4 y 5 | 16/11 a 22/11 | #106, #113, #120, #125, #131 a #133, #140 | Riesgo, quiniela, seguimiento, supercuota, logros, retos, accesibilidad, baccarat, fantasy… |
 | **Nueve rondas de depuración** | 19/11 a 23/11 | #123, #124, #126, #160, #161, #168, #169 | Cada ronda revisa la web con un enfoque distinto (ver 5.3). Desde la cuarta, la [revisión de fallos](../wiki/Revisión-de-fallos.md) cuenta 15, 14, 12 y 12 fallos corregidos, cada uno con su prueba |
@@ -511,7 +509,7 @@ El repositorio no guarda las conversaciones. Guarda lo que la IA escribió al fi
 | **RTF** | El informe y el acta de la RTF que hicimos al Planificador de Estudios (#179). El seguimiento de la RTF recibida el 27/11 y de la revisión interna del 28/11 (#173, #174, #177) | [RTFs](../RTFs/) |
 | **Documentación** | La wiki publicada sola (#71), UML y guía del proyecto (#81), presentaciones (#80, #96, #109), reglas de contribución («*Regla propuesta por la IA*», [Cómo contribuir](../wiki/Cómo-contribuir.md)) y la revisión de fallos | [wiki](../wiki/) |
 
-*A completar por el equipo: si la RTF de Renfe ([RENFE](../RTFs/RENFE/)) y la de GoodReads se hicieron con IA, y cuánto texto de la IA se personalizó en cada acta.*
+*A completar por el equipo: si la RTF de Renfe ([RENFE](../RTFs/RENFE/)) y la de GoodReads se hicieron con IA, y cuánto texto de la IA se personalizó en cada acta. A completar por Carlos y Carlos.*
 
 ### 5.6 Cuánto costó y cuánto tiempo ahorró
 
@@ -565,6 +563,7 @@ GitHub lo confirma. Ninguno de los 109 PR de Claude Code y Codex fusionados tien
 - **La revisión tiene que ser obligatoria, no solo una buena intención.** Se acordó en el README del primer día, en el Sprint 3 y en el Sprint 4, y aun así GitHub no registra ninguna aprobación en los PR hechos con IA (B-02, B-03, #205).
 - **La velocidad con IA no sirve para planificar.** Los 214 puntos del Sprint 1 no medían el esfuerzo del equipo. Hay que estimar antes de construir y apuntar las horas reales, también las de dirigir y revisar a la IA ([métricas](../scrum/metricas.md#reflexión-sobre-las-estimaciones)).
 - **No delegar a ciegas.** Marcar el texto de la IA y que una persona lo firme hace visible lo que falta por revisar (retrospectiva del Sprint 2).
+- **No dejar a la IA hacer el Uso de IA.** Si se encarga la IA de revisar y resumir lo que ella misma ha hecho no sólo no aprendemos sino que no nos sirve de retrospectiva a los desarrolladores.
 
 ## 6. Trabajo de cada miembro
 
@@ -589,7 +588,7 @@ Dependabot es un bot: abrió 12 PR para actualizar dependencias y no cuenta para
 | Miembro | Rol | Principales aportaciones | PR | Commits |
 |---|---|---|---|---|
 | Carlos Martín-Salas | Equipo de Desarrollo | Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe | 8 | 73 |
-| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios | 0 | 13 |
+| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 1, 2, 3, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios, revisión de documentación | 0 | 13 |
 | David Ortega | Equipo de Desarrollo | Ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; RTF del Planificador | 21 | 47 |
 | Jing Li | Equipo de Desarrollo | MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna | 90 | 151 |
 | Carlos Jurado | Scrum Master y Equipo de Desarrollo | Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF | 3 | 58 |
@@ -626,16 +625,27 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 
 **Rol:** Equipo de Desarrollo.
 
-- **Sprint 1:** no hay commits suyos en el repositorio.
-- **Sprint 2:** fusionó los PR #70 (criterios de aceptación y corrección de los 34 fallos de la revisión) y #71 (wiki) el 06/10. Subió la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10).
-- **Sprint 3:** reescribió la retrospectiva del Sprint 2 y completó el acta del Sprint 3 con sus acciones de mejora (30/10). Es la tarea que le asignó la planificación del Sprint 3. Esa planificación también le asigna, con Jing Li, el issue #75 (HU-54, nombres ofensivos); el código entró en el PR #84, de la cuenta riverri.
-- **Sprint 4:** presentación del Sprint 4 (`presentacion4.pptx`, 15/11 y 17/11, y `presentacion4-final.pptx`, 17/11). Completó el acta del Sprint 4 con las historias propuestas (17/11). Cambió el estado de varias historias a «Por hacer» (17/11).
+- **Sprint 1:** presentación del Sprint 1.
+- **Sprint 2:**
+  -Fusionó los PR #70 (criterios de aceptación y corrección de los 34 fallos de la revisión) y #71 (wiki) el 06/10.
+  -Subió la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10).
+  -Revisión del Sprint Retrospective 2.
+- **Sprint 3:**
+  -Reescribió la retrospectiva del Sprint 2 y completó el acta del Sprint 3 con sus acciones de mejora (30/10). Es la tarea que le asignó la planificación del Sprint 3.
+  -Esa planificación también le asigna, el issue #75 (HU-54, nombres ofensivos); el código entró en el PR #84.
+  -Subió la presentación del Sprint 3.
+  -Revisó los comentarios y la Guía del código hecha por la IA.
+- **Sprint 4:**
+  -Presentación del Sprint 4 (`presentacion4.pptx`, 15/11 y 17/11, y `presentacion4-final.pptx`, 17/11).
+  -Completó el acta del Sprint 4 con las historias propuestas (17/11).
+  -Cambió el estado de varias historias a «Por hacer».
 - **Sprint 5:**
-  - Escribió una nueva HU-93, «Publicidad de Better» (20/11). El 27/11 se descartó porque no era una historia de usuario.
+  - Escribió una nueva HU-93, «Publicidad de Better» (20/11).
   - Presentación del Sprint 5 (`presentacion5.pptx`, 30/11).
-  - RTF al Planificador de Estudios (grupo 6): según el acta del 30/11, fue revisor.
+  - Revisión del acta del Sprint 5.
+  - RTF al Planificador de Estudios (grupo 6).
 
-**Datos:** 0 PR abiertos. 13 commits en `main`, subidos desde la web de GitHub. Fusionó 2 PR de otros miembros.
+**Datos:** 0 PR abiertos. 14 commits en `main`, subidos desde la web de GitHub. Fusionó 2 PR de otros miembros.
 
 *Pendiente: que Jaime Martín lo revise y lo complete.*
 
