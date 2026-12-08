@@ -15,6 +15,8 @@ Los objetivos principales de este Sprint es terminar con las HU de las ampliacio
 **NOTA**: Aunque en un primer momento se planificaron 6 Sprints por temas de tiempo y exámenes es posible que este sea el último Sprint que se desarrolle, se confirmará este detalle en el Sprint Review.
 
 ## Sprint Backlog
+> **Cómo se estimó:** en horas con IA por historia, sacadas de la estimación de cada ficha ([historias de usuario](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/historias-de-usuario.md#estimación)), en lugar de horas por tarea como en los Sprints 3 y 4. Las historias que se adelantaron del Sprint 6 (HU-105 a HU-107 y HU-111 a HU-113) se estimaron después de integrarlas, el 30/11, y las depuraciones no se estimaron. Las horas reales no se apuntaron, así que este sprint no se puede comparar con lo estimado. Ver la [reflexión sobre las estimaciones](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/scrum/metricas.md#reflexión-sobre-las-estimaciones).
+
 | Historia o tarea | Horas reales | Horas estimadas |
 |---|---|---|
 | Seguimiento: HU-86 (equipos favoritos), HU-90 (alerta de cuota) y HU-91 (evolución de la cuota), fila 48 ([#113](https://github.com/riverri/IS1/pull/113)) | — | 8,7h |
