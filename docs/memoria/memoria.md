@@ -463,6 +463,12 @@ Los prompts no se guardaron en el repositorio: no hay ningún archivo de instruc
 - **Encargos demasiado grandes.** #108 metía 12 historias en un PR de 4.596 líneas. Se deshizo (#112) y se volvió a subir sin el cash-out (#113).
 - **Revisión obligatoria.** El 07/12, #205 deshizo #203 y #204 porque se habían fusionado sin revisión, y #206 los vuelve a proponer para que los revise otro miembro.
 
+**Instrucciones permanentes fuera del repositorio (David Ortega).** No escribía las reglas en cada prompt: las dejó fijas en la configuración de Claude Code, en su equipo y no en el repositorio (por eso no hay `CLAUDE.md` en Git):
+
+- **GitHub solo para leer:** la IA trabaja en ramas locales y no hace push, no abre PR ni borra ramas sin una autorización explícita en el chat. Cada subida empieza con una frase suya («sube toda la documentación sin PR», «cierra ramas», «fusiona los PR») y cada parada también («no lo subas todavía»).
+- **Reparto de tareas entre modelos:** Claude planifica, revisa y depura. El trabajo mecánico (implementar con una especificación cerrada, escribir pruebas, resumir documentos largos) se delega a otros modelos con un script, y Claude comprueba el resultado y ejecuta él las pruebas.
+- **Ir paso a paso:** un plan por pasos acordado al principio, y confirmación antes de pasar al siguiente.
+
 *A completar por el equipo: cómo escribíais los prompts. Por ejemplo: si pegabais la historia con sus criterios, si pedíais primero un plan, en qué idioma, cuánto detalle dabais y qué cambiasteis cuando la IA se equivocaba.*
 
 ### 5.4 Ejemplos de diálogos con la IA
@@ -475,7 +481,24 @@ El repositorio no guarda las conversaciones. Guarda lo que la IA escribió al fi
 - **La IA deshace su propio trabajo (#205, 07/12).** «Revierte #203 y #204. Los fusioné yo mismo sin que nadie del equipo los revisara, y eso es justo lo que no debe pasar (defecto B-03 de la revisión interna).»
 - **Una regla que se perdió el primer día.** La primera versión del README (#1) decía: «Todo lo generado con IA lo revisa una persona del equipo antes de integrarlo, y el equipo responde de ello. Si un PR incluye contenido generado con IA, se indica en su descripción». En #2, ese mismo día, la IA lo resume así: «se elimina la sección "Uso de IA"».
 
-*A completar por el equipo: dos o tres ejemplos reales de prompts y respuestas (por ejemplo, el encargo de una iteración del Sprint 1, el de una ronda de depuración y el de un documento de gestión), copiados de las sesiones de Claude Code o de Codex.*
+**Diálogos de David Ortega con Claude Code** (copiados de las sesiones; *(resumido)* indica que el prompt no se conserva literal):
+
+**1. Revisar antes de tocar (08/12).**
+
+- *Prompt:* «revisa el estado del proyecto de GH, mira si se pueden aceptar los pull requests y me dices que cosas faltan sin tocar nada hasta que te confirme»
+- *Qué hizo la IA:* consultó GitHub y vio dos PR abiertos (#206 y #207), con la CI en verde y bloqueados solo por falta de aprobación. Los fusionó juntos en una copia aparte para comprobar que no había conflictos, pasó `scripts/totales.py --comprobar` y comprobó que, en el código de la aplicación, #206 solo cambiaba comentarios. Respondió con una tabla y la lista de lo que faltaba para la entrega, sin cambiar nada.
+- *Prompt siguiente:* «fusiona los PR»
+- *Qué hizo la IA:* aprobó y fusionó #206. La CI de `main` falló en el job de PostgreSQL; leyó el log y vio que era un error 429 de Maven Central (demasiadas peticiones), no del código. Relanzó solo ese job, esperó al verde y después fusionó #207.
+- *Qué muestra:* el humano decide cuándo se toca el repositorio, y la IA comprueba cada paso en vez de dar por buena la primera señal.
+
+**2. Revisión del cash-out (21/11).**
+
+- *Prompt (resumido):* revisar el código de los demás que había entrado en `main`, sobre todo el cash-out del PR #128.
+- *Qué hizo la IA:* detectó un fallo y lo comprobó con una prueba: apostando fuerte al mismo resultado, cobrando una apuesta y cancelando la otra se ganaba dinero (con 20 de saldo, +1,83 cada vez, repetible). Encontró además que el cash-out solo valía para combinadas, aunque el criterio CA-75.1 decía «simple o combinada».
+- *Decisión humana:* abrir issues y un PR con el arreglo: issues #134 a #137 y PR #138, con dos pruebas que fallan sin el arreglo.
+- *Qué muestra:* la IA sirve para revisar, no solo para generar; qué se arregla y cómo se comunica al equipo lo decide una persona.
+
+*A completar por los demás miembros: sus propios ejemplos (por ejemplo, el encargo de una iteración del Sprint 1, el de una ronda de depuración o uno de Codex).*
 
 ### 5.5 Uso de la IA en las tareas de gestión
 
