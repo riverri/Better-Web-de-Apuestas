@@ -102,14 +102,14 @@ De los tres graves, el equipo revisado justifica G-01, se compromete a modificar
 
 Aceptar con modificaciones, sin necesidad de una nueva RTF. Es el dictamen propuesto por el Grupo 4.
 
-El seguimiento se realizará mediante las evidencias de las correcciones en el repositorio y la wiki. Los participantes firmaron su conformidad con el acta (actualizado el 08/12).
+El seguimiento se realizará mediante las evidencias de las correcciones en el repositorio y la wiki. Los participantes dieron su conformidad en la reunión; el acta no se firmó a mano (actualizado el 08/12).
 
 ## 8. Registro de conformidad
 
-| Participante | Representación | Firma |
+| Participante | Representación | Conformidad |
 | --- | --- | --- |
-| Joaquín Palmer Pifarré | Equipo revisado | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
-| David Peñaranda Ortega | Grupo 4 · Revisión | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
-| Jaime Martin Berges | Grupo 4 · Revisión | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Joaquín Palmer Pifarré | Equipo revisado | Dada en la reunión del 30/11 |
+| David Peñaranda Ortega | Grupo 4 · Revisión | Dada en la reunión del 30/11 |
+| Jaime Martin Berges | Grupo 4 · Revisión | Dada en la reunión del 30/11 |
 
 **Documentación de referencia:** [RTF recibida](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Informe-RTF-Planificador-de-Estudios.pdf) · [Guía de seguimiento](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/blob/main/docs/Guia-resolucion-RTF.md) · [Etiquetas](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/tags) · [Wiki](https://github.com/Qpalmer45/IS1-Planificador-de-Estudios/wiki)
