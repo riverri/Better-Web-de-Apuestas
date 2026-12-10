@@ -111,6 +111,7 @@ Desde el Sprint 3 planificamos en horas y no con la velocidad.
 4. **No comparamos los métodos entre sí.** La teoría pide estimar por dos o tres métodos y aceptar el resultado solo si la diferencia está dentro del 20 %. Nuestro modelo da unas 1.100 h sin IA, unos 6,3 meses-persona, y COCOMO da 42 meses-persona. Es una diferencia enorme, y en vez de preguntarnos si el ámbito o la productividad estaban mal, despachamos COCOMO como «techo».
 5. **No hicimos Planning Poker con todo el equipo.** Quedó como acción de mejora en el Sprint 1 y no se cumplió en el Sprint 2. La mayoría de las estimaciones las calculó un script o una persona sola, así que no reflejan la opinión del equipo, que es justo lo que aporta estimar en puntos.
 6. **El coste de la IA está incompleto.** Medirlo fue una buena idea, pero sale de una sola sesión, deja fuera la documentación y las presentaciones, y usa precios de la API aunque pagamos una suscripción fija.
+7. **En el Sprint 5 se estimó antes, pero no se apuntaron las horas reales.** Las 16 historias del Sprint Backlog llegaron al planning con su estimación (47,1 h con IA, de sus fichas). Como no se apuntaron las horas reales, no se pueden comparar, y el Sprint 4 sigue siendo el único con esa comparación ([Sprint 5](sprints/sprint-5.md)). Solo seis de las historias adelantadas del Sprint 6 (HU-105 a HU-107 y HU-111 a HU-113) entraron sin estimar y se estimaron el 30/11, ya integradas.
 
 ### Qué haríamos desde el principio
 
