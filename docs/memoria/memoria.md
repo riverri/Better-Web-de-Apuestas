@@ -1,14 +1,18 @@
 # Memoria del proyecto Better
 
-> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Las cifras de historias son las de `main` con el PR #206, pendiente de fusionar (108 historias y 272 criterios). Las de pruebas y cobertura se midieron en `main` antes de ese PR, que añade 11 pruebas. Falta añadir los ultimos PR e issues.
+> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Las cifras de historias son las de `main` desde el PR #206 (108 historias y 272 criterios). Las de pruebas y cobertura se midieron en `main` antes de ese PR, que añadió 11 pruebas. Falta añadir los ultimos PR e issues.
 
 ## Introducción
 
-**Better** es una web de apuestas deportivas que propone otra forma distinta de entender el concepto de apuestas. Al contrario que otras plataformas convencionales, lo que propone Better es una experiencia **meramente recreativa**, sin el riesgo de las pérdidas. Para ello, se utiliza un **sistema interno de monedas**, las cuales no van más allá de la web, y son a la vez moneda de cambio para apostar y puntuación del usuario para la **clasificación** tanto general como la de sus amigos. 
-Ofrece distintas opciones en el **ámbito deportivo**, como fútbol, baloncesto o incluso Fórmula 1; y dentro de cada categoría incluye **diversidad de apuestas**, como la clásica 1x2 de resultado, pero también anotadores, número de goles/canastas y demás. Todas ellas pueden agruparse en las conocidas como **combinadas** para aumentar más aún las ganancias potenciales, e incluso retirarse durante el partido o competición gracias a la opción de **cash-out**. 
-Además de todo ello, la aplicación ofrece **funcionalidades muy innovadoras**, como **mercados de predicción**, en los que se puede participar por medio de la compra de **acciones** a favor o en contra **de sucesos específicos** en función de cómo de posible es que ocurran. También se le da al usuario acceso a una **cartera de criptomonedas**, para poder operar con ellas en **tiempo real**; e incluso está la opción de participar en una **Liga Fantasy** con tus amigos, contra los que compites **dirigiendo tu equipo ficticio**. 
+**Better** es una web de apuestas deportivas que propone otra forma distinta de entender el concepto de apuestas. Al contrario que otras plataformas convencionales, lo que propone Better es una experiencia **meramente recreativa**, sin el riesgo de las pérdidas. Para ello, se utiliza un **sistema interno de monedas**, las cuales no van más allá de la web, y son a la vez moneda de cambio para apostar y puntuación del usuario para la **clasificación** tanto general como la de sus amigos.
+
+Ofrece distintas opciones en el **ámbito deportivo**, como fútbol, baloncesto o incluso Fórmula 1; y dentro de cada categoría incluye **diversidad de apuestas**, como la clásica 1x2 de resultado, pero también, en el fútbol, doble oportunidad, número de goles o si marcan los dos equipos. Todas ellas pueden agruparse en las conocidas como **combinadas** para aumentar más aún las ganancias potenciales, e incluso cobrarse antes de que empiecen los partidos gracias a la opción de **cash-out**. Las cuotas las calcula un **algoritmo propio** a partir de la calidad y la forma de cada equipo.
+
+Además de todo ello, la aplicación ofrece **funcionalidades muy innovadoras**, como **mercados de predicción**, en los que se puede participar por medio de la compra de **acciones** a favor o en contra **de sucesos específicos** en función de cómo de posible es que ocurran. También se le da al usuario acceso a una **cartera de criptomonedas**, para poder operar con ellas con **precios reales** que se actualizan cada cierto tiempo; e incluso está la opción de participar en una **Liga Fantasy** con tus amigos, contra los que compites **dirigiendo tu equipo ficticio**. Completan la oferta las **quinielas** y un **casino** con ruleta, blackjack y baccarat.
+
 Está hecha con **Spring Boot**, un *framework de Java* que ayuda con la creación de Aplicaciones Web, APIs y Microservicios; y **Thymeleaf**, un *motor de plantillas* que, a partir del servidor, es capaz de generar vistas HTML5 dinámicas con los datos de nuestra aplicación.
-**Better** está publicada en **Render**, un proveedor o *host de páginas web*, que además guarda la información y nos proporciona de *URL*, y tiene toda la **documentación** relativa a la aplicación web en la **wiki** (https://github.com/riverri/Better-Web-de-Apuestas/wiki).
+
+**Better** está publicada en **Render**, un proveedor o *host de páginas web*, que nos proporciona la *URL*; los datos se guardan en una base de datos PostgreSQL en **Neon**. Toda la **documentación** relativa a la aplicación web está en la **wiki** (https://github.com/riverri/Better-Web-de-Apuestas/wiki).
 
 ## Índice
 
@@ -633,25 +637,25 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 
 - **Sprint 1:** presentación del Sprint 1.
 - **Sprint 2:**
-  -Fusionó los PR #70 (criterios de aceptación y corrección de los 34 fallos de la revisión) y #71 (wiki) el 06/10.
-  -Subió la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10).
-  -Revisión del Sprint Retrospective 2.
+  - Fusionó los PR #70 (criterios de aceptación y corrección de los 34 fallos de la revisión) y #71 (wiki) el 06/10.
+  - Subió la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10).
+  - Revisión del Sprint Retrospective 2.
 - **Sprint 3:**
-  -Reescribió la retrospectiva del Sprint 2 y completó el acta del Sprint 3 con sus acciones de mejora (30/10). Es la tarea que le asignó la planificación del Sprint 3.
-  -Esa planificación también le asigna, el issue #75 (HU-54, nombres ofensivos); el código entró en el PR #84.
-  -Subió la presentación del Sprint 3.
-  -Revisó los comentarios y la Guía del código hecha por la IA.
+  - Reescribió la retrospectiva del Sprint 2 y completó el acta del Sprint 3 con sus acciones de mejora (30/10). Es la tarea que le asignó la planificación del Sprint 3.
+  - Esa planificación también le asigna el issue #75 (HU-54, nombres ofensivos); el código entró en el PR #84.
+  - Subió la presentación del Sprint 3.
+  - Revisó los comentarios y la Guía del código hecha por la IA.
 - **Sprint 4:**
-  -Presentación del Sprint 4 (`presentacion4.pptx`, 15/11 y 17/11, y `presentacion4-final.pptx`, 17/11).
-  -Completó el acta del Sprint 4 con las historias propuestas (17/11).
-  -Cambió el estado de varias historias a «Por hacer».
+  - Presentación del Sprint 4 (`presentacion4.pptx`, 15/11 y 17/11, y `presentacion4-final.pptx`, 17/11).
+  - Completó el acta del Sprint 4 con las historias propuestas (17/11).
+  - Cambió el estado de varias historias a «Por hacer».
 - **Sprint 5:**
   - Escribió una nueva HU-93, «Publicidad de Better» (20/11).
   - Presentación del Sprint 5 (`presentacion5.pptx`, 30/11).
   - Revisión del acta del Sprint 5.
   - RTF al Planificador de Estudios (grupo 6).
 
-**Datos:** 0 PR abiertos. 14 commits en `main`, subidos desde la web de GitHub. Fusionó 2 PR de otros miembros.
+**Datos:** 0 PR abiertos. 13 commits en `main`, subidos desde la web de GitHub. Fusionó 2 PR de otros miembros.
 
 *Pendiente: que Jaime Martín lo revise y lo complete.*
 
