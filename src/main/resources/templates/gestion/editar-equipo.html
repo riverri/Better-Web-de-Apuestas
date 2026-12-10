@@ -46,7 +46,7 @@
     </div>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)" th:unless="${#maps.isEmpty(plantilla)}">
         <table>
-            <thead><tr><th>Dorsal</th><th>Jugador</th><th>Posición</th><th>Nota</th><th></th></tr></thead>
+            <thead><tr><th>Dorsal</th><th>Jugador</th><th>Posición</th><th>Nota</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <th:block th:each="grupo : ${plantilla}">
                 <tr th:each="j : ${grupo.value}">

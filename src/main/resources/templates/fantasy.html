@@ -41,7 +41,7 @@
         </div>
         <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)">
             <table>
-                <thead><tr><th>Posición</th><th>Jugador</th><th>Club</th><th>Precio</th><th>Puntos</th><th></th></tr></thead>
+                <thead><tr><th>Posición</th><th>Jugador</th><th>Club</th><th>Precio</th><th>Puntos</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
                 <tbody>
                 <tr th:each="h : ${huecos}">
                     <td th:text="${h.posicion.nombre}">Portero</td>

@@ -17,7 +17,7 @@
     </div>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)" th:unless="${#lists.isEmpty(estadisticas)}">
         <table>
-            <thead><tr><th>Anuncio</th><th>Lleva a</th><th>Se muestra en</th><th>Prioridad</th><th>Impresiones</th><th>Clics</th><th>% clics</th><th></th></tr></thead>
+            <thead><tr><th>Anuncio</th><th>Lleva a</th><th>Se muestra en</th><th>Prioridad</th><th>Impresiones</th><th>Clics</th><th>% clics</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <tr th:each="e : ${estadisticas}" th:with="a=${e.anuncio}" th:classappend="${!a.activo} ? 'inactivo'">
                 <td>

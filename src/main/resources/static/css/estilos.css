@@ -398,7 +398,7 @@ main.estrecho { max-width: 480px; }
     border-radius: var(--radio);
     box-shadow: var(--sombra-fuerte);
 }
-.ventaja h3 { margin: 10px 0 4px; font-size: 1.05rem; }
+.ventaja h2 { margin: 10px 0 4px; font-size: 1.05rem; font-weight: 700; }
 .ventaja p { margin: 0; color: var(--texto-suave); font-size: .95rem; }
 .ventaja-icono {
     display: inline-grid;
@@ -910,7 +910,10 @@ h1, h2, .tarjeta strong, .lista-ligas strong, td a { overflow-wrap: anywhere; }
 .api-estado p { margin: 2px 0 0; }
 .boton:disabled { opacity: .5; cursor: not-allowed; }
 
-.tabla { overflow-x: auto; margin-bottom: 24px; }
+/* position: relative: lo que va con position: absolute dentro de la tabla (los textos .solo-lectores de las cabeceras)
+   se coloca respecto a ella y se desplaza con ella; sin esto se colocaba respecto a la página, a la altura de la
+   columna aunque quedara fuera de la vista, y la página entera ganaba desplazamiento lateral en un móvil */
+.tabla { position: relative; overflow-x: auto; margin-bottom: 24px; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 12px 14px; border-bottom: 1px solid var(--borde); text-align: left; vertical-align: middle; }
 th { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--texto-suave); background: #f8fafc; }

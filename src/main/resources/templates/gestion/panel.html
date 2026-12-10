@@ -113,7 +113,7 @@
     <h2>Eventos</h2>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)">
         <table>
-            <thead><tr><th>Fecha</th><th>Competición</th><th>Partido</th><th>Estado</th><th></th></tr></thead>
+            <thead><tr><th>Fecha</th><th>Competición</th><th>Partido</th><th>Estado</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <tr th:each="ev : ${eventos}">
                 <td th:text="${#temporals.format(ev.fechaHora, 'dd/MM/yyyy HH:mm')}">05/10/2026 21:00</td>
@@ -136,7 +136,7 @@
     </div>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)" th:unless="${#lists.isEmpty(mercados)}">
         <table>
-            <thead><tr><th>Cierre</th><th>Mercado</th><th>Candidatos</th><th>Estado</th><th></th></tr></thead>
+            <thead><tr><th>Cierre</th><th>Mercado</th><th>Candidatos</th><th>Estado</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <tr th:each="m : ${mercados}">
                 <td th:text="${#temporals.format(m.cierre, 'dd/MM/yyyy HH:mm')}">31/08/2027 23:59</td>
@@ -155,7 +155,7 @@
     <h2>Equipos</h2>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)">
         <table>
-            <thead><tr><th>Nombre</th><th>Deporte</th><th>Competiciones</th><th>Calidad</th><th>Forma</th><th></th></tr></thead>
+            <thead><tr><th>Nombre</th><th>Deporte</th><th>Competiciones</th><th>Calidad</th><th>Forma</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <tr th:each="e : ${equipos}">
                 <td>

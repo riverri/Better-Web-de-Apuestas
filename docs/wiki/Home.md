@@ -44,7 +44,7 @@ El Scrum Master es Carlos Jurado ([issue #28](https://github.com/riverri/IS1/iss
 | Historias de usuario | 108 escritas (HU-01 a HU-116, con 8 números descartados que se dejan como hueco). El estado de cada una (hecha, integrada, por hacer o descartada) está en el [Product Backlog](../scrum/product-backlog.md) |
 | Criterios de aceptación | 272 en 108 historias ([totales](https://github.com/riverri/IS1/blob/main/docs/requisitos/totales.md)). De las hechas y las integradas son 259: 253 con prueba automática, 4 que se comprueban a mano y 2 sin hacer ([matriz](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md)) |
 | Código | 316 clases Java en 20 paquetes, 64 plantillas HTML |
-| Pruebas | 794 pruebas automáticas en 127 clases, con H2 y con PostgreSQL ([detalle](Pruebas-y-calidad)); además, de mutación (PIT), de accesibilidad y de principio a fin en un navegador |
+| Pruebas | 800 pruebas automáticas en 129 clases, con H2 y con PostgreSQL ([detalle](Pruebas-y-calidad)); además, de mutación (PIT), de accesibilidad y de principio a fin en un navegador |
 | Base de datos | Migraciones Flyway V1 a V31 |
 
 ## Por dónde empezar

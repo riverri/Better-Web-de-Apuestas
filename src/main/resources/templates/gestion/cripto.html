@@ -34,7 +34,7 @@
     </div>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)">
         <table>
-            <thead><tr><th>Cripto</th><th>Tipo</th><th>Id en CoinGecko</th><th>Precio</th><th>Descargado</th><th></th></tr></thead>
+            <thead><tr><th>Cripto</th><th>Tipo</th><th>Id en CoinGecko</th><th>Precio</th><th>Descargado</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <tr th:each="c : ${criptos}" th:classappend="${!c.activa} ? 'inactivo'">
                 <td th:text="${c.simbolo} + ' · ' + ${c.nombre}">DOGE · Dogecoin</td>

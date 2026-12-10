@@ -133,7 +133,7 @@
     </div>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)" th:unless="${#lists.isEmpty(ficha.ultimos)}">
         <table>
-            <thead><tr><th>Fecha</th><th>Competición</th><th>Rival</th><th></th><th>Resultado</th></tr></thead>
+            <thead><tr><th>Fecha</th><th>Competición</th><th>Rival</th><th><span class="solo-lectores">Campo</span></th><th>Resultado</th></tr></thead>
             <tbody>
             <tr th:each="p : ${ficha.ultimos}">
                 <td th:text="${#temporals.format(p.evento().fechaHora, 'dd/MM/yyyy')}">04/10/2026</td>

@@ -28,9 +28,9 @@ La mayoría llevan `@Transactional`: lo que hacen se deshace al terminar. La hor
 | `quiniela` | QuinielaWebTest (26) |
 | `seguimiento` | AlertasConcurrenteTest (1), EvolucionCuotaWebTest (2), SeguimientoWebTest (15) |
 | `usuarios` | CambioCorreoWebTest (2), CorreoRecuperacionTest (1), CorreoYNavegadoresSeguridadWebTest (6), CuentaWebTest (9), IntentosLoginWebTest (3), MovimientoSaldoTest (5), NavegadoresWebTest (4), NombresProhibidosTest (5), PerfilYMovimientosWebTest (2), RankingWebTest (3), RecargaAlEntrarHandlerTest (1), RecuperacionWebTest (9), RegistroAuxiliarConCorreoWebTest (2), RegistroAuxiliarWebTest (2), RegistroConcurrenteTest (1), SesionesWebTest (1), UsuariosWebTest (9), UsuarioTest (15), VerificacionCorreoWebTest (3) |
-| `web` | AccesibilidadCssTest (5), AccesibilidadWebTest (8), CompresionTest (2), ConcurrenciaAdviceTest (2), ConsultasExtraWebTest (3), ConsultasWebTest (13), CsvTest (4), FormatoTest (13), KeepAliveTest (3), MonedasTest (3), PingSinBaseDeDatosTest (1), PlantillasSinScriptsTest (1), RendimientoWebTest (2), RevisionOptimizacionTest (2), TemaWebTest (7) |
+| `web` | AccesibilidadCssTest (5), AccesibilidadWebTest (8), CompresionTest (2), ConcurrenciaAdviceTest (2), ConsultasExtraWebTest (3), ConsultasWebTest (13), CsvTest (4), FormatoTest (13), KeepAliveTest (3), MonedasTest (3), PingSinBaseDeDatosTest (1), PlantillasAccesiblesTest (2), PlantillasSinScriptsTest (1), RecursosEstaticosTest (4), RendimientoWebTest (2), RevisionOptimizacionTest (2), TemaWebTest (7) |
 
-**Total, a 07/12: 794 pruebas en 127 clases**, todas en verde con H2 y con PostgreSQL, contando `ApuestasApplicationTests` (2), que comprueba que la aplicación arranca, e `InvariantesDineroTest` (2), que hace cientos de operaciones al azar (apostar, corregir, anular, retos, quinielas, bajas…) y comprueba después de cada una que el dinero cuadra. Esta es la cifra de referencia: el resto de la documentación enlaza aquí.
+**Total, a 10/12: 800 pruebas en 129 clases**, todas en verde con H2 y con PostgreSQL, contando `ApuestasApplicationTests` (2), que comprueba que la aplicación arranca, e `InvariantesDineroTest` (2), que hace cientos de operaciones al azar (apostar, corregir, anular, retos, quinielas, bajas…) y comprueba después de cada una que el dinero cuadra. Esta es la cifra de referencia: el resto de la documentación enlaza aquí.
 
 ## Matriz de trazabilidad
 [`docs/requisitos/trazabilidad.md`](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md) enlaza cada criterio de aceptación (**CA-xx.y**) con la prueba que lo comprueba.
@@ -80,5 +80,7 @@ El informe queda en `target/pit-reports/index.html`. A 21/11 se detecta el **82,
   - cerrar sesión.
 
 Si alguno falla, el PR sale en rojo y no se fusiona.
+
+Fuera de la CI, [`a11y/rastreo.js`](https://github.com/riverri/IS1/blob/main/a11y/rastreo.js) recorre toda la web siguiendo los enlaces desde la portada, como visitante, como jugador y como creador (185 páginas con los datos de demostración). En cada una comprueba que responde sin errores (tampoco en la consola del navegador), que tiene un `h1`, un `main` y ningún `id` repetido, que pasa axe con las reglas de WCAG 2.1 A y AA y las de buenas prácticas en claro y en oscuro, y que no hay desplazamiento lateral a 320, 375, 768 y 1280 px. Solo hace peticiones GET, así que no cambia datos. Se ejecuta con `cd a11y && node rastreo.js` y la aplicación arrancada con `DEMO_DATOS=true`.
 
 Aparte, el trabajo **Vigilancia** pide cada hora `/actuator/health` a la web publicada y abre un issue si no responde.

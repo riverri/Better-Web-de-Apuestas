@@ -37,7 +37,7 @@
     </div>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)" th:unless="${#lists.isEmpty(ofertas)}">
         <table>
-            <thead><tr><th>Jugador</th><th>Posición</th><th>Club</th><th>Nota</th><th>Precio</th><th></th></tr></thead>
+            <thead><tr><th>Jugador</th><th>Posición</th><th>Club</th><th>Nota</th><th>Precio</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <tr th:each="o : ${ofertas}">
                 <td th:text="${o.jugador.nombre}">Hugo Arranz</td>

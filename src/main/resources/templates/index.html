@@ -4,11 +4,12 @@
 <body>
 <header th:replace="~{fragments/comun :: cabecera}"></header>
 
-<section class="portada">
+<!-- Con nombre, la sección es una región: su contenido queda dentro de un punto de referencia para el lector de pantalla -->
+<section class="portada" aria-labelledby="titulo-portada">
     <div class="portada-interior">
       <div class="portada-texto-bloque">
         <p class="antetitulo">Sin dinero real · Solo diversión</p>
-        <h1>Demuestra que sabes de deporte</h1>
+        <h1 id="titulo-portada">Demuestra que sabes de deporte</h1>
         <p class="portada-texto">
             Regístrate gratis, recibe
             <strong th:text="${#numbers.formatDecimal(bienvenida, 1, 'POINT', 0, 'COMMA')} + ' moneditas'">1.000 moneditas</strong>
@@ -32,17 +33,17 @@
     <section class="ventajas">
         <div class="ventaja">
             <span class="ventaja-icono" aria-hidden="true">🪙</span>
-            <h3>Moneditas gratis</h3>
+            <h2>Moneditas gratis</h2>
             <p>Saldo de bienvenida y recargas periódicas. Nunca pagas nada.</p>
         </div>
         <div class="ventaja">
             <span class="ventaja-icono" aria-hidden="true">🎯</span>
-            <h3>Combinadas</h3>
+            <h2>Combinadas</h2>
             <p>Junta varios partidos en un boleto y multiplica tus ganancias.</p>
         </div>
         <div class="ventaja">
             <span class="ventaja-icono" aria-hidden="true">📊</span>
-            <h3>Estadísticas</h3>
+            <h2>Estadísticas</h2>
             <p>Consulta cómo llega cada equipo antes de decidir tu apuesta.</p>
         </div>
     </section>

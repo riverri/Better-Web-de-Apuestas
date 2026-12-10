@@ -142,7 +142,7 @@
     <p class="aviso" th:if="${#lists.isEmpty(rivales)}">Cuando haya alguien más en la liga, podrás retarle.</p>
     <div class="tarjeta tabla" tabindex="0" role="region" aria-label="Tabla (se puede desplazar a lo ancho)" th:unless="${#lists.isEmpty(misRetos)}">
         <table>
-            <thead><tr><th>Partido</th><th>Reto</th><th>Importe</th><th>Estado</th><th></th></tr></thead>
+            <thead><tr><th>Partido</th><th>Reto</th><th>Importe</th><th>Estado</th><th><span class="solo-lectores">Acciones</span></th></tr></thead>
             <tbody>
             <tr th:each="r : ${misRetos}">
                 <td th:text="${r.evento.local.nombre} + ' – ' + ${r.evento.visitante.nombre}">Getafe CF – Sevilla FC</td>
