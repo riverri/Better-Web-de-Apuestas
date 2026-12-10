@@ -212,6 +212,7 @@ Con `DEMO_DATOS=true`, al arrancar se cargan una sola vez seis jugadores de ejem
     - **Número de consultas:** `ConsultasWebTest` falla si el catálogo, *Mis apuestas*, el ranking, el panel o *Mis movimientos* hacen una consulta a la base de datos por cada fila.
     - **En un navegador real**, con la aplicación arrancada, desde la carpeta `a11y` (`npm install` la primera vez):
       - `node comprobar.js` (accesibilidad);
+      - `node rastreo.js` (recorre toda la web siguiendo los enlaces, como visitante, jugador y creador: errores, consola del navegador, axe y anchos de móvil; con `DEMO_DATOS=true`);
       - `APP_LOG=../app.log node e2e.js` (de principio a fin: registra y verifica el correo, apuesta, cancela, combina, resuelve y cobra, supercuota, anula, crea una liga con bloqueo, quiniela y recupera la contraseña; la aplicación debe estar ejecutándose sin servidor de correo).
   - Dependabot abre cada mes un PR si sale una versión nueva de una dependencia, y enseguida si la que usamos tiene un fallo de seguridad conocido.
 - **Partidos:** con la API configurada (ver abajo) se descargan solos. Sin ella, vienen cargados los partidos reales de LaLiga (jornadas 8 y 9) y de la Champions (jornada 2) de la temporada 2026/27, y eventos de ejemplo de baloncesto, tenis, Fórmula 1 y MotoGP, en `DatosIniciales.java`. El resto se da de alta como creador de apuestas en *Gestión → Nuevo evento*.
