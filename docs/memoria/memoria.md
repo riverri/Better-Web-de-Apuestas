@@ -1,6 +1,6 @@
 # Memoria del proyecto Better
 
-> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Las cifras de historias son las de `main` con el PR #206, pendiente de fusionar (108 historias y 272 criterios). Las de pruebas y cobertura se midieron en `main` antes de ese PR, que añade 11 pruebas. Falta añadir los ultimos PR e issues.
+> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Las cifras de historias son las de `main` desde el PR #206 (108 historias y 272 criterios). Las de pruebas y cobertura se midieron en `main` antes de ese PR, que añadió 11 pruebas. Falta añadir los ultimos PR e issues.
 
 **Better** es una web de apuestas deportivas con moneditas, sin dinero real. Incluye catálogo de partidos con cuotas calculadas por un algoritmo propio, apuestas simples y combinadas, cash-out, quinielas, ligas entre amigos, casino, mercados de predicción, cartera de criptomonedas ficticia y liga fantasy. Está hecha con Spring Boot y Thymeleaf, se publica en Render y tiene su documentación en la [wiki](https://github.com/riverri/Better-Web-de-Apuestas/wiki).
 
@@ -627,25 +627,25 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 
 - **Sprint 1:** presentación del Sprint 1.
 - **Sprint 2:**
-  -Fusionó los PR #70 (criterios de aceptación y corrección de los 34 fallos de la revisión) y #71 (wiki) el 06/10.
-  -Subió la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10).
-  -Revisión del Sprint Retrospective 2.
+  - Fusionó los PR #70 (criterios de aceptación y corrección de los 34 fallos de la revisión) y #71 (wiki) el 06/10.
+  - Subió la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10).
+  - Revisión del Sprint Retrospective 2.
 - **Sprint 3:**
-  -Reescribió la retrospectiva del Sprint 2 y completó el acta del Sprint 3 con sus acciones de mejora (30/10). Es la tarea que le asignó la planificación del Sprint 3.
-  -Esa planificación también le asigna, el issue #75 (HU-54, nombres ofensivos); el código entró en el PR #84.
-  -Subió la presentación del Sprint 3.
-  -Revisó los comentarios y la Guía del código hecha por la IA.
+  - Reescribió la retrospectiva del Sprint 2 y completó el acta del Sprint 3 con sus acciones de mejora (30/10). Es la tarea que le asignó la planificación del Sprint 3.
+  - Esa planificación también le asigna el issue #75 (HU-54, nombres ofensivos); el código entró en el PR #84.
+  - Subió la presentación del Sprint 3.
+  - Revisó los comentarios y la Guía del código hecha por la IA.
 - **Sprint 4:**
-  -Presentación del Sprint 4 (`presentacion4.pptx`, 15/11 y 17/11, y `presentacion4-final.pptx`, 17/11).
-  -Completó el acta del Sprint 4 con las historias propuestas (17/11).
-  -Cambió el estado de varias historias a «Por hacer».
+  - Presentación del Sprint 4 (`presentacion4.pptx`, 15/11 y 17/11, y `presentacion4-final.pptx`, 17/11).
+  - Completó el acta del Sprint 4 con las historias propuestas (17/11).
+  - Cambió el estado de varias historias a «Por hacer».
 - **Sprint 5:**
   - Escribió una nueva HU-93, «Publicidad de Better» (20/11).
   - Presentación del Sprint 5 (`presentacion5.pptx`, 30/11).
   - Revisión del acta del Sprint 5.
   - RTF al Planificador de Estudios (grupo 6).
 
-**Datos:** 0 PR abiertos. 14 commits en `main`, subidos desde la web de GitHub. Fusionó 2 PR de otros miembros.
+**Datos:** 0 PR abiertos. 13 commits en `main`, subidos desde la web de GitHub. Fusionó 2 PR de otros miembros.
 
 *Pendiente: que Jaime Martín lo revise y lo complete.*
 
