@@ -8,10 +8,14 @@ Cada revisión va en la carpeta del grupo con el que se hizo (`GoodReads`, `Plan
 
 | Fecha | Qué se revisó | Quién revisó | Dictamen | Documentos |
 |---|---|---|---|---|
-| 27/11/2026 | Documentación de requisitos, gestión de riesgos y proceso de trabajo (`main`, commit `c21b72d`) | Grupo Taller | Aceptado con cambios (21/27) | [Acta](Taller/2026-11-27-acta-rtf.pdf) · [Informe completo](Taller/Informe%20Completo.pdf) · [Seguimiento de los compromisos](Taller/2026-11-27-seguimiento.md) |
+| 27/11/2026 | Documentación de requisitos, gestión de riesgos y proceso de trabajo (`main`, commit `c21b72d`) | Grupo Taller (Con Carlos Jurado como representante del grupo) | Aceptado con cambios (21/27) | [Acta](Taller/2026-11-27-acta-rtf.pdf) · [Informe completo](Taller/Informe%20Completo.pdf) · [Seguimiento de los compromisos](Taller/2026-11-27-seguimiento.md) |
 | 28/11/2026 | Revisión técnica interna: requisitos, proceso, historial de Git, configuración y código (`main`, commit `7ef7f34`) | Jing Li (del equipo) | Aceptado con modificaciones (15 defectos: 3 altos) | [Seguimiento de los defectos](Taller/2026-11-28-seguimiento-revision-interna.md) |
-| 28/11/2026 | Historias de usuario y gestión de riesgos (estado del 27/11) | Grupo GoodReads (grupo 3 de la asignatura) | Sin dictamen en el informe; se propone aceptar con modificaciones | [Informe](GoodReads/Revisi%C3%B3n%20grupo%203%20%285%29.pdf) · [Acta y seguimiento](GoodReads/2026-11-28-acta-rtf-goodreads.md) |
+| 28/11/2026 | Historias de usuario y gestión de riesgos (estado del 27/11) | Grupo GoodReads (Con Carlos Jurado como representante del grupo) | Sin dictamen en el informe ya que estamos a espera de que se acepte la acta que elaboramos; se propone aceptar con modificaciones | [Informe](GoodReads/Revisi%C3%B3n%20grupo%203%20%285%29.pdf) · [Acta y seguimiento](GoodReads/2026-11-28-acta-rtf-goodreads.md). *  |
 
+*Se incluye tanto el informe preliminar que llevó el grupo a la reunión, como el que redactaron después de la reunión incluyendo las sugerencias que señaló nuestro grupo durante la misma.
+  
+ **Nota** El acta del grupo del taller sigue el formato que utiliza ese grupo para hacer las actas y no el señalado más abajo, por mutuo acuerdo.
+ 
 ## RTF que hemos hecho a otros equipos
 
 | Fecha | Proyecto revisado | Revisores | Dictamen | Documentos |
