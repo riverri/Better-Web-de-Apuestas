@@ -2,6 +2,10 @@
 
 Puntos de historia de cada sprint, sacados de las [actas de los sprints](sprints/). Las gráficas se generan con `python3 docs/scrum/graficas/generar.py`.
 
+## Prólogo (Sprint 0):
+En lo que podríamos considerar Sprint 0, en la primera presentación (pitch de la idea de proyecto de web de apuestas al Product Owner), realizamos una estimación de los Sprints a partir de la idea inicial que tuvimos del proyecto. Dividimos todo en secciones, que eran las partes que iba a tener nuestra aplicación, en base a lo que habíamos ideado y la estructura que queríamos que tuviera. Organizamos lo que dijimos que iban a ser más o menos las historias de usuario y las repartimos en bloques.
+Sin embargo, al buscar tener el MVP lo antes posible, se descuadraron estas estimaciones y vimos que lo que habíamos hecho carecía de sentido. Por lo tanto, la presentación inicial "Sprint 0", quedó obsoleta y hubo que reorganizarse para tratar de realizar el Scrum.
+
 ## Velocidad por sprint
 
 | Sprint | Fechas | Puntos completados | Qué se hizo |
@@ -82,11 +86,9 @@ Estaban en el objetivo del Sprint 5 («terminar con las HU de las ampliaciones a
 
 ## Reflexión sobre las estimaciones
 
-> *Texto redactado por la IA (Claude) a partir de las actas, los commits y la teoría (tema 9); el equipo puede personalizarlo.*
-
 ### Cómo empezamos
 
-En el Sprint 1 no estimamos de verdad. Pusimos puntos de historia (Fibonacci) a cada iteración, pero las doce iteraciones las hizo la misma persona con IA en dos días (1 y 2 de octubre): 214 puntos y 44 historias. Esos puntos no medían el esfuerzo del equipo, solo lo que la IA sacaba en una tarde, y la velocidad que salió no servía para planificar nada (ver [arriba](#velocidad-por-sprint)). Además, el resto del equipo no supo hasta el 6/10, más o menos, todo lo que ya estaba hecho. La retrospectiva del [Sprint 1](sprints/sprint-1.md) dice que la planificación «se quedó corta», cuando lo que pasó de verdad es que no estimamos.
+En el "Sprint 0" no estimamos de verdad. Toda la planificación quedó obsoleta. Pusimos puntos de historia (Fibonacci) a cada iteración, pero las doce iteraciones las hizo la misma persona con IA en dos días en el Sprint 1 (1 y 2 de octubre): 214 puntos y 44 historias. Esos puntos no medían el esfuerzo del equipo, solo lo que la IA sacaba en una tarde, y la velocidad que salió no servía para planificar nada (ver [arriba](#velocidad-por-sprint)). Además, el resto del equipo no supo hasta el 6/10, más o menos, todo lo que ya estaba hecho. La retrospectiva del [Sprint 1](sprints/sprint-1.md) dice que la planificación «se quedó corta», cuando lo que pasó de verdad es que no estimamos.
 
 ### El punto de inflexión
 
