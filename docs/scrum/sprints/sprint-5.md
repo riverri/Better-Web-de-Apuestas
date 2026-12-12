@@ -52,7 +52,7 @@ Las horas estimadas son las «horas con IA» de cada historia en [historias-de-u
 ## Sprint Review (28/11)
 - **Historias completadas:** En este Sprint se realizaron 24 HU (79 puntos), que son más que las 16 HU planificadas porque se adelantaron 8 del Sprint 6 (HU-105 a HU-107, HU-111 a HU-113, HU-115 y HU-116). Además entraron en `main` 13 HU que se programaron en ramas en sprints anteriores y cuentan en ellos: 8 del Sprint 3 (HU-55 a HU-62) y 5 del Sprint 4 (HU-74, HU-75 y HU-81 a HU-83). Antes se contaban 30; HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas
 - **Historias no completadas (vuelven al Product Backlog):** Ninguna se han realizado todas las HU propuestas para el proyecto
-- **Horas reales frente a estimadas:**
+- **Horas reales frente a estimadas:** no se pueden comparar. Las 16 historias planificadas sumaban 47,1 h estimadas (ver el Sprint Backlog), pero las horas reales no se apuntaron durante el sprint.
 
 Como ya ha sido mencionado en el Sprint Planning el equipo contaba con un Sprint más para terminar el proyecto, por ello cuando fuimos notificados de que este sería el último Sprint se decidió desarrollar todas las HU que estaban planificadas para estos dos últimos Sprints (Sabemos que en SCRUM se planifica Sprint a Sprint, pero como eran los dos últimos, todo lo que no se había planificado para este Sprint se había dejado para el siguiente o descartado ) para dejar terminado y cerrado el proyecto y para dar la oportunidad de participar a aquellos miembros que habían realizado menos tareas durante los Sprints precedentes. Por todo ello, somos conscientes de que este Sprint conllevó una carga de trabajo descompensada con los realizados con anterioridad.
 
