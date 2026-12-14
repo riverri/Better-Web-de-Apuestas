@@ -472,8 +472,8 @@ Las líneas incluyen documentación y los PR que deshacen otros (por ejemplo #11
 |Historias de los Sprints 4 y 5|16/11 a 22/11|#106, #113, #120, #125, #131 a #133, #140|Riesgo, quiniela, seguimiento, supercuota, logros, retos, accesibilidad, baccarat, fantasy…|
 |**Nueve rondas de depuración**|19/11 a 23/11|#123, #124, #126, #160, #161, #168, #169|Cada ronda revisa la web con un enfoque distinto (ver 5.3). Desde la cuarta, la [revisión de fallos](../wiki/Revisión-de-fallos.md) cuenta 15, 14, 12 y 12 fallos corregidos, cada uno con su prueba|
 |Calidad, seguridad y operación|19/11 a 21/11|#121, #142, #150 a #159|Cobertura con JaCoCo, pruebas de mutación, SpotBugs, cabeceras CSP, límite de envíos, `/actuator/health`|
-|Optimización|22/11 y 23/11|#165 (Codex), #168, #169|Paginación, consultas en SQL y cachés. La portada pasó de 1 s a 42 ms y la fantasy de 3,8 s a 159 ms ([sprint-5.md](../scrum/sprints/sprint-5.md))|
-|Cash-out y bloqueos de liga; registro auxiliar|20/11 y 23/11|#128, #170 (Codex)|HU-102 a HU-107 entraron sin estimar; se estimaron después en #178, también con Codex. El registro auxiliar es el defecto B-01 (alto) de la revisión interna|
+|Optimización|22/11 y 23/11|#165, #168, #169|Paginación, consultas en SQL y cachés. La portada pasó de 1 s a 42 ms y la fantasy de 3,8 s a 159 ms ([sprint-5.md](../scrum/sprints/sprint-5.md))|
+|Cash-out y bloqueos de liga; registro auxiliar|20/11 y 23/11|#128, #170|HU-102 a HU-107 entraron sin estimar; se estimaron después en #178, también con Codex. El registro auxiliar es el defecto B-01 (alto) de la revisión interna|
 
 Lo poco que no lleva marca de IA es documentación (los diagramas UML de #199 y los informes de RTF de #176, #201 y #202) y dos funcionalidades del correo (#166 y #167). Además de la documentación relacionada con SCRUM generada por el equipo (planificación, review y retrospectiva) en todo caso ha sido revisada/formateada por IA pero en ningún caso ha sido generada por ningún tipo de LLM.
 
@@ -630,11 +630,11 @@ Dependabot es un bot: abrió 12 PR para actualizar dependencias y no cuenta para
 
 |Miembro|Rol|Principales aportaciones|PR|Commits|
 |-|-|-|-|-|
-|Carlos Martín-Salas|Equipo de Desarrollo|Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe|8|73|
-|Jaime Martín|Equipo de Desarrollo|Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios|0|13|
-|David Ortega|Equipo de Desarrollo|Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del cash-out; grafo del equipo; RTF del Planificador|21|47|
-|Jing Li|Equipo de Desarrollo|MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna|90|151|
-|Carlos Jurado|Scrum Master y Equipo de Desarrollo|Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF|3|58|
+|Carlos Martín-Salas|Equipo de Desarrollo|Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe|10|113|
+|Jaime Martín|Equipo de Desarrollo|Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios|0|57|
+|David Ortega|Equipo de Desarrollo|Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del cash-out; grafo del equipo; RTF del Planificador|21|54|
+|Jing Li|Equipo de Desarrollo|MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna|90|172|
+|Carlos Jurado|Scrum Master y Equipo de Desarrollo|Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF|3|106|
 
 *PR:* abiertos por la cuenta. *Commits:* commits en `main` que no son de fusión (en total hay 354; 12 son de Dependabot).
 
@@ -666,11 +666,20 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 
 **Rol:** Equipo de Desarrollo.
 
-* **Sprints 1 y 2:** no hay commits ni PR suyos en el repositorio.
-* **Sprint 3:** escribió `docs/ResumenCodigo.md` (27/10), el esquema de la carpeta `src`, y `docs/RevisionCódigo1.md` (30/10), con la lógica de los paquetes de cuotas y equipos. Son las dos tareas que le asignó la planificación del Sprint 3.
-* **Sprint 4:** escribió `docs/RevisionTests.md` (15/11), un informe de la revisión de las pruebas.
+* **Sprints 1 y 2:** no hay commits ni PR suyos en el repositorio. Participo en las reuniones del equipo y en la a priori resolución del problema generado por la IA generativa en el primer sprint, ayudo a rediseñar el proyecto tras la impresionante labor de la IA en el proyecto y lanzo nuevas ideas para ampliar el alcance del proyecto.
+* **Sprint 3:** 
+
+  * Revisó la estructura de commits generada por la IA (Futuro problema) y estructuró y trato de comprender el código generado en el primer y segundo sprint.
+  * Escribió `docs/ResumenCodigo.md` (27/10), el esquema de la carpeta `src`, y `docs/RevisionCódigo1.md` (30/10), con la lógica de los paquetes de cuotas y equipos. Son las dos tareas que le asignó la planificación del Sprint 3.
+* **Sprint 4:** 
+
+  * Preguntó y revisó como se implemento el código y si se siguió algún modelo parecido a la programación guiada por las pruebas y si habían sido conscientes del método de codificación usado.
+  * Revisó test principalmente de código del sprint 1 pero también del sprint 3, revisó mínimamente 2 tests de cada tipo en cada paquete. 
+  * Escribió `docs/RevisionTests.md` (15/11), un informe de la revisión de las pruebas.
 * **Sprint 5:**
 
+  * Creo e implemento nuevas funcionalidades para aportar mayor calidad al proyecto.
+  * Optimizo gran parte de los tiempos de carga de la página para aumentar el rendimiento y no lo hizo notar en las HU.
   * PR #127 (19–20/11): entorno local para pasar las pruebas.
   * PR #128 (20/11): cash-out de las combinadas y bloqueos en las ligas. En el mismo PR escribió las historias HU-102 a HU-107.
   * Commits directos en `main` el 20/11: clasificación pública y privada de las ligas (HU-111 a HU-113) y unas veinte optimizaciones de consultas (cuotas en lote, recuentos, índices, filtros en la base de datos).
@@ -681,11 +690,9 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   * PR #170 y commits del 23/11: registro auxiliar sin verificación y comprobación del servidor de correo (SMTP) en el *health check*.
   * RTF a Renfe (26/11), con Carlos Jurado. Subió el informe `RTF - Renfe.md` en el PR #178.
   * PR #178 (29–30/11): junta las historias HU-101 a HU-115 y añade la estimación de HU-102 a HU-114.
-* **Cierre:** el 04/12 fusionó cuatro PR de David Ortega (#179, #185, #199 y #200).
+  * **Cierre:** el 04/12 fusionó cuatro PR de David Ortega (#179, #185, #199 y #200).
 
-**Datos:** 8 PR abiertos (los 8 fusionados). 73 commits en `main` (62 como «Carlos Martin-Salas», 4 como «Carlos Martín-Salas Larena» y 7 como «Charlie2S»). Fusionó 4 PR de otros miembros.
-
-*Pendiente: que Carlos Martín-Salas lo revise y lo complete.*
+**Datos:** 10 PR abiertos (los 8 fusionados). 113 commits en `main` (62 como «Carlos Martin-Salas», 4 como «Carlos Martín-Salas Larena» y 46 como «Charlie2S»). Fusionó 4 PR de otros miembros.
 
 ### 6.2 Jaime Martín
 
