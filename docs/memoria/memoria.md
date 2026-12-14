@@ -1,6 +1,6 @@
 # Memoria del proyecto Better
 
-> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Las cifras de historias son las de `main` desde el PR #206 (108 historias y 272 criterios). Las de pruebas y cobertura se midieron en `main` antes de ese PR, que añadió 11 pruebas. Falta añadir los ultimos PR e issues.
+> **Borrador para el equipo** (07/12/2026). Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Lo que solo sabe el equipo está marcado como *A completar por el equipo*: horas reales, ejemplos de prompts, cómo se prepararon las RTF y la revisión de su apartado por cada miembro. Recuento del 14/12/2026 en `main` (`e739754`): [108 historias, 272 criterios y 794 pruebas JUnit en 127 clases](../requisitos/totales.md). El apartado 4.6 indica la fecha de cada ejecución y medición de cobertura. Falta añadir los últimos PR e issues.
 
 ## Introducción
 
@@ -280,46 +280,45 @@ Este apartado explica **cómo y para qué** usamos las pruebas, no solo qué her
 
 ### 4.1. Idea general
 
-Seguimos tres reglas sencillas durante todo el proyecto:
+Estos son los tres objetivos de nuestra estrategia de pruebas:
 
-1. **Cada criterio de aceptación tiene al menos una prueba automática.** Es parte de la Definition of Done (`docs/scrum/proceso.md`): una historia no está terminada hasta que sus criterios están en la matriz de trazabilidad (`docs/requisitos/trazabilidad.md`), cada uno con su prueba.
+1. **Comprobar cada criterio de aceptación.** Nuestra [Definition of Done](../scrum/proceso.md) exige registrar cada criterio con su prueba. El apartado 4.2 distingue los criterios automatizados, los manuales y los que aún no se cumplen.
 2. **Cada fallo arreglado deja una prueba de regresión.** La prueba reproduce el fallo. Desde la revisión de noviembre se comprueba además que falla con el código anterior y pasa con el arreglo. Así el fallo no puede volver sin que nos enteremos.
 3. **Nada entra en `main` con la CI en rojo.** Cada pull request pasa las mismas comprobaciones (apartado 4.5).
 
 **Sobre TDD.** Las tres reglas de Robert C. Martin y el ciclo rojo → verde → refactorizar piden escribir la prueba *antes* que el código. No tenemos pruebas de que lo hiciéramos así: en el historial de git, la prueba y el código que la hace pasar entran en el mismo commit en los casos que revisamos (por ejemplo, `7720758` de la novena depuración, en #169, trae juntos el arreglo de `PrediccionService` y `AnularPrediccionDineroTest`). Por eso **no llamamos TDD a nuestro proceso**. Nuestras pruebas son:
 
-- **pruebas de aceptación**, escritas a la vez que la historia o justo después, una o más por criterio;
+- **pruebas de aceptación**, escritas a la vez que la historia o justo después (véase 4.2),
 - **pruebas de regresión**, escritas al arreglar cada fallo. Aquí sí hay un paso «rojo»: en las revisiones de noviembre se comprobó que las pruebas nuevas fallan con el código anterior (lo dice cada sección de `docs/wiki/Revisión-de-fallos.md`). Pero el código original ya existía, así que tampoco es TDD en sentido estricto.
 
-### 4.2. Pruebas de aceptación: una o más por criterio
+### 4.2. Pruebas de aceptación por criterio
 
-La matriz `docs/requisitos/trazabilidad.md` enlaza cada criterio (**CA-xx.y**) con la clase y el método que lo comprueban. Ejemplo: CA-03.2 («la suma de 1/cuota es siempre mayor que 1») → `CalculadoraCuotasTest.laCasaSiempreTieneMargen` y `.conVolumenLaCasaSigueTeniendoMargen`.
+La [matriz de trazabilidad](../requisitos/trazabilidad.md) recoge el estado de cada criterio activo (**CA-xx.y**) y cómo se comprueba. Ejemplo: CA-03.2 («la suma de 1/cuota es siempre mayor que 1») → `CalculadoraCuotasTest.laCasaSiempreTieneMargen` y `.conVolumenLaCasaSigueTeniendoMargen`.
 
-Estado de la matriz (resumen del propio documento):
+De los **272 criterios** de las [historias de usuario](../requisitos/historias-de-usuario.md), 13 corresponden a las ocho historias descartadas por alcance (HU-15, HU-16 y HU-38 a HU-43). Los **259 restantes** se distribuyen así:
 
-| Historias | Criterios | Automática | Manual | Sin prueba |
+| Historias | Criterios | Prueba automática | Prueba manual | Sin cumplir |
 |---|---:|---:|---:|---:|
-| 46 hechas | 100 | 96 (96 %) | 4 | 0 |
-| 57 integradas | 167 | 165 (99 %) | 0 | 0 (y 2 sin hacer, de HU-107) |
+| 46 hechas | 100 | 96 | 4 | 0 |
+| 54 integradas | 159 | 157 | 0 | 2 |
+| **100 en total** | **259** | **253 (97,7 %)** | **4** | **2** |
 
-Contando las filas de la matriz:
-
-- De los 261 criterios con prueba automática, 257 citan al menos un método JUnit: **415 citas en total, 1,6 pruebas por criterio**. 100 criterios tienen dos o más pruebas.
+- De los 253 criterios automatizados, 249 citan al menos un método JUnit. Hay 482 referencias a 414 métodos distintos, ya que un método puede comprobar varios criterios. En 132 criterios se citan dos o más métodos.
 - Los otros 4 (CA-97.1, CA-97.2, CA-99.2 y CA-99.3: teclado y ampliación) se comprueban en un navegador real con `a11y/comprobar.js`.
 - Los 4 manuales dependen del navegador: la web a 390 px (CA-09.1 y CA-09.2), la ganancia potencial calculada con JavaScript (CA-29.2) y la confirmación antes de eliminar la cuenta (CA-18.1).
-- CA-107.2 y CA-107.4 no están hechos, y la matriz lo dice.
+- Los dos criterios sin cumplir pertenecen a HU-107. Falta mostrar el alcance y la duración del bloqueo (CA-107.2) y aplicar la caducidad con devolución del coste (CA-107.4).
 
 La matriz no se mantiene «de memoria». `scripts/totales.py --comprobar` se ejecuta como primer paso de la CI y falla si una prueba citada en la matriz no existe (defecto B-07 de la revisión técnica interna).
 
-### 4.3. Pruebas de regresión: una por fallo arreglado
+### 4.3. Pruebas de regresión por fallo
 
-Los fallos salieron de varias revisiones: el informe inicial (F-01 a F-14), una revisión completa del código (N-01 a N-20), la revisión final de noviembre (R y A) y las depuraciones cuarta a novena (D4 a D9). Todos están en `docs/wiki/Revisión-de-fallos.md`, con la prueba que los cubre.
+Los fallos salieron de varias revisiones: el informe inicial (F-01 a F-14), una revisión completa del código (N-01 a N-20), la revisión final de noviembre (R y A) y las depuraciones cuarta a novena (D4 a D9). La [revisión de fallos](../wiki/Revisión-de-fallos.md) registra los 102 fallos. Para 92 se documenta una prueba de regresión.
 
 | Origen | Fallos | Con prueba de regresión | Sin prueba (motivo) |
 |---|---:|---:|---|
 | Informe y revisión del código (F, N) · issues #34–#67, cerrados | 34 | 34 (según la wiki) | — |
 | Revisión final, depuraciones 4.ª a 9.ª (R, A, D4–D9) | 68 | 58 | 10 |
-| **Total** | **102** | **92** | |
+| **Total** | **102** | **92** | **10** |
 
 Los 10 sin prueba automática:
 
@@ -330,25 +329,25 @@ Los 10 sin prueba automática:
 
 Cómo se organizan:
 
-- Para los 34 primeros, la wiki dice que se añadieron 34 pruebas nuevas. Muchas están en `RevisionFallosWebTest` (23 pruebas), con un comentario `// --- F-01: …` encima de cada una; otras, en la clase de su tema (por ejemplo, F-02 en `ConcurrenciaSaldoTest`). Buscando el identificador en `src/test`, 29 de los 34 (11 F y 18 N) se citan en el código de alguna prueba.
+- Para los 34 primeros, la wiki dice que se añadieron 34 pruebas nuevas. Muchas están en `RevisionFallosWebTest` (26 pruebas), con un comentario `// --- F-01: …` encima de cada una; otras, en la clase de su tema (por ejemplo, F-02 en `ConcurrenciaSaldoTest`). Buscando el identificador en `src/test`, 32 de los 34 (13 F y 19 N) se citan en el código de alguna prueba.
 - Desde la revisión final, la tabla de la wiki da la clase y el método de cada fallo. Por ejemplo, D5-01 → `QuintaDepuracionApuestasTest.unaApuestaQuePasaALaSupercuotaAlCambiarElImporteNoSePuedeCobrarAntes`.
 - Hubo también fallos de integración y de despliegue (I-01 y D-01). Las pruebas no los cubren. I-01 se arregló en #140 y #131 y con un cambio de proceso: fusionar los PR de uno en uno esperando a la CI (retrospectiva del Sprint 5). D-01 se arregló con configuración (#103).
 
 ### 4.4. Diseño de las pruebas
 
-**Tipos de prueba** (contados en `src/test/java` el 07/12/2026):
+**Tipos de prueba** (recuento de métodos en `src/test/java` el 14/12/2026, commit `e739754`):
 
 | Tipo | Clases | Pruebas | Qué hacen |
 |---|---:|---:|---|
-| Unitarias (sin Spring) | 32 | 170 | Una clase sola, sin base de datos ni web. Ej.: `CalculadoraCuotasTest`, `LmsrTest`, `ManoBlackjackTest`, `UsuarioTest` |
-| Web con MockMvc (`@SpringBootTest` + `MockMvc`) | 73 | 549 | Arrancan la aplicación con H2 y simulan peticiones HTTP como un usuario: `get("/eventos").with(user(...))`, `post(...).with(csrf())`. Ej.: «Ana inicia sesión, apuesta 10 y su saldo baja 10» (`ApuestaWebTest`) |
-| Con Spring, sin MockMvc | 21 | 64 | Llaman a los servicios directamente: concurrencia, caché, arranque, la prueba aleatoria del dinero |
-| **Total** | **126** | **783** | |
+| Unitarias (sin Spring) | 32 | 171 | Una clase sola, sin base de datos ni web. Ej.: `CalculadoraCuotasTest`, `LmsrTest`, `ManoBlackjackTest`, `UsuarioTest` |
+| Web con MockMvc (`@SpringBootTest` + `MockMvc`) | 73 | 557 | Arrancan la aplicación con H2 y simulan peticiones HTTP como un usuario: `get("/eventos").with(user(...))`, `post(...).with(csrf())`. Ej.: «Ana inicia sesión, apuesta 10 y su saldo baja 10» (`ApuestaWebTest`) |
+| Con Spring, sin MockMvc | 22 | 66 | Llaman a los servicios directamente: concurrencia, caché, arranque, la prueba aleatoria del dinero |
+| **Total** | **127** | **794** | |
 
 Decisiones de diseño:
 
 - **Base de datos.** Las pruebas usan H2 en memoria, creada con **las mismas migraciones Flyway** que la base de datos real (`src/test/resources/config/application.properties`). En la CI, el trabajo `postgresql` pasa **las mismas pruebas contra PostgreSQL 17**. Así se comprueba que las migraciones de `db/migration/postgresql` siguen al día. Lo añadimos en el Sprint 12 (commit `7afeadc`, 02/10).
-- **Aislamiento con `@Transactional`.** 72 de las 94 clases con Spring llevan `@Transactional`: todo lo que hace la prueba se deshace al terminar, y las pruebas no dependen del orden.
+- **Aislamiento con `@Transactional`.** 72 de las 95 clases con Spring llevan `@Transactional` a nivel de clase: todo lo que hace la prueba se deshace al terminar, y las pruebas no dependen del orden.
 - **Sin `@Transactional` a propósito** en las pruebas de concurrencia (como `ConcurrenciaSaldoTest`): cada operación va en su propia transacción, como en la aplicación real. Esas clases limpian sus datos en `@AfterEach`.
 - **La hora.** La aplicación recibe un `Clock` en hora de Madrid (F-01). Las pruebas crean los partidos con horas relativas a `Hora.ahora()` (clase de ayuda en `src/test/java/.../Hora.java`), así no fallan en un servidor en UTC. Donde el tiempo importa de verdad se usa un **reloj de prueba que solo avanza cuando lo dice la prueba**: `RelojMovil` en `InvariantesDineroTest` y un `Clock` propio en `LimitePeticionesTest`.
 - **Sin Internet.** Las API externas (football-data, CoinGecko) se sustituyen por un servidor falso (`MockRestServiceServer`) en `FootballDataClienteTest` y `CoinGeckoClienteTest`. La descarga automática de precios está apagada en las pruebas.
@@ -383,22 +382,22 @@ La CI nos ayudó de verdad en el incidente I-01 (21/11): se probó en local `mai
 
 Aparte, el trabajo `vigilancia.yml` consulta cada hora `/actuator/health` en la web publicada y abre un issue si no responde.
 
-### 4.6. Cifras actuales
+### 4.6. Recuento de pruebas y resultados por fecha
 
 | Medida | Valor | Fuente |
 |---|---:|---|
-| Pruebas automáticas (JUnit) | **783 en 126 clases** | `python3 scripts/totales.py --comprobar` (07/12/2026: «Totales al día y trazabilidad correcta») y `docs/requisitos/totales.md` |
+| Pruebas JUnit en el código | **794 en 127 clases** | [Totales](../requisitos/totales.md) verificados con `python3 scripts/totales.py --comprobar` el 14/12/2026 (`e739754`) |
+| Criterios con prueba automática | **253 de 259 (97,7 %)**, 4 manuales y 2 sin cumplir | [Matriz de trazabilidad](../requisitos/trazabilidad.md) del mismo commit |
 | Resultado de `./mvnw -B verify` | 783 pruebas: 0 fallos, 0 errores, 0 omitidas. «All coverage checks have been met». BUILD SUCCESS en 4 min 54 s | ejecutado el 07/12/2026 sobre `main` (`809ac11`) |
 | Cobertura de líneas | **92,2 %** (7.529 de 8.170) | `target/site/jacoco/jacoco.csv` (07/12/2026) |
 | Cobertura de ramas | **79,3 %** (2.663 de 3.358) | ídem |
 | Cobertura de instrucciones | 92,9 % (42.077 de 45.301) | ídem |
 | Mutaciones detectadas (PIT) | 82,6 % de 603 (21/11; al empezar, 41 % de 317) | `docs/wiki/Pruebas-y-calidad.md`; no se ha vuelto a medir para esta memoria |
-| Criterios con prueba automática | 261 de 267 (4 manuales, 2 sin hacer) | `docs/requisitos/trazabilidad.md` |
 | Fallos con prueba de regresión | 92 de 102 | `docs/wiki/Revisión-de-fallos.md` |
 
-La cobertura es solo la del código de la aplicación (`src/main/java`): JaCoCo no mide las clases de prueba. Está por encima de los mínimos de la CI (90 % de líneas y 75 % de ramas). Ha bajado algo desde la cifra que da la wiki a 22/11 (93,9 % de líneas y 82,0 % de ramas). No hemos analizado la causa en detalle. Los paquetes con menos cobertura son `usuarios` (84,7 % de líneas y 67,8 % de ramas), `gestion` (86,8 % y 71,4 %), `mercados` (88,7 % y 63,8 %) y `prediccion` (89,5 % y 73,9 %).
+La ejecución de Maven y la cobertura de JaCoCo del 07/12 corresponden a las 783 pruebas anteriores al PR #206. La cobertura es solo la del código de la aplicación (`src/main/java`): JaCoCo no mide las clases de prueba. Está por encima de los mínimos de la CI (90 % de líneas y 75 % de ramas). Ha bajado algo desde la cifra que da la wiki a 22/11 (93,9 % de líneas y 82,0 % de ramas). No hemos analizado la causa en detalle. Los paquetes con menos cobertura son `usuarios` (84,7 % de líneas y 67,8 % de ramas), `gestion` (86,8 % y 71,4 %), `mercados` (88,7 % y 63,8 %) y `prediccion` (89,5 % y 73,9 %).
 
-Evolución del número de pruebas: 359 en 58 clases el 15/11 (`docs/RevisionTests.md`), 584 el 21/11 (incidente I-01) y 783 en 126 clases a 28/11, la misma cifra que hoy.
+Evolución del número de pruebas: 359 en 58 clases el 15/11 (`docs/RevisionTests.md`), 584 el 21/11 (incidente I-01), 783 en 126 clases el 28/11 y 794 en 127 clases tras las 11 pruebas añadidas en el PR #206.
 
 ### 4.7. Qué haríamos distinto
 
