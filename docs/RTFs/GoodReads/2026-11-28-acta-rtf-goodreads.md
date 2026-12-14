@@ -90,5 +90,5 @@ El informe del grupo GoodReads no incluye dictamen. A la vista de lo corregido, 
 
 | Participante | Representación | Firma |
 | --- | --- | --- |
-| | Grupo GoodReads · Revisión | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
-| | Better (Grupo 4) · Equipo revisado | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Beatriz de Arriba | Grupo GoodReads · Revisión |  Conforme |
+| Carlos Jurado | Better (Grupo 4) · Equipo revisado | Conforme |
