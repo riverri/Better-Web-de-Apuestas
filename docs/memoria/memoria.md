@@ -692,7 +692,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   * PR #178 (29–30/11): junta las historias HU-101 a HU-115 y añade la estimación de HU-102 a HU-114.
   * **Cierre:** el 04/12 fusionó cuatro PR de David Ortega (#179, #185, #199 y #200).
 
-**Datos:** 10 PR abiertos (los 8 fusionados). 113 commits en `main` (62 como «Carlos Martin-Salas», 4 como «Carlos Martín-Salas Larena» y 46 como «Charlie2S»). Fusionó 4 PR de otros miembros.
+**Datos:** 10 PR abiertos (los 8 fusionados). 113 commits en `main` (62 como «Carlos Martin-Salas», 4 como «Carlos Martín-Salas Larena» y 46 como «Charlie2S»). Fusionó 5 PR de otros miembros.
 
 ### 6.2 Jaime Martín
 
