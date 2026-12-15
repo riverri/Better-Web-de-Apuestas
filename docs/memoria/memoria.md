@@ -297,9 +297,9 @@ Este apartado explica **cómo y para qué** usamos las pruebas, no solo qué her
 
 ### 4.1. Idea general
 
-Seguimos tres reglas sencillas durante todo el proyecto:
+Estos son los tres objetivos de nuestra estrategia de pruebas:
 
-1. **Cada criterio de aceptación tiene al menos una prueba automática.** Es parte de la Definition of Done (`docs/scrum/proceso.md`): una historia no está terminada hasta que sus criterios están en la matriz de trazabilidad (`docs/requisitos/trazabilidad.md`), cada uno con su prueba.
+1. **Comprobar cada criterio de aceptación.** Nuestra [Definition of Done](../scrum/proceso.md) exige registrar cada criterio con su prueba. El apartado 4.2 distingue los criterios automatizados, los manuales y los que aún no se cumplen.
 2. **Cada fallo arreglado deja una prueba de regresión.** La prueba reproduce el fallo. Desde la revisión de noviembre se comprueba además que falla con el código anterior y pasa con el arreglo. Así el fallo no puede volver sin que nos enteremos.
 3. **Nada entra en `main` con la CI en rojo.** Cada pull request pasa las mismas comprobaciones (apartado 4.5).
 
@@ -308,11 +308,11 @@ Seguimos tres reglas sencillas durante todo el proyecto:
 * **pruebas de aceptación**, escritas a la vez que la historia o justo después, una o más por criterio;
 * **pruebas de regresión**, escritas al arreglar cada fallo. Aquí sí hay un paso «rojo»: en las revisiones de noviembre se comprobó que las pruebas nuevas fallan con el código anterior (lo dice cada sección de `docs/wiki/Revisión-de-fallos.md`). Pero el código original ya existía, así que tampoco es TDD en sentido estricto.
 
-### 4.2. Pruebas de aceptación: una o más por criterio
+### 4.2. Pruebas de aceptación por criterio
 
-La matriz `docs/requisitos/trazabilidad.md` enlaza cada criterio (**CA-xx.y**) con la clase y el método que lo comprueban. Ejemplo: CA-03.2 («la suma de 1/cuota es siempre mayor que 1») → `CalculadoraCuotasTest.laCasaSiempreTieneMargen` y `.conVolumenLaCasaSigueTeniendoMargen`.
+La [matriz de trazabilidad](../requisitos/trazabilidad.md) recoge el estado de cada criterio activo (**CA-xx.y**) y cómo se comprueba. Ejemplo: CA-03.2 («la suma de 1/cuota es siempre mayor que 1») → `CalculadoraCuotasTest.laCasaSiempreTieneMargen` y `.conVolumenLaCasaSigueTeniendoMargen`.
 
-Estado de la matriz (resumen del propio documento):
+De los **272 criterios** de las [historias de usuario](../requisitos/historias-de-usuario.md), 13 corresponden a las ocho historias descartadas por alcance (HU-15, HU-16 y HU-38 a HU-43). Los **259 restantes** se distribuyen así:
 
 |Historias|Criterios|Automática|Manual|Sin prueba|
 |-|-:|-:|-:|-:|
@@ -328,9 +328,9 @@ Contando las filas de la matriz:
 
 La matriz no se mantiene «de memoria». `scripts/totales.py --comprobar` se ejecuta como primer paso de la CI y falla si una prueba citada en la matriz no existe (defecto B-07 de la revisión técnica interna).
 
-### 4.3. Pruebas de regresión: una por fallo arreglado
+### 4.3. Pruebas de regresión por fallo
 
-Los fallos salieron de varias revisiones: el informe inicial (F-01 a F-14), una revisión completa del código (N-01 a N-20), la revisión final de noviembre (R y A) y las depuraciones cuarta a novena (D4 a D9). Todos están en `docs/wiki/Revisión-de-fallos.md`, con la prueba que los cubre.
+Los fallos salieron de varias revisiones: el informe inicial (F-01 a F-14), una revisión completa del código (N-01 a N-20), la revisión final de noviembre (R y A) y las depuraciones cuarta a novena (D4 a D9). La [revisión de fallos](../wiki/Revisión-de-fallos.md) registra los 102 fallos. Para 92 se documenta una prueba de regresión.
 
 |Origen|Fallos|Con prueba de regresión|Sin prueba (motivo)|
 |-|-:|-:|-|
@@ -353,7 +353,7 @@ Cómo se organizan:
 
 ### 4.4. Diseño de las pruebas
 
-**Tipos de prueba** (contados en `src/test/java` el 07/12/2026):
+**Tipos de prueba** (recuento de métodos en `src/test/java` el 14/12/2026, commit `e739754`):
 
 |Tipo|Clases|Pruebas|Qué hacen|
 |-|-:|-:|-|
@@ -400,7 +400,7 @@ La CI nos ayudó de verdad en el incidente I-01 (21/11): se probó en local `mai
 
 Aparte, el trabajo `vigilancia.yml` consulta cada hora `/actuator/health` en la web publicada y abre un issue si no responde.
 
-### 4.6. Cifras actuales
+### 4.6. Recuento de pruebas y resultados por fecha
 
 |Medida|Valor|Fuente|
 |-|-:|-|
@@ -413,9 +413,9 @@ Aparte, el trabajo `vigilancia.yml` consulta cada hora `/actuator/health` en la 
 |Criterios con prueba automática|261 de 267 (4 manuales, 2 sin hacer)|`docs/requisitos/trazabilidad.md`|
 |Fallos con prueba de regresión|92 de 102|`docs/wiki/Revisión-de-fallos.md`|
 
-La cobertura es solo la del código de la aplicación (`src/main/java`): JaCoCo no mide las clases de prueba. Está por encima de los mínimos de la CI (90 % de líneas y 75 % de ramas). Ha bajado algo desde la cifra que da la wiki a 22/11 (93,9 % de líneas y 82,0 % de ramas). No hemos analizado la causa en detalle. Los paquetes con menos cobertura son `usuarios` (84,7 % de líneas y 67,8 % de ramas), `gestion` (86,8 % y 71,4 %), `mercados` (88,7 % y 63,8 %) y `prediccion` (89,5 % y 73,9 %).
+La ejecución de Maven y la cobertura de JaCoCo del 07/12 corresponden a las 783 pruebas anteriores al PR #206. La cobertura es solo la del código de la aplicación (`src/main/java`): JaCoCo no mide las clases de prueba. Está por encima de los mínimos de la CI (90 % de líneas y 75 % de ramas). Ha bajado algo desde la cifra que da la wiki a 22/11 (93,9 % de líneas y 82,0 % de ramas). No hemos analizado la causa en detalle. Los paquetes con menos cobertura son `usuarios` (84,7 % de líneas y 67,8 % de ramas), `gestion` (86,8 % y 71,4 %), `mercados` (88,7 % y 63,8 %) y `prediccion` (89,5 % y 73,9 %).
 
-Evolución del número de pruebas: 359 en 58 clases el 15/11 (`docs/RevisionTests.md`), 584 el 21/11 (incidente I-01) y 783 en 126 clases a 28/11, la misma cifra que hoy.
+Evolución del número de pruebas: 359 en 58 clases el 15/11 (`docs/RevisionTests.md`), 584 el 21/11 (incidente I-01), 783 en 126 clases el 28/11 y 794 en 127 clases tras las 11 pruebas añadidas en el PR #206.
 
 ### 4.7. Qué haríamos distinto
 
