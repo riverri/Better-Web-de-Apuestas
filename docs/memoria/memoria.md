@@ -600,15 +600,15 @@ Dependabot es un bot: abrió 12 PR para actualizar dependencias y no cuenta para
 
 **Resumen**
 
-| Miembro | Rol | Principales aportaciones | PR | Commits |
-|---|---|---|---|---|
-| Carlos Martín-Salas | Equipo de Desarrollo | Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe | 10 | 79 |
-| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios | 3 | 16 |
-| David Ortega | Equipo de Desarrollo | Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del cash-out; grafo del equipo; RTF del Planificador | 26 | 56 |
-| Jing Li | Equipo de Desarrollo | MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna | 95 | 171 |
-| Carlos Jurado | Scrum Master y Equipo de Desarrollo | Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF | 8 | 65 |
+| Miembro | Rol | Principales aportaciones | PR | Commits | Con coautoría |
+|---|---|---|---|---|---|
+| Carlos Martín-Salas | Equipo de Desarrollo | Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe | 10 | 79 | 121 |
+| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios | 3 | 16 | 59 |
+| David Ortega | Equipo de Desarrollo | Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del cash-out; grafo del equipo; RTF del Planificador | 26 | 56 | 56 |
+| Jing Li | Equipo de Desarrollo | MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna | 95 | 171 | 172 |
+| Carlos Jurado | Scrum Master y Equipo de Desarrollo | Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF | 8 | 65 | 108 |
 
-*PR:* abiertos por la cuenta. *Commits:* commits en `main` que no son de fusión, contados por nombre de autor con `git log --no-merges` el 15/12 (en total hay 400; 12 son de Dependabot y 1 de Claude).
+*PR:* abiertos por la cuenta. *Commits:* commits en `main` que no son de fusión, contados por nombre de autor con `git log --no-merges` el 15/12 (en total hay 400; 12 son de Dependabot y 1 de Claude). *Con coautoría:* los anteriores más los commits de otro autor que llevan a la persona en una línea `Co-authored-by`; es, con pocos commits de diferencia, la cifra que enseña GitHub en *Insights → Contributors*. Hay unos 40 commits de documentación subidos por Jing Li entre el 21/11 y el 07/12 con Carlos Martín-Salas, Carlos Jurado y Jaime Martín como coautores, y por eso sus dos cifras son tan distintas.
 
 **Autoría de las historias.** Quién programó cada historia, según el autor del PR o de los commits con los que entró en `main`. Quien escribió la ficha puede ser otra persona. No hay horas por historia, porque no se apuntaron y Git solo dice cuándo se subió cada cosa.
 
@@ -661,7 +661,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   - PR #178 (29–30/11): junta las historias HU-101 a HU-115 y añade la estimación de HU-102 a HU-114.
 - **Cierre:** el 04/12 fusionó cuatro PR de David Ortega (#179, #185, #199 y #200).
 
-**Datos a 15/12:** 10 PR abiertos (9 fusionados). 79 commits en `main` (68 como «Carlos Martin-Salas», 4 como «Carlos Martín-Salas Larena» y 7 como «Charlie2S»). Fusionó 5 PR de otros miembros.
+**Datos a 15/12:** 10 PR abiertos (9 fusionados). 79 commits en `main` (68 como «Carlos Martin-Salas», 4 como «Carlos Martín-Salas Larena» y 7 como «Charlie2S»). Es coautor de otros 42, así que GitHub le cuenta 121. Fusionó 5 PR de otros miembros.
 
 ### 6.2 Jaime Martín
 
