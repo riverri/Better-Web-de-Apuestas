@@ -602,13 +602,13 @@ Dependabot es un bot: abrió 12 PR para actualizar dependencias y no cuenta para
 
 | Miembro | Rol | Principales aportaciones | PR | Commits |
 |---|---|---|---|---|
-| Carlos Martín-Salas | Equipo de Desarrollo | Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe | 10 | 79 |
-| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios | 3 | 16 |
-| David Ortega | Equipo de Desarrollo | Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del cash-out; grafo del equipo; RTF del Planificador | 26 | 56 |
-| Jing Li | Equipo de Desarrollo | MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna | 95 | 171 |
-| Carlos Jurado | Scrum Master y Equipo de Desarrollo | Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF | 8 | 65 |
+| Carlos Martín-Salas | Equipo de Desarrollo | Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe | 10 | 119 |
+| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios | 3 | 57 |
+| David Ortega | Equipo de Desarrollo | Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del cash-out; grafo del equipo; RTF del Planificador | 26 | 55 |
+| Jing Li | Equipo de Desarrollo | MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna | 95 | 172 |
+| Carlos Jurado | Scrum Master y Equipo de Desarrollo | Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF | 8 | 106 |
 
-*PR:* abiertos por la cuenta. *Commits:* commits en `main` que no son de fusión, contados por nombre de autor con `git log --no-merges` el 15/12 (en total hay 400; 12 son de Dependabot y 1 de Claude).
+*PR:* abiertos por la cuenta. *Commits:* los que da GitHub a cada cuenta en *Insights → Contributors* el 15/12, sin contar los de fusión.
 
 **Autoría de las historias.** Quién programó cada historia, según el autor del PR o de los commits con los que entró en `main`. Quien escribió la ficha puede ser otra persona. No hay horas por historia, porque no se apuntaron y Git solo dice cuándo se subió cada cosa.
 
@@ -661,7 +661,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   - PR #178 (29–30/11): junta las historias HU-101 a HU-115 y añade la estimación de HU-102 a HU-114.
 - **Cierre:** el 04/12 fusionó cuatro PR de David Ortega (#179, #185, #199 y #200).
 
-**Datos a 15/12:** 10 PR abiertos (9 fusionados). 79 commits en `main` (68 como «Carlos Martin-Salas», 4 como «Carlos Martín-Salas Larena» y 7 como «Charlie2S»). Fusionó 5 PR de otros miembros.
+**Datos a 15/12:** 10 PR abiertos (9 fusionados). 119 commits en `main` según GitHub (firma como «Carlos Martin-Salas», «Carlos Martín-Salas Larena» y «Charlie2S»). Fusionó 5 PR de otros miembros.
 
 ### 6.2 Jaime Martín
 
@@ -687,7 +687,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   - Revisión del acta del Sprint 5.
   - RTF al Planificador de Estudios (grupo 6).
 
-**Datos a 15/12:** 3 PR abiertos (los 3 fusionados). 16 commits en `main`, subidos desde la web de GitHub. Fusionó 2 PR de otros miembros.
+**Datos a 15/12:** 3 PR abiertos (los 3 fusionados). 57 commits en `main` según GitHub. Fusionó 2 PR de otros miembros.
 
 *Pendiente: que Jaime Martín lo revise y lo complete.*
 
@@ -725,7 +725,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 - **Nada llegaba a GitHub sin su permiso.** La IA trabajaba solo en ramas locales. Cada push, cada PR, cada fusión y cada borrado de ramas necesitaba una autorización explícita suya en el chat, y también paraba subidas cuando no lo veía claro.
 - **Revisaba el resultado antes de aprobarlo:** los cambios, las pruebas ejecutadas en local y la CI.
 
-**Datos a 15/12:** 26 PR abiertos (21 fusionados; los #86 a #90 entraron a través del #99). 56 commits en `main` (50 como «David», 5 como «davidortega75» y 1 como «David Ortega»). Fusionó 16 PR de otros miembros y de Dependabot (12 de Dependabot).
+**Datos a 15/12:** 26 PR abiertos (21 fusionados; los #86 a #90 entraron a través del #99). 55 commits en `main` según GitHub (firma como «David», «davidortega75» y «David Ortega»). Fusionó 16 PR de otros miembros y de Dependabot (12 de Dependabot).
 
 ### 6.4 Jing Li
 
@@ -760,7 +760,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   - Compromisos de la RTF del 27/11 y defectos de la revisión interna (PR #171 a #175 y #177).
 - **Cierre (07/12–08/12):** PR #203 y #204 (historias duplicadas, riesgos, acta de GoodReads y guía del 4/12). Se fusionaron sin revisión y se revirtieron en el #205. El #206 los volvió a aplicar con los cambios que pidió el Scrum Master, y el #207 añadió esta memoria. Los dos los revisó y fusionó David Ortega el 08/12, ya con `main` protegida.
 
-**Datos a 15/12:** 95 PR abiertos (92 fusionados). 171 commits en `main`. Fusionó 2 PR de otros miembros (#176 y #201).
+**Datos a 15/12:** 95 PR abiertos (92 fusionados). 172 commits en `main` según GitHub. Fusionó 2 PR de otros miembros (#176 y #201).
 
 *Pendiente: que Jing Li lo revise y lo complete.*
 
@@ -800,5 +800,5 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
   - 07/12: carpetas de `docs/RTFs/` por grupo, informe completo del grupo Taller (PR #202) y acta del Sprint 5.
   - Además se le atribuyen las revisiones de la documentación durante todos los Sprints y en el Sprint final.
 
-**Datos a 15/12:** 8 PR abiertos (los 8 fusionados). 65 commits en `main`. Fusionó 6 PR de otros miembros.
+**Datos a 15/12:** 8 PR abiertos (los 8 fusionados). 106 commits en `main` según GitHub. Fusionó 6 PR de otros miembros.
 
