@@ -36,3 +36,6 @@ datos/
 # Túnel para compartir (compartir.bat / compartir.sh)
 cloudflared.exe
 compartir.log
+
+# Registro de la aplicación al arrancarla en local
+app.log

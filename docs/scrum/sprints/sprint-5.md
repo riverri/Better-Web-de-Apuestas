@@ -30,6 +30,16 @@ Los objetivos principales de este Sprint es terminar con las HU de las ampliacio
 | HU-96: estadísticas por competición, fila 56 ([#113](https://github.com/riverri/IS1/pull/113)) | — | 1,9h |
 | Mejora del aspecto de la web: cabecera en una fila, saldo siempre visible en el móvil, página de apostar en dos columnas y el mismo ancho en toda la web ([#115](https://github.com/riverri/IS1/pull/115), [#116](https://github.com/riverri/IS1/pull/116)) | — | — |
 | Accesibilidad: HU-97 a HU-101 (teclado, lector de pantalla, contraste y ampliar, no solo color y menos movimiento), fila 57 ([#120](https://github.com/riverri/IS1/pull/120)) | — | 14,4h |
+| HU-51: Ligas Privadas. Se ha corregido y extendido las funcionalidades que abarcan esta HU | 2h | 5h |
+| HU-75: Cobrar antes de tiempo (cash-out). Se ha hecho visible en la pagina web y se han ampliado las funcionalidades que cubren esta HU. | 1,5h | 5,5h |
+| HU-105: Bloquear a un amigo en un partido o selección | 0,5h | 4h |
+| HU-106: Bloquear a toda la liga en un partido o selección | 0,5h | 4h |
+| HU-107: Aplicar y caducar los bloqueos de la liga | 1h | 5h |
+| HU-111: Alternar entre mis ligas y la clasificación global | 2h | 2h |
+| HU-112: Consultar la clasificación global de ligas públicas | 3h | 2h |
+| HU-113: Cambiar la visibilidad de una liga | 2h | 3h |
+| HU-115: Recordar este navegador | 1,5h | 2h |
+| HU-116: Cambiar el correo de mi cuenta | 10h | 3h |
 | Informe de cobertura con JaCoCo y 13 pruebas más de HU-86 a HU-96 y HU-114. Arreglos: aceptar un reto de un partido ya empezado no devolvía el importe, y una alerta o supercuota de un partido que no existe daba un error 500 ([#121](https://github.com/riverri/IS1/pull/121)) | — | — |
 | Datos de demostración para Render (`DEMO_DATOS=true`): jugadores con apuestas, partidos próximos, una supercuota y una liga; la comprobación de accesibilidad de la CI los usa | — | — |
 | Depuración: errores 500 con ids inexistentes y nombres raros, retos que no se recalculaban al corregir ni se devolvían al dejar la liga, supercuota desde el boleto, bloqueo de apuestas y quinielas a la vez, resultados a mano que pisaba la API y límite de intentos con la contraseña actual ([#123](https://github.com/riverri/IS1/pull/123)) | — | — |
