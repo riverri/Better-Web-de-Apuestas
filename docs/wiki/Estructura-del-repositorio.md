@@ -17,14 +17,14 @@ IS1/
 │   ├── requisitos/            vision.md · historias-de-usuario.md · trazabilidad.md
 │   ├── scrum/                 proceso.md · product-backlog.md · metricas.md · sprints/
 │   ├── diseno/uml.md          Diagramas UML
-│   └── decisiones/            ADR 0001 a 0007 (tecnologías, saldo negativo, grafo, CI, cabeceras, correo, jornada fantasy)
+│   └── decisiones/            ADR 0001 a 0008 (tecnologías, saldo negativo, grafo, CI, cabeceras, correo, jornada fantasy, registro sin correo)
 └── src/
-    ├── main/java/es/ucm/fdi/is1/apuestas/   El código, en 12 paquetes
+    ├── main/java/es/ucm/fdi/is1/apuestas/   El código, en 20 paquetes
     ├── main/resources/
     │   ├── application*.properties          Configuración
     │   ├── db/migration/h2/                 Scripts de la base de datos para H2
     │   ├── db/migration/postgresql/         Los mismos para PostgreSQL
-    │   ├── templates/                       Las 30 plantillas HTML
+    │   ├── templates/                       Las 64 plantillas HTML
     │   └── static/css/estilos.css           Todo el diseño visual
     └── test/java/...                        Las pruebas, con los mismos paquetes
 ```

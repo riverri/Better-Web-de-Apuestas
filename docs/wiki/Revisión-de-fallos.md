@@ -209,7 +209,7 @@ Fallos del despliegue en Render, no del código de la aplicación. Cómo reconoc
 
 > *Texto redactado por la IA (Claude) a partir de lo que pasó; el equipo puede personalizarlo.*
 
-Fallos al fusionar pull requests en `main`, no del código de cada uno por separado. Las acciones para que no se repitan están en la retrospectiva del [Sprint 5](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-5.md#sprint-retrospective-fecha).
+Fallos al fusionar pull requests en `main`, no del código de cada uno por separado. Las acciones para que no se repitan están en la retrospectiva del [Sprint 5](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-5.md#sprint-retrospective-2811).
 
 | Fallo | Gravedad | Qué pasaba | Cómo se arregló | Pull request |
 |---|---|---|---|---|

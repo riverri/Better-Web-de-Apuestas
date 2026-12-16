@@ -1,8 +1,8 @@
 # Gestión de riesgos
 
-Plan de Reducción, Supervisión y Gestión del Riesgo (**RSGR**) del proyecto. **Versión del 7 de diciembre de 2026**, al cerrar el Sprint 5. Sustituye a la del 1 de noviembre, ampliada el 27/11, y se revisa en cada retrospectiva.
+Plan de Reducción, Supervisión y Gestión del Riesgo (**RSGR**) del proyecto. **Versión del 7 de diciembre de 2026**, al cerrar el Sprint 5. Sustituye a la del 1 de noviembre, ampliada el 27/11, y se revisa en cada retrospectiva. El 16/12 se puso al día el estado de R08, R10, R28 y de los issues de la entrega final con lo que hay en el repositorio (secciones 2.5 y 6); la valoración de los riesgos no se ha cambiado.
 
-Esta página es el único registro de riesgos del proyecto. El PDF [`docs/scrum/gestion-riesgos.pdf`](https://github.com/riverri/IS1/blob/main/docs/scrum/gestion-riesgos.pdf) es la versión del 1/11 y se conserva como histórico. La tabla antigua `docs/scrum/TablaRiesgos.md`, que contradecía a esta, se borró el 27/11.
+Esta página es el único registro de riesgos del proyecto, con una sola numeración (R01 a R31). El PDF [`docs/scrum/gestion-riesgos.pdf`](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/scrum/gestion-riesgos.pdf) es la versión del 1/11 y se conserva como histórico. La tabla antigua `docs/scrum/TablaRiesgos.md`, que contradecía a esta, se borró el 27/11.
 
 ## 1. Introducción
 
@@ -25,8 +25,8 @@ Un riesgo que ya ha ocurrido deja de ser un riesgo: es un **problema** y se trat
 **Contexto del proyecto (7/12):**
 - Equipo de cinco estudiantes. El profesor actúa como Product Owner y el Scrum Master es Carlos Jurado.
 - Scrum con sprints de dos semanas. Se planificaron seis, pero por los exámenes el Sprint 5 (18/11 – 1/12) ha sido el último. Lo que queda hasta la entrega final del 18/12 es cerrar el proyecto: actas, memoria, release y defensa.
-- La aplicación tiene 108 historias de usuario (46 hechas y 54 integradas en `main`) y 794 pruebas automáticas en 127 clases ([totales](https://github.com/riverri/IS1/blob/main/docs/requisitos/totales.md)). Casi todo el código se ha generado con IA: el Sprint 1 se programó en dos días, y en el Sprint 5 se hicieron 24 historias, las 16 planificadas y 8 que se adelantaron del Sprint 6 al saber que sería el último, y entraron en `main` otras 13 que se habían programado en ramas en los Sprints 3 y 4.
-- El proyecto ha pasado tres revisiones técnicas formales: la del grupo Taller (27/11), la interna (28/11) y la del grupo GoodReads (28/11). Las tres señalaron fallos de este plan, y esta versión los corrige ([RTF](https://github.com/riverri/IS1/tree/main/docs/RTFs)).
+- La aplicación tiene 108 historias de usuario (46 hechas y 54 integradas en `main`) y 794 pruebas automáticas en 127 clases ([totales](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/totales.md)). Casi todo el código se ha generado con IA: el Sprint 1 se programó en dos días, y en el Sprint 5 se hicieron 24 historias, las 16 planificadas y 8 que se adelantaron del Sprint 6 al saber que sería el último, y entraron en `main` otras 13 que se habían programado en ramas en los Sprints 3 y 4.
+- El proyecto ha pasado tres revisiones técnicas formales: la del grupo Taller (27/11), la interna (28/11) y la del grupo GoodReads (28/11). Las tres señalaron fallos de este plan, y esta versión los corrige ([RTF](https://github.com/riverri/Better-Web-de-Apuestas/tree/main/docs/RTFs)).
 - La nota es individual: proyecto (40 %), defensa sobre lo aprendido en el proyecto (30 %) y examen (30 %).
 
 **Cambios respecto a la versión del 1 de noviembre:**
@@ -107,7 +107,7 @@ La probabilidad se valora para lo que queda de proyecto, hasta la defensa. Que u
 | R05 | Requisitos poco claros o cambiantes | Probable | Seria | HU-85 y HU-93 no eran historias (27/11), y HU-102 a HU-104 y HU-108 a HU-110 estaban duplicadas (07/12) |
 | R06 | Documentación que no refleja la realidad | Frecuente | Seria | Las tres RTF encontraron cifras que no cuadraban, actas vacías o reconstruidas y estados desfasados |
 | R07 | Miembros que no conocen el proyecto | Probable | Crítica | La defensa es el 30 % de la nota de cada uno, y el simulacro del Sprint 4 no se hizo |
-| R08 | Conflictos al integrar cambios | Frecuente | Menor | Pasó el 21/11 (cinco PR en otro orden) y el 23/11 (dos migraciones V38); se arregló en horas |
+| R08 | Conflictos al integrar cambios | Frecuente | Menor | Pasó el 21/11 (cinco PR en otro orden, incidente [I-01](Revisión-de-fallos#al-integrar)) y el 23/11 (dos migraciones V38); se arregló en horas |
 | R09 | Dependencia de las API externas | Ocasional | Seria | Dos servicios gratuitos con límites |
 | R10 | Errores en la lógica del dinero | Probable | Seria | Las nueve depuraciones del Sprint 5 encontraron casos que creaban dinero (retos, predicciones, cash-out) |
 | R11 | Regresiones al ampliar | Ocasional | Seria | Hay 794 pruebas automáticas que lo detectan, pero el código crece deprisa |
@@ -190,19 +190,19 @@ Por eso el plan va por niveles, como pide la leyenda de la matriz:
 
 Estos riesgos ya ocurrieron. Lo ocurrido se trata aquí como problema, con su acción inmediata; en las secciones 2.1 a 2.4 solo queda la parte que todavía puede pasar.
 
-| Riesgo | Qué pasó | Acción inmediata | Estado (7/12) |
+| Riesgo | Qué pasó | Acción inmediata | Estado (7/12, salvo las líneas fechadas el 16/12) |
 |---|---|---|---|
 | R18 | Se compartió una captura con la clave de football-data.org visible | Cambiar la clave en football-data.org y poner la nueva en la variable `FOOTBALL_DATA_TOKEN` de Render. Responsable: quien registró la clave; lo comprueba el Scrum Master | **Abierto.** No consta que se haya cambiado. Es lo más urgente de este plan |
-| R21 y R20 | Entre el 17 y el 22/11 entraron en `main` 37 historias (24 del Sprint 5 y 13 de los Sprints 3 y 4), un ritmo que deja poco tiempo para revisarlas | Antes de la defensa, cada historia del Sprint 5 la repasa alguien distinto de quien la hizo, que tiene que saber explicarla (ver 3.1 y 3.4) | En curso, con los issues de la entrega final (#186 a #198) |
-| R01 | La revisión interna (defecto B-04) señaló que el trabajo de los Sprints 4 y 5 se concentró en pocas personas. El Sprint 5 ya se planificó para repartirlo | Repartir con nombre los apartados de la memoria y los issues de la entrega final | En curso: los issues #186 a #198 están por asignar |
-| R06 | Las RTF pidieron cuadrar cifras entre documentos y completar las actas | Los totales salen de un script que la CI comprueba en cada PR (`scripts/totales.py`). Lo que no se apuntó (dailies, horas reales) se escribe como no registrado | Corregido; falta cerrar el acta del Sprint 5 (#190) |
+| R21 y R20 | Entre el 17 y el 22/11 entraron en `main` 37 historias (24 del Sprint 5 y 13 de los Sprints 3 y 4), un ritmo que deja poco tiempo para revisarlas | Antes de la defensa, cada historia del Sprint 5 la repasa alguien distinto de quien la hizo, que tiene que saber explicarla (ver 3.1 y 3.4) | En curso, con los issues de la entrega final (#186 a #198). **16/12:** ocho de los trece están cerrados (#190 a #194 y #196 a #198) y siguen abiertos #186 a #189 y #195 |
+| R01 | La revisión interna (defecto B-04) señaló que el trabajo de los Sprints 4 y 5 se concentró en pocas personas. El Sprint 5 ya se planificó para repartirlo | Repartir con nombre los apartados de la memoria y los issues de la entrega final | En curso: los issues #186 a #198 están por asignar. **16/12:** ninguno de los trece tiene a nadie asignado en GitHub |
+| R06 | Las RTF pidieron cuadrar cifras entre documentos y completar las actas | Los totales salen de un script que la CI comprueba en cada PR (`scripts/totales.py`). Lo que no se apuntó (dailies, horas reales) se escribe como no registrado | Corregido; falta cerrar el acta del Sprint 5 (#190). **16/12:** el issue #190 está cerrado |
 | R03 y R04 | Al saber que el Sprint 5 sería el último, el equipo adelantó 8 historias previstas para el Sprint 6: se hicieron 24 de 16 planificadas | Se explica en la Sprint Review del acta del Sprint 5. Falta apuntar si el Product Owner estuvo de acuerdo | Explicado en el acta (#190) |
 | R05 | HU-85 y HU-93 no eran historias, y HU-102 a HU-104 y HU-108 a HU-110 estaban duplicadas | Descartadas como huecos y sus criterios llevados a donde correspondía | Cerrado (27/11 y 07/12) |
-| R08 | 21/11: cinco PR fusionados en otro orden. 23/11: dos PR con la migración V38 | Renumerar las migraciones y fusionar de uno en uno, esperando a la CI | Cerrado |
-| R10 | Las depuraciones encontraron casos que creaban dinero (retos con cuentas eliminadas, predicciones anuladas, cash-out) | Arreglados, cada uno con su prueba, y una prueba aleatoria de que el dinero siempre cuadra | Cerrado |
+| R08 | **Materializado.** 21/11: cinco PR fusionados en otro orden, incidente [I-01](Revisión-de-fallos#al-integrar) de la revisión de fallos. 23/11: dos PR con la migración V38 | Renumerar las migraciones y fusionar de uno en uno, esperando a la CI | Cerrado. I-01 se arregló el mismo 21/11 (#140 y #131) y su retrospectiva y las reglas nuevas entraron con el #141 |
+| R10 | Las depuraciones encontraron casos que creaban dinero (retos con cuentas eliminadas, predicciones anuladas, cash-out) | Arreglados, cada uno con su prueba, y una prueba aleatoria de que el dinero siempre cuadra (`InvariantesDineroTest`) | Cerrado. **16/12:** `./mvnw verify` pasa las 794 pruebas sobre `724176a`, incluida esa. La formulación anterior de R10 (directo y cash-out difíciles) está resuelta (sección 6) |
 | R12 | 25/11: Render reinició la web por pasar de 512 MB | Límites de memoria de Java en el `Dockerfile` (medido en local: de unos 640 MB a unos 430 MB) | Falta comprobarlo en Render |
-| R27 | 23/11: un despliegue sin `REMEMBER_ME_KEY`. Render no tiene servidor de correo | La aplicación arranca sin la clave y lo avisa. Registro sin correo mientras no haya servidor ([decisión 0008](https://github.com/riverri/IS1/blob/main/docs/decisiones/0008-registro-sin-servidor-de-correo.md)) | Falta configurar el correo |
-| R28 | 07/12: al mover las RTF a carpetas, los enlaces del índice dejaron de funcionar | Arreglar los enlaces de `docs/RTFs/README.md` | Abierto |
+| R27 | 23/11: un despliegue sin `REMEMBER_ME_KEY`. Render no tiene servidor de correo | La aplicación arranca sin la clave y lo avisa. Registro sin correo mientras no haya servidor ([decisión 0008](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/decisiones/0008-registro-sin-servidor-de-correo.md)) | Falta configurar el correo |
+| R28 | 07/12: al mover las RTF a carpetas, los enlaces del índice dejaron de funcionar | Arreglar los enlaces de `docs/RTFs/README.md` | **Cerrado (16/12):** los once enlaces a archivos de ese índice resuelven |
 | R31 | HU-55 se quitó de `main` el 06/11 y otras historias que dependían de ella siguieron dentro | Volvió el 21/11 (#131) | Cerrado |
 
 ## 3. Reducción, supervisión y gestión del riesgo
@@ -265,7 +265,7 @@ Las secciones 3.1 a 3.12 son los 12 riesgos intolerables y altos. La 3.13 son lo
 #### 3.3.1 Reducción
 - Estimar entre todos (Planning Poker), en puntos de la escala de Fibonacci.
 - Calcular la capacidad con las horas que puede dedicar cada uno, y descontar los exámenes.
-- Planificar con las horas estimadas de cada historia, no con la velocidad del Sprint 1 ([métricas](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md)).
+- Planificar con las horas estimadas de cada historia, no con la velocidad del Sprint 1 ([métricas](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/scrum/metricas.md)).
 - Apuntar las horas reales de cada tarea al cerrarla, aunque sean aproximadas.
 - Comparar al final de cada sprint las horas reales con las estimadas y ajustar el siguiente.
 
@@ -304,7 +304,7 @@ Las secciones 3.1 a 3.12 son los 12 riesgos intolerables y altos. La 3.13 son lo
 
 #### 3.5.1 Reducción
 - Las actas se escriben en la reunión o el mismo día, no al final del sprint.
-- Las cifras (historias, criterios, pruebas, puntos) salen de un único sitio: `scripts/totales.py` las calcula y la CI comprueba en cada PR que [totales.md](https://github.com/riverri/IS1/blob/main/docs/requisitos/totales.md) está al día y que la trazabilidad cita pruebas que existen. Los demás documentos enlazan allí.
+- Las cifras (historias, criterios, pruebas, puntos) salen de un único sitio: `scripts/totales.py` las calcula y la CI comprueba en cada PR que [totales.md](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/totales.md) está al día y que la trazabilidad cita pruebas que existen. Los demás documentos enlazan allí.
 - Lo que no se apuntó se escribe como «no registrado»: nunca se reconstruye ni se inventa.
 
 #### 3.5.2 Supervisión
@@ -341,7 +341,7 @@ Las secciones 3.1 a 3.12 son los 12 riesgos intolerables y altos. La 3.13 son lo
 
 #### 3.7.1 Reducción
 - Solo se programa lo que está en el Product Backlog, ordenado por el Product Owner.
-- Antes de añadir una funcionalidad grande, se comprueba que encaja con la [visión del producto](https://github.com/riverri/IS1/blob/main/docs/requisitos/vision.md).
+- Antes de añadir una funcionalidad grande, se comprueba que encaja con la [visión del producto](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/vision.md).
 - Desde el cierre del Sprint 5, alcance congelado: solo se arregla, se prueba y se documenta.
 
 #### 3.7.2 Supervisión
@@ -358,7 +358,7 @@ Las secciones 3.1 a 3.12 son los 12 riesgos intolerables y altos. La 3.13 son lo
 
 #### 3.8.1 Reducción
 - Toda historia sigue *Como… quiero… para…* con un actor de los definidos, y sus criterios, *Dado / Cuando / Entonces* con valores concretos.
-- Antes de aceptarla, se comprueba INVEST ([invest.md](https://github.com/riverri/IS1/blob/main/docs/requisitos/invest.md)) y que no repita otra historia.
+- Antes de aceptarla, se comprueba INVEST ([invest.md](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/invest.md)) y que no repita otra historia.
 - Lo que no es una historia (rendimiento, seguridad, aspecto) se escribe como requisito no funcional.
 
 #### 3.8.2 Supervisión
@@ -497,19 +497,19 @@ Lo que se ha apuntado en las retrospectivas y en las actas de cada sprint, reuni
 
 | Sprint | Riesgo | Cambio | Por qué | Acción |
 |---|---|---|---|---|
-| 3 | R19 · Uso abusivo de la IA (hoy parte de R07) | Se hizo real | El ritmo de los dos primeros sprints solo era posible programando casi todo con IA, y en la review se vio que no seguía la metodología Scrum ([acta](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-3.md)) | Se reduce el número de historias por sprint, se comenta el código para saber qué ha hecho la IA y el objetivo del sprint es que cada miembro sepa explicar un paquete |
+| 3 | R19 · Uso abusivo de la IA (hoy parte de R07) | Se hizo real | El ritmo de los dos primeros sprints solo era posible programando casi todo con IA, y en la review se vio que no seguía la metodología Scrum ([acta](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/scrum/sprints/sprint-3.md)) | Se reduce el número de historias por sprint, se comenta el código para saber qué ha hecho la IA y el objetivo del sprint es que cada miembro sepa explicar un paquete |
 | 3 | R21 · Pérdida de noción de lo que la IA desarrolla | Se hizo real | Igual que el anterior: el código iba por delante de lo que el equipo entendía | Plan RSGR de la sección 3.1, aprobado al cerrar el sprint |
 | 4 | R21 · Pérdida de noción de lo que la IA desarrolla | Sube | Se programaron con IA 11 historias nuevas, unas 4.500 líneas | No se suben sin la revisión de otro miembro que sepa explicarlas |
 | 4 | R01 · Participación desigual | Sube | El trabajo del sprint lo hicieron 2 o 3 personas | Repartir entre los cinco la revisión de los pull requests de código |
 | 4 | R16 · Algo que el Product Owner no valora | Sube | Se escribieron historias de ampliación sin consultarlo antes con el Product Owner | Enseñárselas en la review del 17/11; si alguna no la acepta, se quita o se cambia |
-| 4 | R07 · Miembros que no conocen el proyecto | Sin cambio | El simulacro de defensa no se hizo: se sustituyó por preparar la presentación entre todos ([acta](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-4.md)) | Hacer el simulacro antes de la defensa, con el criterio de la sección 3.4.2 |
+| 4 | R07 · Miembros que no conocen el proyecto | Sin cambio | El simulacro de defensa no se hizo: se sustituyó por preparar la presentación entre todos ([acta](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/scrum/sprints/sprint-4.md)) | Hacer el simulacro antes de la defensa, con el criterio de la sección 3.4.2 |
 | 4 | R10 · Directo y cash-out difíciles (hoy, errores en la lógica del dinero) | Baja | El cash-out (HU-75) se programa sin apuestas en directo | — |
 | 4 | R06 · Documentación que no refleja la realidad | Baja | Se corrigieron las actas y las cifras que no cuadraban | Mantener el acta al día en cada daily |
 | 4 | R03 · Planificación poco realista | Baja | La planificación en horas se cumplió | Seguir planificando en horas |
-| 5 | R08 · Conflictos al integrar cambios | Se hizo real | El 21/11 se fusionaron cinco PR en otro orden: el baccarat no llegó a `main` y su migración quedó detrás de otra ya aplicada ([I-01](https://github.com/riverri/IS1/wiki/Revisión-de-fallos#al-integrar)). El 23/11 dos PR traían la migración V38 | Un PR cada vez, sin PR apilados, y revisar el número de la migración justo antes de fusionar |
+| 5 | R08 · Conflictos al integrar cambios | Se hizo real (materializado) | El 21/11 se fusionaron cinco PR en otro orden: el baccarat no llegó a `main` y su migración quedó detrás de otra ya aplicada ([I-01](Revisión-de-fallos#al-integrar)). El 23/11 dos PR traían la migración V38 | Un PR cada vez, sin PR apilados, y revisar el número de la migración justo antes de fusionar |
 | 5 | R12 · Caída del despliegue | Se hizo real | El 25/11 Render reinició la web por pasar de los 512 MB de memoria: Java tenía permitido usar más de lo que da el plan gratuito | Límites de memoria de Java ajustados en el `Dockerfile` el 28/11 (medido en local: de unos 640 MB a unos 430 MB con carga). Falta comprobarlo en el siguiente despliegue |
-| 5 | R05 · Requisitos poco claros o cambiantes | Se hizo real | El 27/11 se vio que HU-85 y HU-93 no eran historias de usuario | Se descartaron sin cambiar la numeración; lo que pedía HU-85 pasó a requisito no funcional ([RNF-01](https://github.com/riverri/IS1/blob/main/docs/requisitos/requisitos-no-funcionales.md)) |
-| 5 | R06 · Documentación que no refleja la realidad | Se hizo real | La RTF del 27/11 encontró totales que no cuadraban, puntos fuera de la escala, historias sin fila en el backlog, una tabla de riesgos contradictoria y huecos en las actas ([acta y seguimiento](https://github.com/riverri/IS1/tree/main/docs/RTFs)) | Corregido en el repositorio el 27/11 (ver el seguimiento de la RTF); lo que depende de reuniones lo completa el equipo |
+| 5 | R05 · Requisitos poco claros o cambiantes | Se hizo real | El 27/11 se vio que HU-85 y HU-93 no eran historias de usuario | Se descartaron sin cambiar la numeración; lo que pedía HU-85 pasó a requisito no funcional ([RNF-01](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/requisitos-no-funcionales.md)) |
+| 5 | R06 · Documentación que no refleja la realidad | Se hizo real | La RTF del 27/11 encontró totales que no cuadraban, puntos fuera de la escala, historias sin fila en el backlog, una tabla de riesgos contradictoria y huecos en las actas ([acta y seguimiento](https://github.com/riverri/Better-Web-de-Apuestas/tree/main/docs/RTFs)) | Corregido en el repositorio el 27/11 (ver el seguimiento de la RTF); lo que depende de reuniones lo completa el equipo |
 | 5 | R10 · Errores en la lógica del dinero | Se hizo real | Las depuraciones encontraron casos que creaban dinero: corregir un reto con una cuenta eliminada, anular predicciones, cobrar y apostar a la vez | Cada caso arreglado con su prueba, y una prueba aleatoria de que el dinero siempre cuadra |
 | 5 | R03 y R20 · Planificación y capacidad de la IA | Se hizo real | Al saber que sería el último sprint, se adelantaron 8 historias del Sprint 6: se hicieron 24 de 16 planificadas | Se explica en el acta; planificar con las horas de revisión (3.12) |
 | 5 | R31 · Historias que dependen de otra que no está en `main` | Se hizo real | HU-55, base de otras historias, estuvo fuera de `main` del 06/11 al 21/11 | Volvió el 21/11; no se retira una historia sin mirar cuáles dependen de ella |
@@ -518,3 +518,6 @@ Lo que se ha apuntado en las retrospectivas y en las actas de cada sprint, reuni
 | Cierre (7/12) | R05 · Requisitos poco claros o cambiantes | Se hizo real | HU-102 a HU-104 repetían HU-75 y HU-108 a HU-110 repetían HU-51 (RTF de GoodReads) | Descartadas como huecos; lo que añadían HU-103 y HU-104 pasa a CA-75.5 a CA-75.7 |
 | Cierre (7/12) | R21 · Pérdida de noción de lo que la IA desarrolla | Baja | Entre el 30/11 y el 07/12 entraron 14 commits directos en `main`, sin PR. El 07/12 se activó la protección de `main`: GitHub ya exige un PR con la CI en verde y la aprobación de otro miembro, también a los administradores | El primer paso de reducción de R21 (3.1.1) lo impone ya GitHub |
 | Cierre (7/12) | R28 · Enlaces rotos | Se hizo real | Al mover las RTF a carpetas, los enlaces del índice dejaron de funcionar | Arreglar los enlaces de `docs/RTFs/README.md` |
+| Cierre (16/12) | R10 · Directo y cash-out difíciles (formulación del 1/11) | Resuelto | El cash-out (HU-75) está en `main` desde el 20 y el 21/11 (#128 y #138), sin apuestas en directo: no hay ninguna historia que las pida. Sus siete criterios figuran con prueba automática en la [matriz de trazabilidad](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/trazabilidad.md) (`CashOutYBloqueoLigaWebTest`), y los dos fallos del cash-out que encontró la revisión (#134 y #135) se cerraron el 21/11 | Ninguna. El número R10 sigue en uso desde el 07/12 para los errores en la lógica del dinero (3.9), que continúa como riesgo alto |
+| Cierre (16/12) | R08 · Conflictos al integrar cambios | Sin cambio | Los dos casos (21/11 y 23/11) están cerrados y no consta otro en la [revisión de fallos](Revisión-de-fallos#al-integrar). Desde el 07/12 la protección de `main` exige un PR con la CI en verde y una aprobación | Mantener la regla de un PR cada vez (3.13) hasta la entrega |
+| Cierre (16/12) | R28 · Enlaces rotos | Cerrado el problema | Los once enlaces a archivos de `docs/RTFs/README.md` resuelven | — |

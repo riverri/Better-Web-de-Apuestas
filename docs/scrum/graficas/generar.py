@@ -1,8 +1,8 @@
-"""Genera las gráficas de velocidad y progreso de las iteraciones del Sprint 1 y el burndown del Sprint 5.
+"""Genera las gráficas de velocidad y progreso de las iteraciones del Sprint 1 y los burndown de los Sprints 4 y 5.
 
 Uso: python3 docs/scrum/graficas/generar.py  (sin dependencias externas).
-Los datos salen de las actas de docs/scrum/sprints/iteraciones/ y, los del Sprint 5, de la fecha en que se fusionó
-el pull request de cada historia (sus puntos están en docs/requisitos/historias-de-usuario.md).
+Los datos salen de las actas de docs/scrum/sprints/iteraciones/ y, los de los Sprints 4 y 5, de la fecha en que se
+fusionó el pull request de cada historia (sus puntos están en docs/requisitos/historias-de-usuario.md).
 """
 from pathlib import Path
 
@@ -22,6 +22,17 @@ ITERACIONES = [
     (12, 10, 10),
 ]
 
+# Sprint 4 (04/11 – 17/11): (día, puntos de las historias del sprint, puntos integrados en main al acabar el día).
+# Alcance: 40 puntos planificados (HU-63 a HU-73); el 05/11 David programa en ramas HU-74 y HU-81 a HU-83 (17, commits
+# 2f303fb y 854fd69); el 15/11 entra HU-85, hoy RNF-01 (3, #102); el 16/11, HU-76 a HU-80 y HU-84 (22, #106) y HU-75
+# (8, #108): alcance final, 90. En main: HU-63 a HU-73 el 06/11 (#99), HU-85 el 15/11, #106 y #108 el 16/11; el 17/11
+# HU-75 sale de main (#112). Las 25 que quedan pendientes entraron en main el 20 y el 21/11, ya en el Sprint 5.
+SPRINT_4 = [
+    ("04/11", 40, 0), ("05/11", 57, 0), ("06/11", 57, 40), ("07/11", 57, 40), ("08/11", 57, 40), ("09/11", 57, 40),
+    ("10/11", 57, 40), ("11/11", 57, 40), ("12/11", 57, 40), ("13/11", 57, 40), ("14/11", 57, 40), ("15/11", 60, 43),
+    ("16/11", 90, 73), ("17/11", 90, 65),
+]
+
 # Sprint 5 (18/11 – 01/12): (día, puntos de las historias del sprint, puntos ya integrados en main al acabar el día).
 # El alcance planificado son las 16 historias del Sprint Backlog (49 puntos); el 17/11, antes de empezar, ya se habían
 # integrado 34 (#113). El 20/11 entran 24 puntos adelantados del Sprint 6 (HU-105 a HU-107 y HU-111 a HU-113) y el 22/11,
@@ -32,8 +43,6 @@ SPRINT_5 = [
     ("23/11", 79, 79), ("24/11", 79, 79), ("25/11", 79, 79), ("26/11", 79, 79), ("27/11", 79, 79),
     ("28/11", 79, 79), ("29/11", 79, 79), ("30/11", 79, 79), ("01/12", 79, 79),
 ]
-DIAS_SPRINT_5 = ["18/11", "19/11", "20/11", "21/11", "22/11", "23/11", "24/11", "25/11", "26/11", "27/11",
-                 "28/11", "29/11", "30/11", "01/12"]
 
 SUPERFICIE = "#fcfcfb"
 TEXTO = "#0b0b0b"
@@ -135,13 +144,15 @@ def progreso():
     (CARPETA / "progreso.svg").write_text("\n".join(svg), encoding="utf-8")
 
 
-def burndown():
-    svg = lienzo("Burndown del Sprint 5", "Puntos de historia que faltan por integrar en main al acabar cada día, frente al ritmo ideal")
+def burndown(sprint, datos, con_valor):
+    """Burndown de un sprint. `con_valor` son las posiciones de los días cuyo valor se escribe sobre el punto."""
+    svg = lienzo(f"Burndown del Sprint {sprint}", "Puntos de historia que faltan por integrar en main al acabar cada día, frente al ritmo ideal")
     leyenda(svg, [(COMPROMETIDO, "Ideal"), (COMPLETADO, "Pendiente")])
-    inicial = SPRINT_5[0][1] - SPRINT_5[0][2]
-    maximo = ((inicial + 19) // 20) * 20
+    dias = [dia for dia, _, _ in datos]
+    inicial = datos[0][1] - datos[0][2]
+    maximo = ((max(alcance - hecho for _, alcance, hecho in datos) + 19) // 20) * 20
     alto_util = eje_y(svg, maximo, 20)
-    hueco = (ANCHO - IZQ - DER) / len(DIAS_SPRINT_5)
+    hueco = (ANCHO - IZQ - DER) / len(dias)
 
     def x(i):
         return IZQ + hueco * (i + 0.5)
@@ -149,26 +160,27 @@ def burndown():
     def y(valor):
         return ALTO - ABAJO - valor / maximo * alto_util
 
-    ultimo = len(DIAS_SPRINT_5) - 1
+    ultimo = len(dias) - 1
     svg.append(f'<path d="M{x(0):.1f},{y(inicial):.1f} L{x(ultimo):.1f},{y(0):.1f}" fill="none" stroke="{COMPROMETIDO}" '
                f'stroke-width="2" stroke-dasharray="6 4"/>')
-    puntos = [(i, dia, alcance - hecho) for i, (dia, alcance, hecho) in enumerate(SPRINT_5)]
+    puntos = [(i, dia, alcance - hecho) for i, (dia, alcance, hecho) in enumerate(datos)]
     camino = " ".join(f"{'M' if k == 0 else 'L'}{x(i):.1f},{y(v):.1f}" for k, (i, _, v) in enumerate(puntos))
     svg.append(f'<path d="{camino}" fill="none" stroke="{COMPLETADO}" stroke-width="2" stroke-linejoin="round"/>')
     for i, dia, valor in puntos:
         svg.append(f'<g><title>{dia}: faltan {valor} puntos</title>'
                    f'<circle cx="{x(i):.1f}" cy="{y(valor):.1f}" r="4.5" fill="{COMPLETADO}" stroke="{SUPERFICIE}" stroke-width="2"/></g>')
-        if i < 4:
+        if i in con_valor:
             svg.append(f'<text x="{x(i):.1f}" y="{y(valor) - 10:.1f}" font-size="11" text-anchor="middle" fill="{TEXTO}">{valor}</text>')
-    for i, dia in enumerate(DIAS_SPRINT_5):
+    for i, dia in enumerate(dias):
         if i % 2 == 0 or i == ultimo:
             svg.append(f'<text x="{x(i):.1f}" y="{ALTO - ABAJO + 18}" font-size="11" text-anchor="middle" fill="{TEXTO_SUAVE}">{dia}</text>')
     svg.append('</svg>')
-    (CARPETA / "burndown-sprint-5.svg").write_text("\n".join(svg), encoding="utf-8")
+    (CARPETA / f"burndown-sprint-{sprint}.svg").write_text("\n".join(svg), encoding="utf-8")
 
 
 if __name__ == "__main__":
     velocidad()
     progreso()
-    burndown()
+    burndown(4, SPRINT_4, {0, 1, 2, 11, 13})
+    burndown(5, SPRINT_5, {0, 1, 2, 3})
     print("Gráficas generadas en", CARPETA)
