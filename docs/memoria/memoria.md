@@ -779,7 +779,7 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 - **Sprint 2:**
   - 14/10: mensaje de `ResultadoNoValidoException` y `DescripcionProyecto.md`.
   - 16/10: columna de prioridad (1 a 5) en las historias de usuario. El acta del Sprint 2 se lo atribuye.
-  - 19/10: nivel de riesgo de HU-29 y HU-45.
+  - 19/10: cambios en los niveles de riesgos de algunas HU.
 - **Sprint 3:**
   - 26/10: cambios en `historias-de-usuario.md` y `trazabilidad.md`, en el acta del Sprint 1 (nota y aclaraciones sobre el desfase de información) y en la retrospectiva del Sprint 2 para integrar los comentarios sobre el uso de la IA.
   - 26/10: fusionó el PR #85.
