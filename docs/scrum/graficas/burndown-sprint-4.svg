@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Inter, Segoe UI, Arial, sans-serif" role="img" aria-label="Burndown del Sprint 4">
+<title>Burndown del Sprint 4</title>
+<rect width="760" height="380" rx="12" fill="#fcfcfb"/>
+<text x="56" y="28" font-size="17" font-weight="700" fill="#0b0b0b">Burndown del Sprint 4</text>
+<text x="56" y="48" font-size="12" fill="#52514e">Puntos de historia que faltan por integrar en main al acabar cada día, frente al ritmo ideal</text>
+<text x="673" y="32" font-size="12" fill="#52514e">Pendiente</text>
+<rect x="655" y="22" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="604" y="32" font-size="12" fill="#52514e">Ideal</text>
+<rect x="586" y="22" width="12" height="12" rx="3" fill="#eb6834"/>
+<line x1="56" x2="736" y1="332.0" y2="332.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="336.0" font-size="11" text-anchor="end" fill="#52514e">0</text>
+<line x1="56" x2="736" y1="242.7" y2="242.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="246.7" font-size="11" text-anchor="end" fill="#52514e">20</text>
+<line x1="56" x2="736" y1="153.3" y2="153.3" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="157.3" font-size="11" text-anchor="end" fill="#52514e">40</text>
+<line x1="56" x2="736" y1="64.0" y2="64.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="68.0" font-size="11" text-anchor="end" fill="#52514e">60</text>
+<path d="M80.3,153.3 L711.7,332.0" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M80.3,153.3 L128.9,77.4 L177.4,256.1 L226.0,256.1 L274.6,256.1 L323.1,256.1 L371.7,256.1 L420.3,256.1 L468.9,256.1 L517.4,256.1 L566.0,256.1 L614.6,256.1 L663.1,256.1 L711.7,220.3" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<g><title>04/11: faltan 40 puntos</title><circle cx="80.3" cy="153.3" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<text x="80.3" y="143.3" font-size="11" text-anchor="middle" fill="#0b0b0b">40</text>
+<g><title>05/11: faltan 57 puntos</title><circle cx="128.9" cy="77.4" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<text x="128.9" y="67.4" font-size="11" text-anchor="middle" fill="#0b0b0b">57</text>
+<g><title>06/11: faltan 17 puntos</title><circle cx="177.4" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<text x="177.4" y="246.1" font-size="11" text-anchor="middle" fill="#0b0b0b">17</text>
+<g><title>07/11: faltan 17 puntos</title><circle cx="226.0" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>08/11: faltan 17 puntos</title><circle cx="274.6" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>09/11: faltan 17 puntos</title><circle cx="323.1" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>10/11: faltan 17 puntos</title><circle cx="371.7" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>11/11: faltan 17 puntos</title><circle cx="420.3" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>12/11: faltan 17 puntos</title><circle cx="468.9" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>13/11: faltan 17 puntos</title><circle cx="517.4" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>14/11: faltan 17 puntos</title><circle cx="566.0" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>15/11: faltan 17 puntos</title><circle cx="614.6" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<text x="614.6" y="246.1" font-size="11" text-anchor="middle" fill="#0b0b0b">17</text>
+<g><title>16/11: faltan 17 puntos</title><circle cx="663.1" cy="256.1" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<g><title>17/11: faltan 25 puntos</title><circle cx="711.7" cy="220.3" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/></g>
+<text x="711.7" y="210.3" font-size="11" text-anchor="middle" fill="#0b0b0b">25</text>
+<text x="80.3" y="350" font-size="11" text-anchor="middle" fill="#52514e">04/11</text>
+<text x="177.4" y="350" font-size="11" text-anchor="middle" fill="#52514e">06/11</text>
+<text x="274.6" y="350" font-size="11" text-anchor="middle" fill="#52514e">08/11</text>
+<text x="371.7" y="350" font-size="11" text-anchor="middle" fill="#52514e">10/11</text>
+<text x="468.9" y="350" font-size="11" text-anchor="middle" fill="#52514e">12/11</text>
+<text x="566.0" y="350" font-size="11" text-anchor="middle" fill="#52514e">14/11</text>
+<text x="663.1" y="350" font-size="11" text-anchor="middle" fill="#52514e">16/11</text>
+<text x="711.7" y="350" font-size="11" text-anchor="middle" fill="#52514e">17/11</text>
+</svg>

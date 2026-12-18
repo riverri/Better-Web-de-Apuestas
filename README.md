@@ -40,7 +40,10 @@ Más detalle en [docs/requisitos/vision.md](docs/requisitos/vision.md).
 │   ├── requisitos/
 │   │   ├── vision.md                  # Visión del producto
 │   │   ├── historias-de-usuario.md    # Historias de usuario con sus criterios de aceptación
-│   │   └── trazabilidad.md            # Qué prueba comprueba cada criterio de aceptación
+│   │   ├── trazabilidad.md            # Qué prueba comprueba cada criterio de aceptación
+│   │   ├── invest.md                  # Cómo cumple cada historia los criterios INVEST
+│   │   ├── requisitos-no-funcionales.md  # Requisitos no funcionales (rendimiento)
+│   │   └── totales.md                 # Totales de historias, criterios y pruebas (lo genera scripts/totales.py)
 │   ├── scrum/
 │   │   ├── proceso.md                 # Cómo aplicamos Scrum
 │   │   ├── product-backlog.md         # Product Backlog (orden, estimación, MoSCoW y estado)
@@ -48,15 +51,20 @@ Más detalle en [docs/requisitos/vision.md](docs/requisitos/vision.md).
 │   │   │   └── iteraciones/           # Las 12 iteraciones de desarrollo del Sprint 1
 │   │   ├── metricas.md                # Velocidad y progreso
 │   │   └── graficas/                  # Gráficas de las métricas y el script que las genera
+│   ├── memoria/memoria.md             # Memoria de la entrega final
+│   ├── RTFs/                          # Revisiones técnicas formales, hechas y recibidas
+│   ├── release/                       # Notas de la versión final y cómo publicarla
 │   ├── diseno/uml.md                  # Diagramas UML (casos de uso, clases, estados, secuencia, datos)
 │   ├── wiki/                          # Páginas de la wiki (se publican solas al fusionar en main)
 │   ├── presentaciones/                # Presentaciones del proyecto (PowerPoint y PDF)
 │   ├── Better_Guia_del_proyecto.pdf   # Guía completa del proyecto, para leerla de corrido
-│   ├── decisiones/                    # Decisiones (ADR 0001 a 0007)
+│   ├── decisiones/                    # Decisiones (ADR 0001 a 0008)
 │   └── recursos.md                    # Enlaces de teoría y de Git
 ├── src/main/java/                     # Código Java (Spring Boot), un paquete por parte del dominio
 ├── src/main/resources/                # Plantillas HTML, CSS, configuración y migraciones de la base de datos
 ├── src/test/java/                     # Pruebas (JUnit)
+├── scripts/totales.py                 # Recuenta historias, criterios y pruebas; la CI comprueba que están al día
+├── a11y/                              # Comprobación de accesibilidad de la CI
 ├── pom.xml                            # Dependencias (Maven)
 ├── compartir.bat, compartir.sh        # Jugar desde otros ordenadores con un enlace público
 ├── Dockerfile, render.yaml            # Publicar la aplicación en Internet (Render + Neon)
@@ -73,8 +81,8 @@ Java 21 · Spring Boot · Spring Security · Thymeleaf · Spring Data JPA + H2 �
 Requisito: tener instalado un **JDK 21**, por ejemplo [Eclipse Temurin 21](https://adoptium.net/). Maven no hace falta: va incluido como `mvnw`.
 
 ```bash
-git clone https://github.com/riverri/IS1.git
-cd IS1
+git clone https://github.com/riverri/Better-Web-de-Apuestas.git
+cd Better-Web-de-Apuestas
 ./mvnw spring-boot:run        # en Windows: mvnw.cmd spring-boot:run
 ```
 
@@ -120,7 +128,7 @@ Para entrar desde cualquier sitio (también desde el móvil) sin tener el ordena
 2. En *Connect* desactiva *Connection pooling* y copia los datos de conexión. Neon los da como `postgresql://USUARIO:CONTRASEÑA@HOST/neondb?sslmode=require`.
 
 **2. Aplicación (Render)**
-1. Entra en https://render.com con tu cuenta de GitHub. Crea un *Web Service* con el repositorio `riverri/IS1`, rama `main`, lenguaje *Docker* e instancia *Free* (o *New → Blueprint*, que lo rellena desde `render.yaml`).
+1. Entra en https://render.com con tu cuenta de GitHub. Crea un *Web Service* con el repositorio `riverri/Better-Web-de-Apuestas`, rama `main`, lenguaje *Docker* e instancia *Free* (o *New → Blueprint*, que lo rellena desde `render.yaml`).
 2. En *Environment* añade:
 
 | Variable | Valor |
@@ -177,14 +185,14 @@ Con `DEMO_DATOS=true`, al arrancar se cargan una sola vez seis jugadores de ejem
 | `/equipos/{id}` | Ficha del equipo: alineación probable, plantilla con la nota de cada jugador, últimos resultados, racha, balance, gráfico de evolución, clasificación y próximos partidos; añadirlo o quitarlo de favoritos | HU-31, HU-32, HU-49, HU-86 |
 | `/boleto` | Boleto: las cuotas pulsadas en el catálogo se juntan en una combinada con su multiplicador total | HU-28, HU-29 |
 | `/mercados` | Apuestas a largo plazo: Balón de Oro, campeón de liga… Se elige un candidato y se cobra al conocerse el ganador | HU-44 |
-| `/apuestas` | Mis apuestas activas (con opción de cambiar el importe o cancelar), historial y estadísticas: % de aciertos y rentabilidad; estadísticas por competición y descargar las apuestas en CSV | HU-24, HU-26, HU-27, HU-34, HU-35, HU-96, HU-114 |
+| `/apuestas` | Mis apuestas activas (con opción de cambiar el importe, cancelar o cobrar antes de tiempo, el cash-out), historial y estadísticas: % de aciertos y rentabilidad; estadísticas por competición y descargar las apuestas en CSV | HU-24, HU-26, HU-27, HU-34, HU-35, HU-75, HU-96, HU-114 |
 | `/notificaciones` | Avisos cuando se gana, se pierde o se anula una apuesta (campana en la cabecera) | HU-37 |
 | `/ranking` | Ranking de jugadores por saldo, ganancias o % de aciertos, con tu posición destacada; también por tipo de juego (deportes, predicciones, cripto, memecoins y quiniela) | HU-36, HU-84 |
 | `/jugadores/{id}` | Perfil público de un jugador: puesto, saldo, aciertos y balance, sin sus apuestas; y sus logros | HU-48, HU-88 |
 | `/ligas` | Ligas privadas: crear una, unirse con su código y ver su ranking solo entre sus miembros; retos 1 contra 1 y bloqueos entre sus miembros; ranking de ligas, las mías y las públicas (`/ligas/clasificacion`) | HU-51, HU-89, HU-105 a HU-107, HU-111 a HU-113 |
 | `/registro`, `/login` | Registro e inicio de sesión (contraseñas cifradas con BCrypt y verificación del correo en cuentas nuevas) | HU-11, HU-12 |
 | `/recuperar` | Recuperar la contraseña con un enlace por correo que caduca a los 30 minutos y solo sirve una vez | HU-17 |
-| `/cuenta` | Saldo de moneditas, próxima recarga gratuita, cambio de correo con reautenticación y confirmación, cambio de nombre y contraseña, juego responsable (límites y pausa) y eliminar la cuenta; correo al ganar y resumen semanal (activar o desactivar) y descargar los movimientos en CSV | HU-10, HU-13, HU-14, HU-18, HU-47, HU-77, HU-92, HU-114 |
+| `/cuenta` | Saldo de moneditas, próxima recarga gratuita, cambio de correo con reautenticación y confirmación, cambio de nombre y contraseña, juego responsable (límites y pausa) y eliminar la cuenta; correo al ganar y resumen semanal (activar o desactivar) y descargar los movimientos en CSV | HU-10, HU-13, HU-14, HU-18, HU-47, HU-77, HU-92, HU-114, HU-115, HU-116 |
 | `/cuenta/movimientos` | Movimientos del saldo: cada entrada y salida de moneditas con su motivo y el saldo que dejó | HU-55 |
 | `/gestion` | Panel del creador: alta de competiciones, equipos y eventos; calificación, forma, escudo y jugadores de cada equipo (con su nota); límites de apuesta; activar o desactivar el juego responsable | HU-01, HU-02, HU-07, HU-10 |
 | `/gestion/casa` | Cuentas de la casa: apostado, pagado, beneficio y margen real frente al teórico, por tipo de apuesta y por deporte; beneficio de cada uno de los últimos 30 días | HU-53, HU-95 |
@@ -199,6 +207,7 @@ Con `DEMO_DATOS=true`, al arrancar se cargan una sola vez seis jugadores de ejem
 | `/fantasy` | Liga fantasy: mi equipo de siete futbolistas, sus puntos, el mercado de fichajes (`/fantasy/mercado`) y la clasificación | HU-81 a HU-83 |
 | `/quinielas` | Quinielas de 3 a 15 partidos: echar un boleto con 1, X o 2 en cada uno y, al terminar, el reparto del bote | HU-79, HU-80 |
 | `/gestion/quinielas` | Montar quinielas, repartir el bote entre los que más aciertan y anularlas | HU-78, HU-80 |
+| Toda la web | Accesibilidad: uso con teclado, lector de pantalla, contraste y ampliación, información que no depende solo del color y menos movimiento | HU-97 a HU-101 |
 | `/tema` | Cambia entre los colores claros y el modo oscuro (la luna o el sol de la cabecera) | HU-94 |
 | `/gestion/eventos/{id}` | Dinero apostado a cada resultado; introducir o corregir el resultado o, en fútbol, el marcador (resuelve y paga las apuestas); suspender, reactivar o anular; editar o borrar si aún no ha empezado; riesgo de la casa con cada resultado y supercuota | HU-04, HU-05, HU-06, HU-25, HU-46, HU-52, HU-76, HU-87 |
 | `/gestion/mercados/{id}` | Mercados a largo plazo: candidatos y cuotas, dinero apostado a cada uno, cerrar, marcar o corregir el ganador y anular | HU-45 |
@@ -233,8 +242,8 @@ Con `DEMO_DATOS=true`, al arrancar se cargan una sola vez seis jugadores de ejem
 ## Base de datos y migraciones (Flyway)
 
 Las tablas se crean con los scripts SQL de `src/main/resources/db/migration`, que **Flyway** aplica en orden al arrancar. Hay una carpeta por base de datos:
-- `h2/`, la de tu ordenador: de `V1__esquema_inicial.sql` a `V17__seguimiento_y_ampliacion.sql`.
-- `postgresql/`, la del servidor: `V8__esquema_postgresql.sql` crea de golpe el esquema equivalente y desde ahí van los mismos scripts que en `h2/` (`V9__…`, `V10__…`, `V11__…`, `V12__…`, `V13__…`, `V14__…`, `V15__…`). Flyway apunta en la propia base de datos qué scripts ha aplicado ya, así que cada uno se ejecuta una sola vez y los datos existentes se conservan.
+- `h2/`, la de tu ordenador: de `V1__esquema_inicial.sql` a `V40__registro_solo_tras_confirmar_correo.sql`.
+- `postgresql/`, la del servidor: `V8__esquema_postgresql.sql` crea de golpe el esquema equivalente y desde ahí van los mismos scripts que en `h2/` (de `V9__…` a `V40__…`). Flyway apunta en la propia base de datos qué scripts ha aplicado ya, así que cada uno se ejecuta una sola vez y los datos existentes se conservan.
 
 **Si cambias una entidad** (añadir un campo, una tabla, un valor de un `enum`…):
 1. Crea un script nuevo con el número siguiente, por ejemplo `V11__descripcion_del_cambio.sql`, con el `alter table` o `create table` necesario, **en las dos carpetas** (`h2/` y `postgresql/`). La sintaxis puede cambiar un poco: H2 usa `enum (...)` y PostgreSQL `varchar` con `check`.

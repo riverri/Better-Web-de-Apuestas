@@ -1,21 +1,21 @@
 # Sprint 5 · 18/11 – 01/12
 
-> Acta del sprint, en curso. Ya está apuntado lo que se ha hecho; el resto lo rellena el equipo. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-5.md`: para cambiarla, edita ese archivo.
+> Acta del sprint, que terminó el 01/12. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-5.md`: para cambiarla, edita ese archivo.
 
 ## Sprint Planning (19/11):
 
-- **Asistentes:** Carlos Jurado, Carlos Martín-Salas, Jaime Martín , David Ortega, Jing Li
+- **Asistentes:** Carlos Jurado, Carlos Martín-Salas, Jaime Martín, David Ortega, Jing Li
 - **Sprint Goal:** Terminar las ampliaciones y diseñar más para dar oportunidades a todos los miembros del equipo.
-- **Capacidad del equipo (horas):**
+- **Capacidad del equipo (horas):** no se apuntó.
 - **Acciones de la retrospectiva anterior que se incluyen:** las tres del [Sprint 4](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-4.md): más conciencia del uso de la IA (que otro integrante revise lo que se sube), mejorar la comunicación y avisar de los cambios que se hacen en el repositorio.
 
 
-Los objetivos principales de este Sprint es terminar con las HU de las ampliaciones anteriores (HU55 - HU62 y HU74 - HU84). Además vamos a desarrollar e implementar nuevas funcionalidades que se detallarán en el Sprint Backlog para dar la oportunidad a todos los miembros de participar equitativamente en el desarrollo del proyecto. Además se seguirá trabajando en las mejoras propuestas en anteriores Sprints, además de minimizar los riesgos detectados en la gestión de riesgos y el plan RSGR.  Por último, se realizaran "auditorías" al grupo que desarrolla la app de RENFE y al grupo del plan de estudios, al mismo tiempo que nos realizaran "auditorías" otros dos grupos. Toda la documentación relativa a estos dos procesos será añadida a una nueva carpeta de la carpeta principal docs.
+Los objetivos principales de este Sprint es terminar con las HU de las ampliaciones anteriores (HU55 - HU62 y HU74 - HU84). Además vamos a desarrollar e implementar nuevas funcionalidades que se detallarán en el Sprint Backlog para dar la oportunidad a todos los miembros de participar equitativamente en el desarrollo del proyecto. Además se seguirá trabajando en las mejoras propuestas en anteriores Sprints, además de minimizar los riesgos detectados en la gestión de riesgos y el plan RSGR.  Por último, se realizarán "auditorías" al grupo que desarrolla la app de RENFE y al grupo del plan de estudios, al mismo tiempo que nos realizarán "auditorías" otros dos grupos. Toda la documentación relativa a estos dos procesos será añadida a una nueva carpeta de la carpeta principal docs.
 
 **NOTA**: Aunque en un primer momento se planificaron 6 Sprints por temas de tiempo y exámenes es posible que este sea el último Sprint que se desarrolle, se confirmará este detalle en el Sprint Review.
 
 ## Sprint Backlog
-> **Cómo se estimó:** en horas con IA por historia, sacadas de la estimación de cada ficha ([historias de usuario](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/historias-de-usuario.md#estimación)), en lugar de horas por tarea como en los Sprints 3 y 4. Las historias que se adelantaron del Sprint 6 (HU-105 a HU-107 y HU-111 a HU-113) se estimaron después de integrarlas, el 30/11, y las depuraciones no se estimaron. Las horas reales no se apuntaron, así que este sprint no se puede comparar con lo estimado. Ver la [reflexión sobre las estimaciones](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/scrum/metricas.md#reflexión-sobre-las-estimaciones).
+> **Cómo se estimó:** en horas con IA por historia, sacadas de la estimación de cada ficha ([historias de usuario](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/requisitos/historias-de-usuario.md#estimación)), en lugar de horas por tarea como en los Sprints 3 y 4. Las historias que se adelantaron del Sprint 6 (HU-105 a HU-107 y HU-111 a HU-113) se estimaron después de integrarlas, el 30/11, y las depuraciones no se estimaron. Las horas reales solo se apuntaron en diez historias (HU-51, HU-75, HU-105 a HU-107, HU-111 a HU-113, HU-115 y HU-116) y en las cuatro tareas del final de la tabla, así que este sprint solo se puede comparar con lo estimado en esas filas. Ver la [reflexión sobre las estimaciones](https://github.com/riverri/Better-Web-de-Apuestas/blob/main/docs/scrum/metricas.md#reflexión-sobre-las-estimaciones).
 
 | Historia o tarea | Horas reales | Horas estimadas |
 |---|---|---|
@@ -31,7 +31,7 @@ Los objetivos principales de este Sprint es terminar con las HU de las ampliacio
 | Mejora del aspecto de la web: cabecera en una fila, saldo siempre visible en el móvil, página de apostar en dos columnas y el mismo ancho en toda la web ([#115](https://github.com/riverri/IS1/pull/115), [#116](https://github.com/riverri/IS1/pull/116)) | — | — |
 | Accesibilidad: HU-97 a HU-101 (teclado, lector de pantalla, contraste y ampliar, no solo color y menos movimiento), fila 57 ([#120](https://github.com/riverri/IS1/pull/120)) | — | 14,4h |
 | HU-51: Ligas Privadas. Se ha corregido y extendido las funcionalidades que abarcan esta HU | 2h | 5h |
-| HU-75: Cobrar antes de tiempo (cash-out). Se ha hecho visible en la pagina web y se han ampliado las funcionalidades que cubren esta HU. | 1,5h | 5,5h |
+| HU-75: Cobrar antes de tiempo (cash-out). Se ha hecho visible en la página web y se han ampliado las funcionalidades que cubren esta HU. | 1,5h | 5,5h |
 | HU-105: Bloquear a un amigo en un partido o selección | 0,5h | 4h |
 | HU-106: Bloquear a toda la liga en un partido o selección | 0,5h | 4h |
 | HU-107: Aplicar y caducar los bloqueos de la liga | 1h | 5h |
@@ -57,7 +57,7 @@ Los objetivos principales de este Sprint es terminar con las HU de las ampliacio
 
 Las horas estimadas son las «horas con IA» de cada historia en [historias-de-usuario.md](../../requisitos/historias-de-usuario.md). Las horas reales solo se apuntaron en diez historias (HU-51, HU-75, HU-105 a HU-107, HU-111 a HU-113, HU-115 y HU-116) y en las tareas de revisión del final de la tabla; en las demás no se apuntaron durante el sprint y se quedan como no registradas («—»). Las depuraciones y mejoras no se estimaron antes de hacerlas.
 
-**Hecho hasta ahora:** las dieciséis historias (HU-86 a HU-92, HU-94 a HU-101 y HU-114) están integradas en `main`, con sus 41 criterios de aceptación cubiertos por pruebas automáticas ([trazabilidad](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md)). La fusión de las historias propuestas con `historias-de-usuario.md`, que el acta del Sprint 4 dejaba para este sprint, también está hecha ([#107](https://github.com/riverri/IS1/pull/107)).
+**Hecho en el sprint:** las dieciséis historias (HU-86 a HU-92, HU-94 a HU-101 y HU-114) están integradas en `main`, con sus 41 criterios de aceptación cubiertos por pruebas automáticas ([trazabilidad](https://github.com/riverri/IS1/blob/main/docs/requisitos/trazabilidad.md)). La fusión de las historias propuestas con `historias-de-usuario.md`, que el acta del Sprint 4 dejaba para este sprint, también está hecha ([#107](https://github.com/riverri/IS1/pull/107)).
 
 ## Sprint Review (28/11)
 - **Historias completadas:** En este Sprint se realizaron 24 HU (79 puntos), que son más que las 16 HU planificadas porque se adelantaron 8 del Sprint 6 (HU-105 a HU-107, HU-111 a HU-113, HU-115 y HU-116). Además entraron en `main` 13 HU que se programaron en ramas en sprints anteriores y cuentan en ellos: 8 del Sprint 3 (HU-55 a HU-62) y 5 del Sprint 4 (HU-74, HU-75 y HU-81 a HU-83). Antes se contaban 30; HU-102 a HU-104 y HU-108 a HU-110 se descartaron el 07/12 por duplicadas
@@ -71,18 +71,19 @@ Como ya ha sido mencionado en el Sprint Planning el equipo contaba con un Sprint
 ### Seguimiento de las acciones del Sprint 4
 | Acción | ¿Se cumplió? |
 |---|---|
-| Notificar de los cambios al resto del grupo | Sí, gracias al grafo en línea, a la creación de issues y a las actualizaciones via mensajes de texto se cree que el equipo ha logrado tener una buena comunicación y noción de lo que ocurría en el proyecto |
+| Notificar de los cambios al resto del grupo | Sí, gracias al grafo en línea, a la creación de issues y a las actualizaciones vía mensajes de texto se cree que el equipo ha logrado tener una buena comunicación y noción de lo que ocurría en el proyecto |
 | Consciencia del uso de la IA | No se ha llegado a tener una idea precisa de las tareas realizadas por la IA sin embargo se ha reducido el número de commits realizados por la IA sin revisión humana y se ha procurado que todos los nuevos cambios hayan sido confirmados por un humano aunque eso no corrige el problema general |
+
 ### Seguimiento de riesgos
 | Riesgo | Cambio | Por qué | Acción |
 |---|---|---|---|
 | R08 · Conflictos al integrar cambios | Se materializó | El 21/11 se fusionaron cinco PR en un orden distinto del previsto: el baccarat no llegó a `main` y su migración quedó detrás de otra ya aplicada (ver abajo, I-01 en [Revisión de fallos](../../wiki/Revisión-de-fallos.md#al-integrar)) | Un PR cada vez, sin PR apilados, y el número de migración se revisa justo antes de fusionar |
 
-**Nota:** El resto de cambios en los riesgos y sus variaciones fueron anotados en la nueva versión de la gestión de riesgos como fue sugerido por los grupos que nos realizaron las pertinentes RFTs, este riego se deja notado aquí pues es especialmente relevante para desarrollo del proyecto pues refleja un riesgo que se hizo real. Este se detallará en la siguiente sección
+**Nota:** El resto de cambios en los riesgos y sus variaciones fueron anotados en la nueva versión de la gestión de riesgos como fue sugerido por los grupos que nos realizaron las pertinentes RTF, este riesgo se deja anotado aquí pues es especialmente relevante para el desarrollo del proyecto pues refleja un riesgo que se hizo real. Este se detallará en la siguiente sección
 
 ### Qué fue bien y qué mejorar (Desorden de los Pull Requests)
 
-**Mejorar: PR fusionados en desorden (21/11).** Quedaban cinco PR de código listos: el arreglo del cash-out (#138), la liga fantasy (#133, migración V27), la vuelta del casino (#125), el baccarat (#132, migración V26) y los anuncios y movimientos (#131). El orden previsto era casino → baccarat → fantasy, pero se fusionaron en otro orden debido a un despiste por pate de uno de los miembros :
+**Mejorar: PR fusionados en desorden (21/11).** Quedaban cinco PR de código listos: el arreglo del cash-out (#138), la liga fantasy (#133, migración V27), la vuelta del casino (#125), el baccarat (#132, migración V26) y los anuncios y movimientos (#131). El orden previsto era casino → baccarat → fantasy, pero se fusionaron en otro orden debido a un despiste por parte de uno de los miembros:
 
 1. **Migraciones fuera de orden.** La fantasy (V27) entró antes que el baccarat (V26). Flyway no aplica una migración con número menor que la última que ya tiene la base de datos, así que al fusionar el baccarat la base de datos de Render no habría arrancado.
 2. **PR apilado fusionado en la rama equivocada.** El baccarat se hizo encima de la rama del casino porque lo necesita, así que su PR apuntaba a `codigo/vuelve-casino` y no a `main`. Se fusionó 21 segundos después que el casino, antes de que GitHub cambiara su base a `main`. El baccarat acabó en la rama del casino, que ya estaba fusionada, y `main` se quedó sin él, aunque GitHub mostraba el PR como fusionado.

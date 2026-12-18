@@ -1,9 +1,9 @@
 # Sprint 4 · 04/11 – 17/11
 
-> Acta del sprint, en curso. Lo que sale del repositorio está rellenado; lo que pasa en las reuniones lo completa el equipo. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-4.md`: para cambiarla, edita ese archivo.
+> Acta del sprint, que terminó el 17/11. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-4.md`: para cambiarla, edita ese archivo.
 
 ## Sprint Planning (05/11)
-- **Sprint Goal:** Nuestro principal objetico es que `main` no tenga los fallos encontrados en la revisión de código y que la primera parte de la ampliación quede escrita y lista para que el Product Owner decida qué entra. Se amplía el Product Backlog con las nuevas historias de usuario (de HU-74 hasta HU-84) provisionalmente en un archivo. Además se desarrollan algunas de las ampliaciones del proyecto ya redactadas en concreto nos centraremos en el desarrollo de las historias de la HU-63 a la HU-73. Referidas al mercado de valores y a la cartera de criptomonedas ficticia.
+- **Sprint Goal:** Nuestro principal objetivo es que `main` no tenga los fallos encontrados en la revisión de código y que la primera parte de la ampliación quede escrita y lista para que el Product Owner decida qué entra. Se amplía el Product Backlog con las nuevas historias de usuario (de HU-74 hasta HU-84) provisionalmente en un archivo. Además se desarrollan algunas de las ampliaciones del proyecto ya redactadas en concreto nos centraremos en el desarrollo de las historias de la HU-63 a la HU-73. Referidas al mercado de valores y a la cartera de criptomonedas ficticia.
 
 - **Acciones de la retrospectiva anterior que se incluyen:** las cuatro del [Sprint 3](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-3.md): revisión de cada pull request, issues con horas, seguimiento de riesgos en el acta y primer simulacro de defensa (presentaciones en el aula).
 
@@ -14,11 +14,11 @@ Se recopila en la siguiente tabla nuestras previsiones para este Sprint:
 
 | Historia o tarea | Horas Reales | Horas estimadas |
 |---|---|---|
-| Desarrollo de las historias HU-63 a HU-68 (mercados de prediccion y valores) | 10h | 8h |
-| Desarrollo de las historias HU-68 a HU-73 (cartera de criptomonedas ficticia) | 8h | 8h |
+| Desarrollo de las historias HU-63 a HU-68 (mercados de predicción y valores) | 10h | 8h |
+| Desarrollo de las historias HU-69 a HU-73 (cartera de criptomonedas ficticia) | 8h | 8h |
 | Revisión del código de `main`: un arreglo con su prueba por cada fallo encontrado | 3h | 3h | 
-| Integrar en orden las ramas de la ampliación ([#89](https://github.com/riverri/IS1/pull/89) a [#90](https://github.com/riverri/IS1/pull/90)) | 2h | 1h |
-| Diseño de HU para las nuevas ampliaciones (Hu-74 a HU-84) | 3 | 4h |
+| Integrar en orden las ramas de la ampliación ([#86](https://github.com/riverri/IS1/pull/86) a [#90](https://github.com/riverri/IS1/pull/90)) | 2h | 1h |
+| Diseño de HU para las nuevas ampliaciones (HU-74 a HU-84) | 3h | 4h |
 | Grafo del equipo para seguir el Sprint Backlog ([decisión 0003](https://github.com/riverri/IS1/blob/main/docs/decisiones/0003-seguimiento-en-el-grafo.md)) | 5,5h | 1h | 
 | Revisión de la documentación frente a la teoría de la asignatura | 3h | 3h | 
 | HU-85 (desde el 27/11, requisito no funcional RNF-01): tiempo de carga mínimo y keep-alive para que Render no apague la web ([#102](https://github.com/riverri/IS1/pull/102)) | 0,2h | 3h |
@@ -27,18 +27,18 @@ Se recopila en la siguiente tabla nuestras previsiones para este Sprint:
  
 Las horas reales de las dos últimas filas salen de las horas de Git: del encargo a la fusión del PR (#102, 15/11, de 14:38 a 14:47) y de #103 y #104 (de 14:47 a 15:23).
 
-Las historias HU-74 a HU-84 están en [historias-ampliacion-propuestas.md](https://github.com/riverri/IS1/blob/main/docs/requisitos/historias-ampliacion-propuestas.md#sprint-4-hu-74-a-hu-84). Son una propuesta: no se empieza su desarrollo hasta que el Product Owner las apruebe y otro miembro del equipo lo revise. Queda pendiente de hacer la fusión del archivo original con el de las nuevas propuestas en el siguiente Spint (Sprint 5) ya que se ha decido exponer las nuevas propuestas al Product Owner en la presentación final del Sprint.
+Las historias HU-74 a HU-84 están en `historias-ampliacion-propuestas.md` (ese archivo se borró el 16/11, al pasarlas a [historias-de-usuario.md](https://github.com/riverri/IS1/blob/main/docs/requisitos/historias-de-usuario.md) en [#107](https://github.com/riverri/IS1/pull/107)). Son una propuesta: no se empieza su desarrollo hasta que el Product Owner las apruebe y otro miembro del equipo lo revise. Queda pendiente de hacer la fusión del archivo original con el de las nuevas propuestas en el siguiente Sprint (Sprint 5) ya que se ha decidido exponer las nuevas propuestas al Product Owner en la presentación final del Sprint.
 
 
 ## Daily scrums
-Por el chat del grupo, los días que se trabaja en el proyecto ([proceso](https://github.com/riverri/IS1/blob/main/docs/scrum/proceso.md)). Se abandona la idea de la línea por persona: qué hice, qué haré y qué me bloquea, y se enfoca a una manera más práctica donde los integrantes del grupo detallan los cambios que se van haciendo al proyecto, así como ideas, avances, problemas, dudas y conflictos técnicos. Se mantendrá está tónica durante los siguientes Sprints.
+Por el chat del grupo, los días que se trabaja en el proyecto ([proceso](https://github.com/riverri/IS1/blob/main/docs/scrum/proceso.md)). Se abandona la idea de la línea por persona: qué hice, qué haré y qué me bloquea, y se enfoca a una manera más práctica donde los integrantes del grupo detallan los cambios que se van haciendo al proyecto, así como ideas, avances, problemas, dudas y conflictos técnicos. Se mantendrá esta tónica durante los siguientes Sprints.
 
 ## Sprint Review 
 **Historias programadas en este sprint que entraron en `main` en el Sprint 5:** HU-74 (baccarat) y HU-81 a HU-83 (liga fantasy), de David, y HU-75 (cash-out). Suman 25 puntos y se cuentan en este sprint ([métricas](https://github.com/riverri/IS1/blob/main/docs/scrum/metricas.md#historias-programadas-en-ramas)).
 
-Se han alcanzado los objetivos planeados en el Sprint Planning haciendo hincapié en las facetas detectadas en anteriores Sprints como mejorables. En concreto se ha realizado una revisión de los riesgos decidiendo si ha cambiado su posible impacto sobre el proyecto y se han actualizado los medios de comunicación entre los miembros del proyecto ya que los propuestos en un primer lugar se han considerado ineficientes. Por último, se ha decido poner y dedicar más tiempo a la preparación de la presentación ya que es cuando podemos exponerle al Product Owner nuestro progreso y que él nos de el feedback necesario para el correcto desarrollo del mismo.
+Se han alcanzado los objetivos planeados en el Sprint Planning haciendo hincapié en las facetas detectadas en anteriores Sprints como mejorables. En concreto se ha realizado una revisión de los riesgos decidiendo si ha cambiado su posible impacto sobre el proyecto y se han actualizado los medios de comunicación entre los miembros del proyecto ya que los propuestos en un primer lugar se han considerado ineficientes. Por último, se ha decidido poner y dedicar más tiempo a la preparación de la presentación ya que es cuando podemos exponerle al Product Owner nuestro progreso y que él nos dé el feedback necesario para el correcto desarrollo del mismo.
 
-## Sprint Retrospective (_fecha_)
+## Sprint Retrospective
 Se ha llegado a la conclusión de que en líneas generales el progreso realizado en este Sprint ha sido satisfactorio, se ha cumplido con todas las expectativas y se ha realizado todo lo planeado intentando cumplir con los requisitos de mejora en los Sprints anteriores. Además hemos conseguido mejorar la comunicación y coordinación del equipo gracias a la implementación del grafo y a dar mayor prioridad a hablar y exponer nuestras ideas/problemas por el grupo de Whatsapp ya que al hacer daily scrums presenciales muchas veces alguno de los miembros no podía acudir y luego no tenía información de lo debatido en los dailies. Por último hemos notado todos un cambio en la manera de realizar las cosas ya que ahora trabajamos con una mayor coordinación y mucho más conscientes de lo que hacemos. 
 
 ### Seguimiento de las acciones del Sprint 3
@@ -56,10 +56,11 @@ Según el [plan RSGR](https://github.com/riverri/IS1/wiki/Gesti%C3%B3n-de-riesgo
 |---|---|---|---|
 | R21 - Perder la noción de lo que desarrolla la IA | Sube | En este sprint se han programado con IA 11 historias nuevas, unas 4.500 líneas | No se suben sin la revisión de otro miembro que sepa explicarlas |
 | R01 - Participación desigual | Sube | Hasta ahora, todo el trabajo del sprint lo han realizado 2 o 3 personas| Repartir entre los cinco la revisión de los pull requests de código |
-| R16 - Algo que el Product Owner no conoce | Sube | Se han decido crear HU de nuevas ampliaciones sin consultar al Product Owner | Enseñárselas en la review del 17/11; si alguna no la acepta, se quita o se cambia |
+| R16 - Algo que el Product Owner no conoce | Sube | Se han decidido crear HU de nuevas ampliaciones sin consultar al Product Owner | Enseñárselas en la review del 17/11; si alguna no la acepta, se quita o se cambia |
 | R10 - Directo y cash-out difíciles | Baja | El cash-out (HU-75) se ha decidido programarlo sin apuestas en directo | — |
 | R06 - Documentación que no refleja la realidad | Baja | Se han corregido las actas y las cifras que no cuadraban | Mantener el acta al día en cada daily |
-| R03 - Planificación poco realista| Baja | Se ha realizado una planificación más centrada en las horas de trabajo que se ha cumplido | Continuar con la 
+| R03 - Planificación poco realista| Baja | Se ha realizado una planificación más centrada en las horas de trabajo que se ha cumplido | Continuar con la… |
+
 ### Qué fue bien y qué mejorar
 
 > *Redactado el 27/11 a partir de lo que recoge esta acta; el equipo puede completarlo.*

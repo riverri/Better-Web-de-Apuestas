@@ -20,7 +20,7 @@ Columna **Estado**: en qué iteración del [Sprint 1](sprints/sprint-1.md) se hi
 
 **Épicas:** las filas 1 y 2 se estimaron en 1–2 y 2 sprints: no caben en un sprint, así que son **épicas** y no cumplen la S (pequeña) de INVEST. Se hicieron como una sola historia cada una (HU-01 y HU-21, de 8 puntos) repartida en varias iteraciones del Sprint 1; según la teoría, había que dividirlas en historias más pequeñas antes de planificarlas.
 
-**Resumen:** 34 de 60 filas hechas (la 59, HU-54, se añadió el 27/11: estaba hecha desde el Sprint 3 sin fila propia); la 39 a la 41, la 43 a la 45 y la 47, integradas en `main` (falta que el Product Owner las acepte en la review del [Sprint 4](sprints/sprint-4.md)); la 36 a la 38 (Sprint 3) y la 42 y la 46 (Sprint 4), hechas en ramas e integradas en `main` el 21/11; la 48 a la 57, del [Sprint 5](sprints/sprint-5.md), también integradas; la 60 (HU-115 y HU-116), integrada el 22/11 y añadida al backlog el 27/11; la 58 se descartó el 27/11, y las 25 y 26 están descartadas (Won't).
+**Resumen:** 34 de 60 filas hechas (la 59, HU-54, se añadió el 27/11: estaba hecha desde el Sprint 3 sin fila propia); la 39 a la 41, la 43 a la 45 y la 47, integradas en `main` en el [Sprint 4](sprints/sprint-4.md) (el Product Owner no las ha aceptado en ninguna review); la 36 a la 38 (Sprint 3) y la 42 y la 46 (Sprint 4), hechas en ramas e integradas en `main` el 21/11; la 48 a la 57, del [Sprint 5](sprints/sprint-5.md), también integradas; la 60 (HU-115 y HU-116), integrada el 22/11 y añadida al backlog el 27/11; la 58 se descartó el 27/11, y las 25 y 26 están descartadas (Won't).
 
 | Orden | Elemento | Estimación | Puntos | Valor | MoSCoW | MVP | Estado |
 |---:|---|---|---|---|:-:|:-:|---|

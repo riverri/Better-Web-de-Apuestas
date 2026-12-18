@@ -126,7 +126,7 @@ flowchart TB
     seguridad["Spring Security<br/>login, roles USUARIO / CREADOR"]
     api["API football-data.org"]
     coingecko["API CoinGecko"]
-    programada["Tareas programadas<br/>sincronización cada 30 min, precios,<br/>alertas, resumen semanal, keep-alive"]
+    programada["Tareas programadas<br/>sincronización cada 30 min, plantillas cada día,<br/>precios, alertas, resumen semanal, manos de blackjack<br/>abandonadas, registros caducados, keep-alive"]
     cache["Cachés de consultas<br/>ranking, fantasy… (se vacían al cambiar las entidades)"]
 
     navegador -->|HTTP| seguridad --> controladores
@@ -147,7 +147,7 @@ flowchart TB
 | `equipos` | Competiciones, equipos, deportes y forma |
 | `eventos` | Eventos, catálogo, ficha de equipo y cara a cara |
 | `cuotas` | Algoritmo de cuotas (calidad, forma y volumen), otros tipos de apuesta e historial de cuotas |
-| `apuesta` | Apuestas, selecciones, boleto, resolución, cash-out, supercuotas, límites, juego responsable, ranking, logros, riesgo y cuentas de la casa, correos y exportación |
+| `apuesta` | Apuestas, selecciones, boleto, resolución, cash-out, supercuotas, límites, juego responsable, ranking, logros, riesgo y cuentas de la casa, correos, exportación y registro de tareas programadas |
 | `ligas` | Ligas privadas y públicas, clasificación, retos 1 contra 1 y bloqueos |
 | `casino` | Ruleta, blackjack y baccarat, con su configuración |
 | `anuncios` | Anuncios de otras secciones y sus clics |
@@ -209,6 +209,7 @@ classDiagram
     class Anuncio {
         -String titulo
         -String texto
+        -String icono
         -String destino
         -Set~Ubicacion~ ubicaciones
         -int prioridad
@@ -235,6 +236,7 @@ classDiagram
         -String apuesta
         -String resultado
         -String estadoJuego
+        -LocalDateTime fecha
         +getBalance() BigDecimal
     }
 
@@ -267,6 +269,7 @@ classDiagram
     class MercadoPrediccion {
         -long version
         -String pregunta
+        -String descripcion
         -LocalDateTime cierre
         -EstadoPrediccion estado
         -Lado resultado
@@ -274,8 +277,10 @@ classDiagram
         -BigDecimal comision
         -BigDecimal qSi
         -BigDecimal qNo
+        -LocalDateTime creado
         +admiteOperaciones(ahora) bool
         +precio(lado) double
+        +getPerdidaMaxima() BigDecimal
     }
 
     class PosicionPrediccion {
@@ -293,6 +298,7 @@ classDiagram
         -BigDecimal importe
         -BigDecimal comision
         -BigDecimal precioSiDespues
+        -LocalDateTime fecha
     }
 
     class Lmsr {
@@ -309,6 +315,7 @@ classDiagram
         -String idApi
         -CategoriaCripto categoria
         -boolean activa
+        -int orden
         -BigDecimal precio
         -BigDecimal variacion24h
         -LocalDateTime actualizado
@@ -328,6 +335,18 @@ classDiagram
         -BigDecimal precio
         -BigDecimal importe
         -BigDecimal comision
+        -LocalDateTime fecha
+    }
+
+    class PrecioCripto {
+        -BigDecimal precio
+        -LocalDateTime fecha
+    }
+
+    class ConfiguracionCripto {
+        -boolean activo
+        -BigDecimal comision
+        -int minutosValidez
     }
 
     class FuentePrecios {
@@ -340,7 +359,7 @@ classDiagram
     class CasinoService {
         <<service>>
         +girarRuleta(email, tipo, numero, importe) Partida
-        +jugarBaccarat(email, apuesta, importe) Partida
+        +jugarBaccarat(email, apuesta, importe) JugadaBaccarat
         +empezarBlackjack(email, importe) Partida
         +pedir(email, id) Partida
         +plantarse(email, id) Partida
@@ -398,7 +417,7 @@ classDiagram
         +finalizarConMarcador(local, visitante)
         +suspender()
         +suspenderPorApi()
-        +reactivar()
+        +reactivar(ahora)
         +anular()
         +modificar(local, visitante, fecha, fase, ahora)
     }
@@ -415,9 +434,10 @@ classDiagram
         +anadir(evento, pronostico, cuota)
         +anadir(evento, especial, cuota)
         +anadir(candidato, cuota)
-        +resolver(evento, resultado)
-        +resolver(mercado, ganador)
-        +anular(evento)
+        +resolver(evento, resultado, ahora)
+        +resolver(mercado, ganador, ahora)
+        +anular(evento, ahora)
+        +anular(mercado, ahora)
         +cancelar(ahora)
         +cobrarAnticipado(importe, ahora)
         +cambiarImporte(nuevo, cuotas, ahora)
@@ -425,6 +445,7 @@ classDiagram
     }
 
     class Seleccion {
+        -long version
         -Resultado pronostico
         -Especial especial
         -BigDecimal cuota
@@ -459,6 +480,12 @@ classDiagram
         -BigDecimal alertaRiesgo
         +comprobarImporte(importe)
         +comprobarSelecciones(n)
+    }
+
+    class TareaRealizada {
+        -String nombre
+        -LocalDateTime ultima
+        +marcar(cuando)
     }
 
     class TokenRecuperacion {
@@ -551,6 +578,7 @@ classDiagram
     OperacionPrediccion "*" --> "1" MercadoPrediccion : en
     OperacionPrediccion "*" --> "1" Usuario : de
     MercadoPrediccion ..> Lmsr : precio
+    PrecioCripto "*" --> "1" Criptomoneda : histórico de
     PosicionCripto "*" --> "1" Criptomoneda : de
     PosicionCripto "*" --> "1" Usuario : de
     OperacionCripto "*" --> "1" Criptomoneda : de
@@ -581,7 +609,7 @@ classDiagram
     Boleto ..> Apuesta : al confirmar crea
 ```
 
-**Enumerados:** `Posicion` (PORTERO, DEFENSA, CENTROCAMPISTA, DELANTERO), `Deporte` (FUTBOL, BALONCESTO, TENIS, AUTOMOVILISMO, MOTOCICLISMO), `Forma` (MUY_MALA … MUY_BUENA), `Rol` (USUARIO, CREADOR), `Resultado` (LOCAL, EMPATE, VISITANTE), `Especial` (doble oportunidad, goles y ambos marcan), `EstadoEvento`, `EstadoApuesta` (ACTIVA, GANADA, PERDIDA, ANULADA, CANCELADA, COBRADA), `EstadoSeleccion`, `EstadoMercado`, `TipoJuego` (RULETA, BLACKJACK, BACCARAT), `EstadoPartida`, `EstadoReto`, `EstadoQuiniela`, `Ubicacion` (secciones donde sale un anuncio y a las que lleva) y `TipoMovimiento` (uno por cada forma de mover el saldo: bienvenida, recarga, apuesta, subida de importe, premio, devolución, corrección, cobro anticipado, casino, predicción, cripto, quiniela, reto, bloqueo de liga, baja y saldo inicial).
+**Enumerados:** `Posicion` (PORTERO, DEFENSA, CENTROCAMPISTA, DELANTERO), `Deporte` (FUTBOL, BALONCESTO, TENIS, AUTOMOVILISMO, MOTOCICLISMO), `Forma` (MUY_MALA … MUY_BUENA), `Rol` (USUARIO, CREADOR), `Resultado` (LOCAL, EMPATE, VISITANTE), `Especial` (doble oportunidad, goles y ambos marcan), `EstadoEvento`, `EstadoApuesta` (ACTIVA, GANADA, PERDIDA, ANULADA, CANCELADA, COBRADA), `EstadoSeleccion`, `EstadoMercado`, `TipoJuego` del casino (RULETA, BLACKJACK, BACCARAT), `ApuestaRuleta`, `ApuestaBaccarat` (JUGADOR, BANCA, EMPATE), `PagoBlackjack` (TRES_A_DOS, SEIS_A_CINCO), `EstadoPartida` (EN_CURSO, TERMINADA), `EstadoPrediccion`, `Lado` (SI, NO), `CategoriaCripto` (MEMECOIN, REFERENCIA), `EstadoReto`, `EstadoQuiniela`, `CriterioRanking` (SALDO, GANANCIAS, ACIERTOS), el `TipoJuego` del ranking por juego (DEPORTES, PREDICCIONES, CRIPTO, MEMECOINS, QUINIELA; está en `apuesta` y no es el del casino), `Ubicacion` (secciones donde sale un anuncio y a las que lleva) y `TipoMovimiento` (uno por cada forma de mover el saldo: bienvenida, recarga, apuesta, subida de importe, premio, devolución, corrección, cobro anticipado, casino, predicción, cripto, quiniela, reto, bloqueo de liga, baja y saldo inicial).
 
 **Decisiones de diseño:**
 - **Una apuesta simple es una combinada de una sola selección,** así hay una única forma de guardar, pagar y mostrar las apuestas.
@@ -593,10 +621,11 @@ classDiagram
 - **El saldo solo cambia en `Usuario.mover`, que apunta cada cambio en el libro de movimientos (HU-55):** así ningún camino puede mover el saldo sin dejar rastro, y el último saldo resultante coincide siempre con el saldo.
 - **El precio de los mercados de predicción lo pone un LMSR:** siempre hay contrapartida, los precios están entre 0 y 1 y suman 1, y la casa pierde como mucho b · ln 2 por mercado. Son cuentas en `double`; el dinero se redondea a favor de la casa (comisión hacia arriba, pagos hacia abajo). Se llama `MercadoPrediccion` para no confundirlo con el `Mercado` a largo plazo.
 - **En las criptomonedas solo el precio es real:** se descarga de CoinGecko (`FuentePrecios`, que las pruebas sustituyen por una falsa) y 1 monedita = 1 €. La casa hace de contrapartida, como en el casino. Un precio solo sirve unos minutos y se comprueba que no haya cambiado al confirmar, para que nadie compre sabiendo ya que ha subido. La llamada a la API va fuera de la transacción. La cantidad se redondea hacia abajo y la comisión hacia arriba. Lo comprado cuenta en el juego responsable, pero la cartera no cuenta en el ranking (que mira el saldo).
-- **El casino es un módulo de juego genérico ligero:** `Partida` guarda lo común (quién, cuánto, cómo acabó) y `CasinoService` hace el cobro, el pago, los límites y el juego responsable una sola vez; cada juego solo aporta sus reglas (`ApuestaRuleta`, `ManoBlackjack`). El azar lo decide el servidor y la mano de blackjack se guarda en la partida, nunca en el navegador.
+- **El casino es un módulo de juego genérico ligero:** `Partida` guarda lo común (quién, cuánto, cómo acabó) y `CasinoService` hace el cobro, el pago, los límites y el juego responsable una sola vez; cada juego solo aporta sus reglas (`ApuestaRuleta`, `ManoBlackjack`, `ManoBaccarat` con `ApuestaBaccarat`). El azar lo decide el servidor y la mano de blackjack se guarda en la partida, nunca en el navegador.
 - **Los anuncios son datos, no código:** el creador decide en Gestión qué se promociona y dónde; las plantillas solo pintan el que elige `AnunciosAdvice` en la cabecera común, y el azar (`RandomGenerator`) se inyecta como el reloj.
 - **El cobro anticipado (cash-out) cierra la apuesta entera en el estado COBRADA:** se abona la oferta una sola vez y se guarda la fecha. Para calcular la oferta no cuenta el volumen del propio jugador en esos eventos, así nadie puede mover su propia oferta con otras apuestas (#134).
 - **Las cuentas nuevas no existen hasta confirmar el correo:** el registro queda en `RegistroPendiente` y solo al abrir el enlace se crea el `Usuario`. Cambiar el correo sigue el mismo camino con `CambioCorreoPendiente`.
+- **`Limites`, `ConfiguracionCasino` y `ConfiguracionCripto` son tablas de una sola fila** que el creador cambia en Gestión. `TareaRealizada` apunta cuándo se hizo por última vez cada tarea programada (el resumen semanal), para no repetirla ni perderla si la aplicación estaba parada.
 - **Eliminar una cuenta la anonimiza en lugar de borrarla:** desaparecen el email, el nombre y los avisos, pero la fila se conserva para que las apuestas ya hechas sigan cuadrando.
 
 ### Juegos entre jugadores y seguimiento
@@ -619,6 +648,7 @@ classDiagram
         -BigDecimal importeMaximo
         -LocalDateTime hasta
         -LocalDateTime creada
+        +isVigente(ahora) bool
     }
 
     class CuotaHistorica {
@@ -636,6 +666,7 @@ classDiagram
         -EstadoReto estado
         -LocalDateTime creado
         +getBote() BigDecimal
+        +esDe(usuario) bool
         +rival(usuario) Usuario
     }
 
@@ -653,11 +684,13 @@ classDiagram
         -EstadoQuiniela estado
         -LocalDateTime creada
         +admiteBoletos(ahora) bool
+        +isListaParaRepartir() bool
         +bote(pagado) BigDecimal
     }
 
     class PartidoQuiniela {
         -int orden
+        +acierta(pronostico) bool
     }
 
     class BoletoQuiniela {
@@ -684,6 +717,7 @@ classDiagram
         -BigDecimal precio
         -LocalDateTime desde
         -LocalDateTime hasta
+        +cuenta(partido) bool
     }
 
     class AlertaCuota {
@@ -705,7 +739,7 @@ classDiagram
     BloqueoLiga "*" --> "1" Usuario : creador
     BloqueoLiga "*" --> "0..1" Usuario : objetivo (nadie = toda la liga)
     BloqueoLiga "*" --> "1" Evento : en el partido
-    Quiniela "1" *-- "*" PartidoQuiniela : partidos
+    Quiniela "1" *-- "3..15" PartidoQuiniela : partidos
     PartidoQuiniela "*" --> "1" Evento
     BoletoQuiniela "*" --> "1" Quiniela : en
     BoletoQuiniela "*" --> "1" Usuario : de
@@ -722,7 +756,8 @@ classDiagram
 - **Un fichaje fantasy guarda desde y hasta cuándo** estuvo el jugador en el equipo, así los puntos de cada jornada se cuentan solo para quien lo tenía entonces. Guarda también el nombre, la posición y el club, por si el jugador desaparece de la plantilla en la API.
 - **Un reto guarda el dinero de los dos** hasta que se resuelve el partido: se lo lleva quien acierta y, si el partido se anula o nadie acierta, se devuelve a cada uno lo que puso.
 - **Una quiniela reparte el bote** (lo pagado por los boletos menos la comisión) a partes iguales entre los boletos con más aciertos cuando se han jugado todos sus partidos; si nadie acierta ninguno, se devuelve el precio de todos los boletos.
-- **Un bloqueo de liga sin objetivo afecta a toda la liga.** Su coste se apunta en las cuentas de la casa y se devuelve si se anula el partido.
+- **Un bloqueo de liga sin objetivo afecta a toda la liga.** El `alcance` dice qué se bloquea: el partido entero o uno de sus resultados. Su coste se apunta en las cuentas de la casa y se devuelve si se anula o se borra el partido.
+- **Una supercuota solo vale para apuestas simples al 1X2** de ese partido, hasta su fecha y con su propio importe máximo.
 
 ## 4. Estados
 
@@ -738,7 +773,8 @@ stateDiagram-v2
     FINALIZADO --> FINALIZADO : corregir resultado
     PROGRAMADO --> ANULADO : anular (se devuelve el importe)
     SUSPENDIDO --> ANULADO : anular
-    PROGRAMADO --> [*] : borrar (solo sin apuestas)
+    FINALIZADO --> ANULADO : anular (se borra el resultado y se recalculan las apuestas)
+    PROGRAMADO --> [*] : borrar (solo sin apuestas ni retos)
     FINALIZADO --> [*]
     ANULADO --> [*]
 ```
@@ -756,6 +792,9 @@ stateDiagram-v2
     ACTIVA --> COBRADA : cobro anticipado (cash-out)
     GANADA --> PERDIDA : corrección de resultado
     PERDIDA --> GANADA : corrección de resultado
+    GANADA --> ANULADA : se anula el evento ya resuelto
+    PERDIDA --> ANULADA : se anula el evento ya resuelto
+    PERDIDA --> ACTIVA : se anula o corrige la selección fallada y quedan otras pendientes
     GANADA --> [*]
     PERDIDA --> [*]
     ANULADA --> [*]
@@ -763,7 +802,7 @@ stateDiagram-v2
     COBRADA --> [*]
 ```
 
-Cada paso a GANADA, PERDIDA o ANULADA crea un aviso para el usuario (HU-37).
+Cada paso a GANADA, PERDIDA o ANULADA crea un aviso para el usuario (HU-37). CANCELADA y COBRADA son definitivas: los resultados y las correcciones posteriores ya no las tocan. El cobro anticipado solo existe para apuestas a partidos, no a largo plazo.
 
 ### Mercado a largo plazo
 
@@ -782,6 +821,8 @@ stateDiagram-v2
 
 Un mercado abierto deja de admitir apuestas al llegar su fecha de cierre aunque siga en ABIERTO.
 
+El **mercado de predicción** (`EstadoPrediccion`) tiene los mismos cuatro estados y las mismas transiciones: lo que se marca o se corrige es la respuesta (sí o no) en lugar del ganador, y al anularlo se devuelve a cada uno lo que puso menos lo que ya recuperó vendiendo.
+
 ### Reto 1 contra 1
 
 ```mermaid
@@ -789,7 +830,7 @@ stateDiagram-v2
     [*] --> PENDIENTE : retar (se cobra al retador)
     PENDIENTE --> ACEPTADO : el retado acepta (se le cobra)
     PENDIENTE --> RECHAZADO : rechazar o retirar (se devuelve al retador)
-    PENDIENTE --> DEVUELTO : el partido termina sin aceptar
+    PENDIENTE --> DEVUELTO : el partido termina sin aceptar / dejan de compartir liga
     ACEPTADO --> RESUELTO : uno acierta (se lleva el bote)
     ACEPTADO --> DEVUELTO : partido anulado o nadie acierta
     RESUELTO --> DEVUELTO : corrección de resultado
@@ -809,6 +850,10 @@ stateDiagram-v2
     REPARTIDA --> [*]
     ANULADA --> [*]
 ```
+
+Una quiniela abierta deja de admitir boletos en cuanto empieza, se suspende o se anula alguno de sus partidos, aunque siga en ABIERTA.
+
+Una **partida del casino** (`EstadoPartida`) solo tiene dos estados: la ruleta y el baccarat se crean ya en TERMINADA; el blackjack queda EN_CURSO mientras el jugador pide carta y pasa a TERMINADA al plantarse, doblar, pasarse o, si la deja abandonada, cuando la cierra la tarea programada.
 
 ## 5. Secuencia: apostar una combinada
 
@@ -832,8 +877,9 @@ sequenceDiagram
     AS->>L: comprobarSelecciones(n) y comprobarImporte(importe)
     loop cada selección
         AS->>AS: buscar el evento y comprobar que admite apuestas
-        AS->>CC: calcular(evento)
-        CC-->>AS: cuotas actuales
+        AS->>AS: comprobar que ningún bloqueo de liga se lo impide (HU-105)
+        AS->>CC: cuota(evento, pronóstico, especial)
+        CC-->>AS: cuota actual (o la supercuota vigente, en una simple al 1X2)
         AS->>A: anadir(evento, pronóstico, cuota)
     end
     alt alguna cuota distinta de la vista
@@ -843,10 +889,11 @@ sequenceDiagram
         BC-->>U: aviso "han cambiado las cuotas", confirmar de nuevo
     else cuotas iguales
         AS->>AS: juego responsable: sin pausa y dentro de los límites del usuario (HU-10)
-        AS->>US: cargar(importe)
+        AS->>US: cargar(importe, APUESTA, concepto, ahora)
         AS->>AR: save(apuesta)
         AS-->>BS: apuesta
-        BS->>BS: vaciar el boleto
+        BS-->>BC: apuesta
+        BC->>BS: vaciar(boleto)
         BC-->>U: redirige a Mis apuestas con la ganancia potencial
     end
 ```
@@ -865,26 +912,29 @@ sequenceDiagram
     participant U as Usuario (entidad)
     participant AV as AvisosApuestas
     participant NS as NotificacionService
+    participant RL as RetoService / BloqueoLigaService
 
     C->>RS: introducirResultado(eventoId, resultado) o introducirMarcador(eventoId, local, visitante)
     RS->>E: finalizar(resultado) o finalizarConMarcador(local, visitante)
     RS->>SR: findByEvento(evento)
     SR-->>RS: selecciones del evento
     loop cada selección
-        RS->>A: resolver(evento, resultado)
+        RS->>A: resolver(evento, resultado, ahora)
         A->>A: marcar la selección acertada, fallada o anulada (goles sin marcador) y recalcular el estado
         A->>U: ajustar(lo que debe cobrar − lo ya pagado)
-        RS->>AV: siCambia(apuesta, estado anterior)
+        RS->>AV: siCambia(apuesta, estado anterior, pagado anterior)
         opt ganada, perdida o anulada
             AV->>NS: avisar(usuario, tipo, texto)
         end
     end
+    RS-)RL: publica EventoResuelto(evento)
+    RL->>U: pagar o devolver los retos 1 contra 1 (y los bloqueos, si el partido se anula)
     RS-->>C: número de apuestas resueltas
 ```
 
 ## 7. Modelo de datos
 
-Tablas que crean las migraciones de `src/main/resources/db/migration`.
+Las 45 tablas que crean las migraciones de `src/main/resources/db/migration` (V1 a V40, con una carpeta para H2 y otra para PostgreSQL que dejan el mismo esquema). Corresponden a las 41 entidades JPA, más las tablas intermedias `equipo_competiciones`, `liga_miembro` y `anuncio_ubicacion` y la tabla `persistent_logins` de Spring Security.
 
 ```mermaid
 erDiagram
@@ -912,6 +962,7 @@ erDiagram
     EQUIPO ||--o{ EVENTO : "juega como local o visitante"
     EQUIPO }o--o{ COMPETICION : "equipo_competiciones"
     MERCADO ||--|{ CANDIDATO : tiene
+    CANDIDATO |o--o{ MERCADO : "ganador"
     EQUIPO |o--o{ CANDIDATO : "es"
     EQUIPO ||--o{ JUGADOR : "plantilla"
     USUARIO ||--o{ LIGA : crea
@@ -1066,6 +1117,7 @@ erDiagram
         bigint id PK
         bigint version
         varchar pregunta
+        varchar descripcion
         timestamp cierre
         varchar estado
         varchar resultado
@@ -1073,6 +1125,7 @@ erDiagram
         numeric comision
         numeric q_si
         numeric q_no
+        timestamp creado
     }
     POSICION_PREDICCION {
         bigint id PK
@@ -1097,9 +1150,9 @@ erDiagram
     }
     CRIPTOMONEDA {
         bigint id PK
-        varchar simbolo "único"
+        varchar simbolo UK
         varchar nombre
-        varchar id_api "id en CoinGecko"
+        varchar id_api UK "id en CoinGecko"
         varchar categoria
         boolean activa
         integer orden
@@ -1163,6 +1216,7 @@ erDiagram
         bigint id PK
         varchar titulo
         varchar texto
+        varchar icono
         varchar destino "sección de la web"
         integer prioridad
         boolean activo
@@ -1317,22 +1371,35 @@ erDiagram
         bigint usuario_id FK "único por usuario y equipo"
         bigint equipo_id FK
     }
+    TAREA_REALIZADA {
+        varchar nombre PK
+        timestamp ultima
+    }
+    PERSISTENT_LOGINS {
+        varchar series PK "un navegador recordado"
+        varchar username "email del usuario, sin clave ajena"
+        varchar token
+        timestamp last_used
+        timestamp created_at
+        varchar user_agent
+    }
 ```
 
-Hay además dos tablas sin relaciones: `tarea_realizada` (cuándo se hizo por última vez cada tarea programada, para no repetirla) y `persistent_logins` (los navegadores recordados de Spring Security, HU-115).
+`equipo_competiciones` (equipo_id, competiciones_id) es la tabla intermedia de la relación entre EQUIPO y COMPETICION. Hay tablas sin relaciones: las de una sola fila (`limites`, `configuracion_casino`, `configuracion_cripto`), `registro_pendiente`, `tarea_realizada` (cuándo se hizo por última vez cada tarea programada, para no repetirla) y `persistent_logins` (los navegadores recordados de Spring Security, HU-115, que se pueden cerrar uno a uno).
 
 ## 8. Despliegue y recorrido de una petición
 
-Cómo está publicada la aplicación (noviembre de 2026) y por qué capas pasa cada petición antes de llegar a un controlador. Los pasos para publicarla están en el [README](../../README.md#publicarla-en-internet-servidor-permanente-y-gratuito).
+Cómo está publicada la aplicación (diciembre de 2026) y por qué capas pasa cada petición antes de llegar a un controlador. Los pasos para publicarla están en el [README](../../README.md#publicarla-en-internet-servidor-permanente-y-gratuito).
 
 ```mermaid
 flowchart LR
     navegador["Navegador"]
-    uptime["UptimeRobot (opcional)<br/>vigila /ping"]
 
     subgraph github [GitHub]
-        repo["Repositorio riverri/IS1<br/>rama main"]
-        ci["GitHub Actions<br/>build · postgresql · mutacion · accesibilidad"]
+        repo["Repositorio riverri/Better-Web-de-Apuestas<br/>rama main"]
+        ci["GitHub Actions · CI<br/>build · postgresql · accesibilidad · mutacion"]
+        wiki["GitHub Actions · Wiki<br/>publica docs/wiki y estos diagramas"]
+        vigilancia["GitHub Actions · Vigilancia<br/>cada hora; si no responde, abre un issue"]
         dependabot["Dependabot<br/>un PR al mes por dependencia nueva"]
     end
 
@@ -1342,7 +1409,7 @@ flowchart LR
         seguridad["Spring Security<br/>sesión, roles, CSRF, cabeceras CSP"]
         limite["LimitePeticiones<br/>registro y recuperar: 10 cada 15 min por IP"]
         controladores["Controladores · servicios · repositorios"]
-        tareas["Tareas programadas<br/>sincronización, cripto, alertas,<br/>resumen semanal, keep-alive"]
+        tareas["Tareas programadas<br/>sincronización, cripto, alertas, resumen semanal,<br/>limpieza (blackjack, registros), keep-alive"]
         id --> seguridad --> limite --> controladores
         tareas --> controladores
     end
@@ -1353,17 +1420,19 @@ flowchart LR
     correo["Servidor de correo<br/>(Brevo por el puerto 2525)"]
 
     navegador -->|HTTPS| id
-    uptime -->|GET /ping| id
+    vigilancia -->|GET /actuator/health| id
     controladores -->|JDBC| neon
     tareas -->|HTTPS| futbol
     tareas -->|HTTPS| coingecko
     controladores -->|SMTP| correo
     tareas -->|GET /ping cada 10 min| id
     repo --> ci
+    repo --> wiki
     dependabot --> repo
     repo -->|al fusionar en main| render
 ```
 
 - **Orden de los filtros:** `IdPeticion` va el primero para que también las líneas de Spring Security lleven el identificador. `LimitePeticiones` va después de Spring Security, así que una petición sin token CSRF se rechaza antes de contar.
+- **Vigilancia:** un trabajo de GitHub Actions pide `/actuator/health` cada hora y abre un issue si la web no responde; sustituye a UptimeRobot.
 - **Keep-alive:** la propia aplicación se pide `/ping` por su dirección pública, entrando como cualquier otra petición, para que Render no la apague tras 15 minutos sin visitas (RNF-01).
 - **Correo:** el plan gratuito de Render no deja salir por los puertos 25, 465 ni 587; ver la [ADR 0006](../decisiones/0006-correo-en-render.md).
