@@ -1,6 +1,6 @@
 # Sprint 4 · 04/11 – 17/11
 
-> Acta del sprint, que terminó el 17/11. Lo que sale del repositorio está rellenado. Quedan sin rellenar la fecha de la retrospectiva y la acción de la última fila del seguimiento de riesgos. El acta tampoco recoge los asistentes, la capacidad del equipo ni los comentarios del Product Owner: solo los puede poner el equipo. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-4.md`: para cambiarla, edita ese archivo.
+> Acta del sprint, que terminó el 17/11. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-4.md`: para cambiarla, edita ese archivo.
 
 ## Sprint Planning (05/11)
 - **Sprint Goal:** Nuestro principal objetivo es que `main` no tenga los fallos encontrados en la revisión de código y que la primera parte de la ampliación quede escrita y lista para que el Product Owner decida qué entra. Se amplía el Product Backlog con las nuevas historias de usuario (de HU-74 hasta HU-84) provisionalmente en un archivo. Además se desarrollan algunas de las ampliaciones del proyecto ya redactadas en concreto nos centraremos en el desarrollo de las historias de la HU-63 a la HU-73. Referidas al mercado de valores y a la cartera de criptomonedas ficticia.
@@ -38,7 +38,7 @@ Por el chat del grupo, los días que se trabaja en el proyecto ([proceso](https:
 
 Se han alcanzado los objetivos planeados en el Sprint Planning haciendo hincapié en las facetas detectadas en anteriores Sprints como mejorables. En concreto se ha realizado una revisión de los riesgos decidiendo si ha cambiado su posible impacto sobre el proyecto y se han actualizado los medios de comunicación entre los miembros del proyecto ya que los propuestos en un primer lugar se han considerado ineficientes. Por último, se ha decidido poner y dedicar más tiempo a la preparación de la presentación ya que es cuando podemos exponerle al Product Owner nuestro progreso y que él nos dé el feedback necesario para el correcto desarrollo del mismo.
 
-## Sprint Retrospective (_fecha_)
+## Sprint Retrospective
 Se ha llegado a la conclusión de que en líneas generales el progreso realizado en este Sprint ha sido satisfactorio, se ha cumplido con todas las expectativas y se ha realizado todo lo planeado intentando cumplir con los requisitos de mejora en los Sprints anteriores. Además hemos conseguido mejorar la comunicación y coordinación del equipo gracias a la implementación del grafo y a dar mayor prioridad a hablar y exponer nuestras ideas/problemas por el grupo de Whatsapp ya que al hacer daily scrums presenciales muchas veces alguno de los miembros no podía acudir y luego no tenía información de lo debatido en los dailies. Por último hemos notado todos un cambio en la manera de realizar las cosas ya que ahora trabajamos con una mayor coordinación y mucho más conscientes de lo que hacemos. 
 
 ### Seguimiento de las acciones del Sprint 3
@@ -59,7 +59,7 @@ Según el [plan RSGR](https://github.com/riverri/IS1/wiki/Gesti%C3%B3n-de-riesgo
 | R16 - Algo que el Product Owner no conoce | Sube | Se han decidido crear HU de nuevas ampliaciones sin consultar al Product Owner | Enseñárselas en la review del 17/11; si alguna no la acepta, se quita o se cambia |
 | R10 - Directo y cash-out difíciles | Baja | El cash-out (HU-75) se ha decidido programarlo sin apuestas en directo | — |
 | R06 - Documentación que no refleja la realidad | Baja | Se han corregido las actas y las cifras que no cuadraban | Mantener el acta al día en cada daily |
-| R03 - Planificación poco realista| Baja | Se ha realizado una planificación más centrada en las horas de trabajo que se ha cumplido | Continuar con la… _(frase sin terminar en el acta; por completar por el equipo)_ |
+| R03 - Planificación poco realista| Baja | Se ha realizado una planificación más centrada en las horas de trabajo que se ha cumplido | Continuar con la… |
 
 ### Qué fue bien y qué mejorar
 

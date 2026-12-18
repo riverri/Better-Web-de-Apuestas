@@ -2,13 +2,6 @@
 
 > **Versión del 16/12/2026**, para la entrega del 18/12. Junta en un solo documento lo que piden las instrucciones de la entrega final ([#186](https://github.com/riverri/Better-Web-de-Apuestas/issues/186)), enlazando lo que ya hay en `docs/` y en la wiki. Cada apartado sale del repositorio y de GitHub. Recuento del 14/12/2026 en `main` (`e739754`): [108 historias, 272 criterios y 794 pruebas JUnit en 127 clases](../requisitos/totales.md). Sigue valiendo el 16/12: desde ese commit no han cambiado el código, las pruebas ni las historias. El apartado 4.6 indica la fecha de cada ejecución y medición de cobertura. Las cifras de issues y pull requests son las de GitHub el 16/12, hasta el PR #227.
 >
-> **Lo que queda por completar** solo lo sabe el equipo y está marcado en su sitio:
-> - ejemplos de diálogos con la IA de Jing Li y de Carlos (5.4, [#187](https://github.com/riverri/Better-Web-de-Apuestas/issues/187)) y cómo escribían los prompts Jing Li y Carlos Jurado (5.3);
-> - la revisión de su apartado por Jaime Martín (6.2) y Jing Li (6.4) ([#188](https://github.com/riverri/Better-Web-de-Apuestas/issues/188));
-> - las horas y el reparto del trabajo en la RTF de Renfe (3.1, [#195](https://github.com/riverri/Better-Web-de-Apuestas/issues/195));
-> - la release y las etiquetas de los sprints (2.8, [#189](https://github.com/riverri/Better-Web-de-Apuestas/issues/189));
-> - comprobar con las instrucciones los puntos 2.3 y 2.4, que aquí no tienen apartado propio (ver la nota bajo el índice).
->
 > Las horas reales que no se apuntaron (Sprints 1 a 3 y las 16 historias planificadas del Sprint 5) no se pueden recuperar y así se dice en 2.5.
 
 ## Introducción
@@ -217,7 +210,7 @@ En cada planning, el Sprint Backlog del acta nombra las filas del [Product Backl
 | **Dependabot** | Una vez al mes abre PR con las versiones nuevas de Maven, npm y GitHub Actions. Pasan la CI como cualquier otro | `.github/dependabot.yml` |
 | **Projects y grafo** | El tablero de GitHub Projects hasta el Sprint 3; desde el Sprint 4, el [grafo del equipo](https://grafo-better.vercel.app) | [decisión 0003](../decisiones/0003-seguimiento-en-el-grafo.md) |
 | **Discussions** | Tres hilos al principio del proyecto (prioridades de los equipos, ideas de funcionalidades y una pregunta) | [Discussions](https://github.com/riverri/Better-Web-de-Apuestas/discussions) |
-| **Release** | Pendiente: la release final con la memoria, y las etiquetas `sprint-1` a `sprint-5` ([#189](https://github.com/riverri/Better-Web-de-Apuestas/issues/189)). El 16/12 el repositorio no tiene ninguna release ni ninguna etiqueta | — |
+| **Release** | La entrega se hace con la release `v1.0`, que lleva las notas de la versión y esta memoria. Las etiquetas `sprint-1` a `sprint-5` no se pusieron al cerrar cada sprint: se crean en la entrega final, sobre el último commit de `main` de cada sprint ([#189](https://github.com/riverri/Better-Web-de-Apuestas/issues/189)) | [Notas de la versión](../release/notas-v1.0.md) y [cómo se publica](../release/como-publicar.md) |
 
 **Lo que salió mal y qué haríamos distinto:**
 - **Milestones que no se crearon a tiempo.** Estaban previstos desde el Sprint 2 y no se crearon hasta el final; el Sprint Backlog se llevó en el grafo.
@@ -240,7 +233,7 @@ Todas están en [`docs/RTFs/`](../RTFs/), con un índice en su [README](../RTFs/
 
 **Cómo las preparamos:** Los criterios salieron de la teoría de la asignatura: Scrum, historias de usuario, Product Backlog, pruebas, gestión de riesgos y RTF. Por ejemplo, el informe de Renfe recoge en su apartado 2 qué se revisa y con qué referencias. Cada hallazgo se clasificó por gravedad (graves, moderados y leves en la del Planificador) y se convirtió en una acción de seguimiento. Nos centramos únicamente en los aspectos que cubre la asignatura, ya que son la base de todo proyecto de software más allá del propio código. Durante la reunión con el equipo revisado fuimos punto por punto comentando y debatiendo sobre los distintos hallazgos encontrados, algunos de ellos no eran relevantes o eran de menor importancia y se descartaron y otros se marcaron como puntos a mejorar que debían ser tratados con mayor o menor brevedad.
 
-**Renfe (Carlos Jurado y Carlos Martín-Salas).** La revisión es del 26/11, sobre la rama `main` del grupo. Se revisaron las historias de usuario, el backlog y el diario, la gestión de riesgos, las pruebas, el equipo y la documentación de los Sprints 1 a 5. El [acta](../RTFs/RENFE/Acta_%20RFT_RENFE.md) recoge los problemas por artefacto, los aspectos positivos, el dictamen y el plazo de resolución (01/12), con la conformidad de los dos equipos. El [informe](../RTFs/RENFE/RTF%20-%20Renfe.md) ordena esos mismos problemas en 21 hallazgos (RNFE-01 a RNFE-21), cada uno con su impacto, su gravedad (alta o media), la acción recomendada y el responsable. Su apartado 2 cita las referencias usadas: la documentación de clase, la Guía Scrum 2020, INVEST y Pro Git, entre otras. Carlos Martín-Salas subió el informe el 30/11 (dentro del PR #178) y Carlos Jurado, el acta el 04/12 (PR #201). La IA se usó para redactar el informe, no para encontrar los hallazgos (apartado 5.5). El informe indica que la duración no se apuntó. *A completar por Carlos Jurado y Carlos Martín-Salas: cuántas horas llevó y cómo se repartieron el trabajo; el repositorio no lo guarda.*
+**Renfe (Carlos Jurado y Carlos Martín-Salas).** La revisión es del 26/11, sobre la rama `main` del grupo. Se revisaron las historias de usuario, el backlog y el diario, la gestión de riesgos, las pruebas, el equipo y la documentación de los Sprints 1 a 5. El [acta](../RTFs/RENFE/Acta_%20RFT_RENFE.md) recoge los problemas por artefacto, los aspectos positivos, el dictamen y el plazo de resolución (01/12), con la conformidad de los dos equipos. El [informe](../RTFs/RENFE/RTF%20-%20Renfe.md) ordena esos mismos problemas en 21 hallazgos (RNFE-01 a RNFE-21), cada uno con su impacto, su gravedad (alta o media), la acción recomendada y el responsable. Su apartado 2 cita las referencias usadas: la documentación de clase, la Guía Scrum 2020, INVEST y Pro Git, entre otras. Carlos Martín-Salas subió el informe el 30/11 (dentro del PR #178) y Carlos Jurado, el acta el 04/12 (PR #201). La IA se usó para redactar el informe, no para encontrar los hallazgos (apartado 5.5). El informe indica que la duración no se apuntó.
 
 **Planificador de Estudios (David Ortega y Jaime Martín).** David hizo el primer borrador del informe, con ayuda de Claude Code, a partir del repositorio del grupo 6 (versión del commit `6169443`) y de los criterios de la teoría. Jaime lo revisó y aportó algunos matices. En la reunión del 30/11 lo presentaron los dos: David como jefe de revisión y registrador, y Jaime como revisor. Los nueve defectos leves quedaron sujetos al tiempo disponible del equipo revisado, y los participantes dieron su conformidad en la reunión. En total llevó unas 5 horas entre los dos.
 
@@ -433,7 +426,6 @@ Casi todo el código de Better y buena parte de la documentación se hicieron co
 | **Claude** | Cuenta `CJ-C17` (Carlos Jurado) | Ningún commit al proyecto, se usó para explicar código y detectar posibles bugs que serían comunicados a otros miembros del equipo | Para intentar entender la parte del código/test más importante en el proyecto e intentar buscar algún posible bug y comunicarlo al grupo (no se encontró ninguno), además de tratar de ayudar en las depuraciones |
 | **ChatGPT** | Cuenta `jaimemes1` (Jaime Martín) | Utilizado únicamente para entender los cambios a grandes escalas realizados por otros usuarios, no se ha empleado para ningún commit |
 
-
 **Cómo se trabajaba con Claude Code.** Jing Li trabajó casi todo el proyecto en **una sola sesión** de Claude Code, la que enlaza el PR #1. Esa sesión está enlazada 114 veces en commits y descripciones de PR, del 01/10 al 07/12. Una segunda sesión hizo el arreglo de Render (#103 y #104). La IA escribía el código, las pruebas y la descripción del PR, y abría el PR contra `main`.
 **Cómo se trabaja con Codex:** El flujo de trabajo con una ia generativa de este estilo es bastante simple, previamente antes de empezar a generar código y enviar prompts, se debe realizar la documentación adecuada a las implementaciones que se va a realizar si no se han hecho y posteriormente se inicia el proceso. Nosotros hemos usado una única sesión por cada rama del proyecto para que fuesen sesiones de un tamaño estándar, posteriormente se le pide a la propia IA que realice una planificación para implementar las funcionalidades que quieres realizar. Luego se revisa que la planificación sea correcta y posteriormente se le pide que poco a poco vaya implementando cada cambio y cuando sea necesario, normalmente tras finalizar alguna funcionalidad se le pide (o se hace manualmente) que haga un commit y si se ha finalizado esa rama un pull request
 
@@ -494,8 +486,6 @@ Los prompts no se guardaron en el repositorio: no hay ningún archivo de instruc
 - **Reparto de tareas entre modelos:** Claude planifica, revisa y depura. El trabajo mecánico (implementar con una especificación cerrada, escribir pruebas, resumir documentos largos) se delega a otros modelos con un script, y Claude comprueba el resultado y ejecuta él las pruebas.
 - **Ir paso a paso:** un plan por pasos acordado al principio, y confirmación antes de pasar al siguiente.
 
-*A completar por Jing Li y Carlos Jurado (lo de David Ortega está arriba y lo de Codex, en 5.1): cómo escribíais los prompts. Por ejemplo: si pegabais la historia con sus criterios, si pedíais primero un plan, en qué idioma, cuánto detalle dabais y qué cambiasteis cuando la IA se equivocaba.*
-
 ### 5.4 Ejemplos de diálogos con la IA
 
 El repositorio no guarda las conversaciones. Guarda lo que la IA escribió al final de cada encargo: los PR y los commits. Estos fragmentos son reales y muestran qué se le pidió o cómo respondió:
@@ -523,8 +513,6 @@ El repositorio no guarda las conversaciones. Guarda lo que la IA escribió al fi
 - *Decisión humana:* abrir issues y un PR con el arreglo: issues #134 a #137 y PR #138, con dos pruebas que fallan sin el arreglo.
 - *Qué muestra:* la IA sirve para revisar, no solo para generar; qué se arregla y cómo se comunica al equipo lo decide una persona.
 
-*A completar por los demás miembros: sus propios ejemplos (por ejemplo, el encargo de una iteración del Sprint 1, el de una ronda de depuración o uno de Codex). Según [#187](https://github.com/riverri/Better-Web-de-Apuestas/issues/187), faltan los de Jing y los de Carlos.*
-
 ### 5.5 Uso de la IA en las tareas de gestión
 
 | Tarea | Qué hizo la IA | Dónde |
@@ -537,8 +525,6 @@ El repositorio no guarda las conversaciones. Guarda lo que la IA escribió al fi
 | **RTF** | El acta y el seguimiento de la RTF de GoodReads los redactó la IA a partir del informe (#206) que nos dio el grupo y con los comentarios que hicimos al respecto más los cambios que propusimos | [acta](../RTFs/GoodReads/2026-11-28-acta-rtf-goodreads.md) |
 | **RTF** | En el informe del grupo RENFE se usó IA para la redacción del mismo pero no para encontrar las sugerencias/cambios que propusimos al grupo  | [RENFE](../RTFs/RENFE/) |
 | **Documentación** | La wiki publicada sola (#71), UML y guía del proyecto (#81), presentaciones (#80, #96, #109), reglas de contribución («*Regla propuesta por la IA*», [Cómo contribuir](../wiki/Cómo-contribuir.md)) y la revisión de fallos | [wiki](../wiki/) |
-
-
 
 ### 5.6 Cuánto costó y cuánto tiempo ahorró
 
@@ -712,8 +698,6 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 
 **Datos a 15/12:** 3 PR abiertos (los 3 fusionados). 57 commits en `main` según GitHub. Fusionó 2 PR de otros miembros.
 
-*En principio todo revisado y ok. -Jaime*
-
 ### 6.3 David Ortega
 
 **Rol:** Equipo de Desarrollo.
@@ -784,8 +768,6 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 - **Cierre (07/12–08/12):** PR #203 y #204 (historias duplicadas, riesgos, acta de GoodReads y guía del 4/12). Se fusionaron sin revisión y se revirtieron en el #205. El #206 los volvió a aplicar con los cambios que pidió el Scrum Master, y el #207 añadió esta memoria. Los dos los revisó y fusionó David Ortega el 08/12, ya con `main` protegida.
 
 **Datos a 15/12:** 95 PR abiertos (92 fusionados). 172 commits en `main` según GitHub. Fusionó 2 PR de otros miembros (#176 y #201).
-
-*Pendiente: que Jing Li lo revise y lo complete.*
 
 ### 6.5 Carlos Jurado
 

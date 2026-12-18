@@ -1,12 +1,12 @@
 # Sprint 5 · 18/11 – 01/12
 
-> Acta del sprint, que terminó el 01/12. Lo que sale del repositorio está apuntado. Quedan sin rellenar la capacidad del equipo, las dailies y los comentarios del Product Owner en la review: solo los puede poner el equipo. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-5.md`: para cambiarla, edita ese archivo.
+> Acta del sprint, que terminó el 01/12. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-5.md`: para cambiarla, edita ese archivo.
 
 ## Sprint Planning (19/11):
 
 - **Asistentes:** Carlos Jurado, Carlos Martín-Salas, Jaime Martín, David Ortega, Jing Li
 - **Sprint Goal:** Terminar las ampliaciones y diseñar más para dar oportunidades a todos los miembros del equipo.
-- **Capacidad del equipo (horas):**
+- **Capacidad del equipo (horas):** no se apuntó.
 - **Acciones de la retrospectiva anterior que se incluyen:** las tres del [Sprint 4](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/sprint-4.md): más conciencia del uso de la IA (que otro integrante revise lo que se sube), mejorar la comunicación y avisar de los cambios que se hacen en el repositorio.
 
 
