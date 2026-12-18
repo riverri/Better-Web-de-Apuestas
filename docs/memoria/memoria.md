@@ -71,6 +71,7 @@ Sprints de dos semanas, del 19/09 al 01/12: cinco en total, aunque se planificar
 - Las normas que no impone la herramienta no se cumplen siempre: la revisión de cada PR estaba acordada desde el Sprint 3, pero no se hizo obligatoria hasta proteger `main`.
 - **El reparto de tareas solo quedó escrito una vez.** El planning del Sprint 3 es el único con un responsable por tarea ([sprint-3.md](../scrum/sprints/sprint-3.md)). En los Sprints 4 y 5, el Sprint Backlog del acta no dice quién hace cada fila (salvo las cuatro últimas del Sprint 5): el responsable se llevaba en el grafo. Quién programó cada historia está en el apartado 6.
 - **En la comunicación funcionó el chat, no la reunión.** Las dailies presenciales se dejaron porque no siempre podían ir todos (review del Sprint 3 y retrospectiva del Sprint 4). Funcionó contar los cambios por el chat del grupo y llevar las tareas en el grafo. Aun así, la retrospectiva del Sprint 4 pide avisar de todos los cambios, porque no todos lo hacían. La del Sprint 5 da esa acción por cumplida.
+- A partir del feedback recibido sobre los métodos ágiles, pudimos darnos cuenta que no estábamos aplicando scrum correctamente y fuimos capaz de corregirlo en los sprints posteriores.
 
 ## 2.2 Historias de usuario
 
@@ -430,6 +431,7 @@ Casi todo el código de Better y buena parte de la documentación se hicieron co
 | **Claude Code** | David Ortega (cuenta `davidortega75`) | Ramas `feature/…`, `codigo/…` y `docs/…`. Los PR terminan con «🤖 Generated with Claude Code» | La ampliación (casino, anuncios, movimientos, predicciones, cripto, baccarat y fantasy), los comentarios del código y documentos de gestión |
 | **Codex** | Cuenta `Charlie2S` (los commits de esas ramas los firma Carlos Martín-Salas) | Ramas `codex/…`. Un commit del 19/11 se llama «docs: verificar subida desde Codex» | Entorno de pruebas, cash-out y bloqueos de liga, optimización, registro auxiliar e historias HU-101 a HU-115 |
 | **Claude** | Cuenta `CJ-C17` (Carlos Jurado) | Ningún commit al proyecto, se usó para explicar código y detectar posibles bugs que serían comunicados a otros miembros del equipo | Para intentar entender la parte del código/test más importante en el proyecto e intentar buscar algún posible bug y comunicarlo al grupo (no se encontró ninguno), además de tratar de ayudar en las depuraciones |
+| **ChatGPT** | Cuenta `jaimemes1` (Jaime Martín) | Utilizado únicamente para entender los cambios a grandes escalas realizados por otros usuarios, no se ha empleado para ningún commit |
 
 
 **Cómo se trabajaba con Claude Code.** Jing Li trabajó casi todo el proyecto en **una sola sesión** de Claude Code, la que enlaza el PR #1. Esa sesión está enlazada 114 veces en commits y descripciones de PR, del 01/10 al 07/12. Una segunda sesión hizo el arreglo de Render (#103 y #104). La IA escribía el código, las pruebas y la descripción del PR, y abría el PR contra `main`.
@@ -461,7 +463,7 @@ Las líneas incluyen documentación y los PR que deshacen otros (por ejemplo #11
 | Optimización | 22/11 y 23/11 | #165 (Codex), #168, #169 | Paginación, consultas en SQL y cachés. La portada pasó de 1 s a 42 ms y la fantasy de 3,8 s a 159 ms ([sprint-5.md](../scrum/sprints/sprint-5.md)) |
 | Cash-out y bloqueos de liga; registro auxiliar | 20/11 y 23/11 | #128, #170 (Codex) | HU-102 a HU-107 entraron sin estimar; se estimaron después en #178, también con Codex. El registro auxiliar es el defecto B-01 (alto) de la revisión interna |
 
-Lo poco que no lleva marca de IA es documentación (los diagramas UML de #199 y los informes de RTF de #176, #201 y #202) y dos funcionalidades del correo (#166 y #167). Además de la documentación relacionada con SCRUM generada por el equipo (planificación, review y retrospectiva) en todo caso ha sido revisada/formateada por IA pero en ningún caso ha sido generada por ningún tipo de LLM.
+Lo poco que no lleva marca de IA es documentación (los diagramas UML de #199 y los informes de RTF de #176, #201 y #202) y dos funcionalidades del correo (#166 y #167). Además de la documentación relacionada con SCRUM generada por el equipo (planificación, review y retrospectiva) en todo caso ha sido revisada/formateada por IA pero **en ningún caso** ha sido generada por ningún tipo de LLM.
 
 ### 5.3 Cómo se diseñaron y afinaron los prompts
 
@@ -615,7 +617,7 @@ Dependabot es un bot: abrió 12 PR para actualizar dependencias y no cuenta para
 | Miembro | Rol | Principales aportaciones | PR | Commits |
 |---|---|---|---|---|
 | Carlos Martín-Salas | Equipo de Desarrollo | Revisión del código y de las pruebas; cash-out de combinadas, bloqueos y clasificación de ligas, registro con correo, optimización; RTF de Renfe | 10 | 119 |
-| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 2, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios | 3 | 57 |
+| Jaime Martín | Equipo de Desarrollo | Presentaciones de los Sprints 1, 2, 3, 4 y 5; actas de los Sprints 2, 3 y 4; RTF del Planificador de Estudios, revisión de la documentación | 3 | 57 |
 | David Ortega | Equipo de Desarrollo | Ideas de la ampliación; ampliación: movimientos del saldo, anuncios, casino, mercados de predicción, cripto, baccarat y liga fantasy; integración; revisión del cash-out; grafo del equipo; RTF del Planificador | 26 | 55 |
 | Jing Li | Equipo de Desarrollo | MVP del Sprint 1, accesibilidad, HU-76 a HU-96, depuraciones, calidad y CI, documentación, revisión técnica interna | 95 | 172 |
 | Carlos Jurado | Scrum Master y Equipo de Desarrollo | Actas de los sprints, prioridades de las historias, tabla de riesgos, RTF de Renfe, carpeta de RTF | 8 | 106 |
@@ -679,29 +681,38 @@ Fechas de los sprints: Sprint 1, 19/09–03/10; Sprint 2, 03/10–17/10; Sprint 
 
 **Rol:** Equipo de Desarrollo.
 
-- **Sprint 1:** presentación del Sprint 1.
+- **Sprint 1:**
+  - Participó en las reuniones para decidir la dirección del proyecto después de que la IA realizara gran parte del trabajo para tener listo el MVP, propuso        soluciones para resolver y poder evitar en el futuro un uso excesivo de la IA; de ahí la decisión de realizar la documentación a mano.
+  - Realizó la presentación del Sprint 1, que luego sirvió como ejemplo para realizar las demás presentaciones.
 - **Sprint 2:**
   - Fusionó los PR #70 (criterios de aceptación y corrección de los 34 fallos de la revisión) y #71 (wiki) el 06/10.
-  - Subió la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10).
-  - Revisión del Sprint Retrospective 2.
+  - Hizo la presentación del Sprint 2 (`Presentación Sprint 2.pptx`, 19/10) teniendo en cuenta todos los cambios.
+  - Revisión del Sprint Retrospective 2, para comprobar que detallaba lo realizado en el Sprint 2 y era fiel a la realidad.
 - **Sprint 3:**
   - Reescribió la retrospectiva del Sprint 2 y completó el acta del Sprint 3 con sus acciones de mejora (30/10). Es la tarea que le asignó la planificación del Sprint 3.
   - Esa planificación también le asigna el issue #75 (HU-54, nombres ofensivos); el código entró en el PR #84.
-  - Subió la presentación del Sprint 3.
+  - Realizó la presentación del Sprint 3 respecto a lo realizado en dicho sprint.
   - Revisó los comentarios y la Guía del código hecha por la IA.
+  - Comprendió los cambios importantes realizados en los PR por la IA.
 - **Sprint 4:**
   - Presentación del Sprint 4 (`presentacion4.pptx`, 15/11 y 17/11, y `presentacion4-final.pptx`, 17/11).
+  - Revisión de la documentación junto a la IA, especialmente para entender y comprobar el trabajo ya realizado.
   - Completó el acta del Sprint 4 con las historias propuestas (17/11).
-  - Cambió el estado de varias historias a «Por hacer».
+  - Cambió el estado de varias historias a «Por hacer», reincidiendo en la necesidad de realizarlas.
 - **Sprint 5:**
-  - Escribió una nueva HU-93, «Publicidad de Better» (20/11).
-  - Presentación del Sprint 5 (`presentacion5.pptx`, 30/11).
+  - Escribió una nueva HU-93, «Publicidad de Better» (20/11), que fue completada posteriormente por IA.
+  - Presentación del Sprint 5 (`presentacion5.pptx`, 30/11) a partir de lo realizado.
   - Revisión del acta del Sprint 5.
-  - RTF al Planificador de Estudios (grupo 6).
+  - RTF al Planificador de Estudios (grupo 6), en la que detallamos la calidad del proyecto y advertimos de riesgos, así como cosas a tener en cuenta.
+  - Revisión de la RTF.
+  - Reunión con los representantes del grupo 6 para la revisión de la RTF del Planificador de Estudios junto a David Ortega y la retrospectiva del mismo.
+- **Cierre:**
+  - Actualización del documento sobre las Estimaciones, incluyendo la planificación que realizamos inicialmente de los sprints (10/12).
+  - Introducción de la Memoria, que detalla en lo que consiste el proyecto y resume algunas de las funcionalidades de la aplicación Better para comprenderla al     leer la Memoria (10/12).
 
 **Datos a 15/12:** 3 PR abiertos (los 3 fusionados). 57 commits en `main` según GitHub. Fusionó 2 PR de otros miembros.
 
-*Pendiente: que Jaime Martín lo revise y lo complete.*
+*En principio todo revisado y ok. -Jaime*
 
 ### 6.3 David Ortega
 
